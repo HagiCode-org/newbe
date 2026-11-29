@@ -17,5 +17,5 @@ function Format-File {
 Get-ChildItem ./Newbe.Translations -Filter *.md | ForEach-Object {
     $content = Get-Content $_.FullName -raw
     $resultContent = Format-File -sourceContent $content
-    $resultContent | Out-File "..\source\_posts\Newbe.Translations\$($_.Name)" -Force
+    $resultContent | Out-File -FilePath "..\source\_posts\Newbe.Translations\$($_.Name)" -Encoding utf8 -Force
 }

@@ -18,7 +18,7 @@ Get-ChildItem *-*.* | ForEach-Object {
     else {
         Write-Output "processing $($_.Name)"
         Mark -file $_ -text "newbe.hagicode.com"
-        $_.Name | Out-File $cacheFilename -Append
+        $_.Name | Out-File -FilePath $cacheFilename -Encoding utf8 -Append
         Write-Output "processed $($_.Name)"
     }
 }
