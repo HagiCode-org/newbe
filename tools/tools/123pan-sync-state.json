@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T05:10:36.657833+00:00",
-  "recordCount": 3655,
+  "generatedAt": "2026-11-30T05:47:55.361543+00:00",
+  "recordCount": 3677,
   "records": {
     "Eugeny/tabby:v1.0.235:tabby-1.0.235-linux-arm64.AppImage": {
       "syncedAt": "2026-08-22T07:14:26.809Z",
@@ -14632,6 +14632,96 @@
       "shareUrl": "https://www.123pan.com/s/zsClvd-iCueA",
       "status": "synced"
     },
+    "mudler/LocalAI:v5.1.0:LocalAI-Android-dev-debug-key.apk": {
+      "syncedAt": "2026-11-29T20:39:09.747Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-kSBcA",
+      "status": "synced"
+    },
+    "mudler/LocalAI:v5.1.0:LocalAI-Android-dev-debug-key.apk.sha256": {
+      "syncedAt": "2026-11-29T20:39:14.265Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-JkPtA",
+      "status": "synced"
+    },
+    "mudler/LocalAI:v5.1.0:LocalAI-Launcher-5.1.0-arm64-mac.zip": {
+      "syncedAt": "2026-11-29T20:39:36.843Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-oSBcA",
+      "status": "synced"
+    },
+    "mudler/LocalAI:v5.1.0:LocalAI-Launcher-5.1.0-arm64-mac.zip.sha256": {
+      "syncedAt": "2026-11-29T08:44:04.088Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-pkPtA",
+      "status": "synced"
+    },
+    "mudler/LocalAI:v5.1.0:LocalAI-Launcher-Setup-x64.exe.sha256": {
+      "syncedAt": "2026-11-29T09:14:40.173Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-cImeA",
+      "status": "synced"
+    },
+    "mudler/LocalAI:v5.1.0:LocalAI-Launcher-arm64.AppImage": {
+      "syncedAt": "2026-11-29T20:39:57.866Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-ACheA",
+      "status": "synced"
+    },
+    "mudler/LocalAI:v5.1.0:LocalAI-Launcher-arm64.AppImage.sha256": {
+      "syncedAt": "2026-11-29T08:59:21.717Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-sNueA",
+      "status": "synced"
+    },
+    "mudler/LocalAI:v5.1.0:LocalAI-Launcher-win-x64.zip": {
+      "syncedAt": "2026-11-29T20:40:46.893Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-XVNtA",
+      "status": "synced"
+    },
+    "mudler/LocalAI:v5.1.0:LocalAI-Launcher-win-x64.zip.sha256": {
+      "syncedAt": "2026-11-29T09:30:01.550Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-Jl6cA",
+      "status": "synced"
+    },
+    "mudler/LocalAI:v5.1.0:LocalAI-Launcher-x86_64.AppImage": {
+      "syncedAt": "2026-11-29T20:41:13.599Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-Yl6cA",
+      "status": "synced"
+    },
+    "mudler/LocalAI:v5.1.0:LocalAI-Launcher-x86_64.AppImage.sha256": {
+      "syncedAt": "2026-11-29T09:45:24.755Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-HSBcA",
+      "status": "synced"
+    },
+    "mudler/LocalAI:v5.1.0:LocalAI-v5.1.0-checksums.txt": {
+      "syncedAt": "2026-11-29T09:45:28.850Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-YVNtA",
+      "status": "synced"
+    },
+    "mudler/LocalAI:v5.1.0:LocalAI-v5.1.0-source.tar.gz": {
+      "syncedAt": "2026-11-29T20:41:31.617Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-A6ocA",
+      "status": "synced"
+    },
+    "mudler/LocalAI:v5.1.0:LocalAI.dmg": {
+      "syncedAt": "2026-11-29T20:41:56.742Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-CNueA",
+      "status": "synced"
+    },
+    "mudler/LocalAI:v5.1.0:LocalAI.dmg.sha256": {
+      "syncedAt": "2026-11-29T10:15:59.818Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-Il6cA",
+      "status": "synced"
+    },
+    "mudler/LocalAI:v5.1.0:local-ai-v5.1.0-linux-amd64": {
+      "syncedAt": "2026-11-29T20:37:57.619Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-HCheA",
+      "status": "synced"
+    },
+    "mudler/LocalAI:v5.1.0:local-ai-v5.1.0-linux-arm64": {
+      "syncedAt": "2026-11-29T20:38:28.666Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-ESBcA",
+      "status": "synced"
+    },
+    "mudler/LocalAI:v5.1.0:local-ai-v5.1.0-windows-amd64.exe": {
+      "syncedAt": "2026-11-29T20:38:58.927Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-BkPtA",
+      "status": "synced"
+    },
     "ollama/ollama:v0.33.0-rc2:Ollama-darwin.zip": {
       "syncedAt": "2026-08-22T20:21:22.266Z",
       "shareUrl": "https://www.123pan.com/s/zsClvd-aQeeA",
@@ -17300,6 +17390,26 @@
     "ollama/ollama:v0.40.2-rc0:ollama-darwin.tgz": {
       "syncedAt": "2026-10-08T18:19:04.280Z",
       "shareUrl": "https://www.123pan.com/s/zsClvd-er6cA",
+      "status": "synced"
+    },
+    "ollama/ollama:v0.40.20-rc0:Ollama.dmg": {
+      "syncedAt": "2026-11-29T21:05:51.626Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-wINcA",
+      "status": "synced"
+    },
+    "ollama/ollama:v0.40.20-rc0:ollama-darwin.tgz": {
+      "syncedAt": "2026-11-29T20:43:27.417Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-qlNeA",
+      "status": "synced"
+    },
+    "ollama/ollama:v0.40.20-rc0:ollama-linux-amd64-mlx.tar.zst": {
+      "syncedAt": "2026-11-29T10:48:08.865Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-BINcA",
+      "status": "synced"
+    },
+    "ollama/ollama:v0.40.20-rc0:sha256sum.txt": {
+      "syncedAt": "2026-11-29T13:23:50.494Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-jWheA",
       "status": "synced"
     },
     "ollama/ollama:v0.40.2:Ollama-darwin.zip": {
