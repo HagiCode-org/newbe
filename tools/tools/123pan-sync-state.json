@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T05:47:55.361543+00:00",
-  "recordCount": 3677,
+  "generatedAt": "2026-12-01T13:50:51.455357+00:00",
+  "recordCount": 3688,
   "records": {
     "Eugeny/tabby:v1.0.235:tabby-1.0.235-linux-arm64.AppImage": {
       "syncedAt": "2026-08-22T07:14:26.809Z",
@@ -14652,6 +14652,11 @@
       "shareUrl": "https://www.123pan.com/s/zsClvd-pkPtA",
       "status": "synced"
     },
+    "mudler/LocalAI:v5.1.0:LocalAI-Launcher-Setup-x64.exe": {
+      "syncedAt": "2026-11-30T08:25:09.531Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-WS6cA",
+      "status": "synced"
+    },
     "mudler/LocalAI:v5.1.0:LocalAI-Launcher-Setup-x64.exe.sha256": {
       "syncedAt": "2026-11-29T09:14:40.173Z",
       "shareUrl": "https://www.123pan.com/s/zsClvd-cImeA",
@@ -14705,6 +14710,11 @@
     "mudler/LocalAI:v5.1.0:LocalAI.dmg.sha256": {
       "syncedAt": "2026-11-29T10:15:59.818Z",
       "shareUrl": "https://www.123pan.com/s/zsClvd-Il6cA",
+      "status": "synced"
+    },
+    "mudler/LocalAI:v5.1.0:local-ai-v5.1.0-darwin-arm64": {
+      "syncedAt": "2026-11-30T08:24:23.165Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-IkPtA",
       "status": "synced"
     },
     "mudler/LocalAI:v5.1.0:local-ai-v5.1.0-linux-amd64": {
@@ -17397,6 +17407,11 @@
       "shareUrl": "https://www.123pan.com/s/zsClvd-wINcA",
       "status": "synced"
     },
+    "ollama/ollama:v0.40.20-rc0:OllamaSetup.exe": {
+      "syncedAt": "2026-11-30T08:34:04.543Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-rEPtA",
+      "status": "synced"
+    },
     "ollama/ollama:v0.40.20-rc0:ollama-darwin.tgz": {
       "syncedAt": "2026-11-29T20:43:27.417Z",
       "shareUrl": "https://www.123pan.com/s/zsClvd-qlNeA",
@@ -17405,6 +17420,46 @@
     "ollama/ollama:v0.40.20-rc0:ollama-linux-amd64-mlx.tar.zst": {
       "syncedAt": "2026-11-29T10:48:08.865Z",
       "shareUrl": "https://www.123pan.com/s/zsClvd-BINcA",
+      "status": "synced"
+    },
+    "ollama/ollama:v0.40.20-rc0:ollama-linux-amd64-rocm.tar.zst": {
+      "syncedAt": "2026-11-30T08:26:25.830Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-gINcA",
+      "status": "synced"
+    },
+    "ollama/ollama:v0.40.20-rc0:ollama-linux-amd64.tar.zst": {
+      "syncedAt": "2026-11-30T08:27:24.235Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-ENueA",
+      "status": "synced"
+    },
+    "ollama/ollama:v0.40.20-rc0:ollama-linux-arm64-jetpack6.tar.zst": {
+      "syncedAt": "2026-11-30T08:28:11.785Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-S9meA",
+      "status": "synced"
+    },
+    "ollama/ollama:v0.40.20-rc0:ollama-linux-arm64.tar.zst": {
+      "syncedAt": "2026-11-30T08:29:11.817Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-BQeeA",
+      "status": "synced"
+    },
+    "ollama/ollama:v0.40.20-rc0:ollama-windows-amd64-mlx.zip": {
+      "syncedAt": "2026-11-30T08:30:19.107Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-VOmtA",
+      "status": "synced"
+    },
+    "ollama/ollama:v0.40.20-rc0:ollama-windows-amd64-rocm.zip": {
+      "syncedAt": "2026-11-30T08:30:30.410Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-ECheA",
+      "status": "synced"
+    },
+    "ollama/ollama:v0.40.20-rc0:ollama-windows-amd64.zip": {
+      "syncedAt": "2026-11-30T08:31:34.381Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-m4eeA",
+      "status": "synced"
+    },
+    "ollama/ollama:v0.40.20-rc0:ollama-windows-arm64.zip": {
+      "syncedAt": "2026-11-30T08:32:30.543Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-usueA",
       "status": "synced"
     },
     "ollama/ollama:v0.40.20-rc0:sha256sum.txt": {
