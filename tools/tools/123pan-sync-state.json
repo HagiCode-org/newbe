@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T13:50:51.455357+00:00",
-  "recordCount": 3688,
+  "generatedAt": "2026-12-02T19:47:29.018092+00:00",
+  "recordCount": 3695,
   "records": {
     "Eugeny/tabby:v1.0.235:tabby-1.0.235-linux-arm64.AppImage": {
       "syncedAt": "2026-08-22T07:14:26.809Z",
@@ -6070,6 +6070,16 @@
     "agalwood/Motrix:v2.4.8:Motrix_2.4.8_arm64.deb": {
       "syncedAt": "2026-11-27T21:26:06.133Z",
       "shareUrl": "https://www.123pan.com/s/zsClvd-UImeA",
+      "status": "synced"
+    },
+    "agalwood/Motrix:v2.5.1:Motrix-2.5.1-win.zip": {
+      "syncedAt": "2026-12-02T02:24:35.672Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-qImeA",
+      "status": "synced"
+    },
+    "agalwood/Motrix:v2.5.1:Motrix-Setup-2.5.1.exe": {
+      "syncedAt": "2026-12-02T02:25:39.662Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-FkPtA",
       "status": "synced"
     },
     "desktop/desktop:release-3.6.10-beta1:GitHub.Desktop-3.6.10-beta1-checksums.txt": {
@@ -14050,6 +14060,31 @@
     "microsoft/PowerToys:v0.102.3101:PowerToysUserSetup-0.102.3101.0-x64.exe": {
       "syncedAt": "2026-11-06T19:41:25.491Z",
       "shareUrl": "https://www.123pan.com/s/zsClvd-sLocA",
+      "status": "synced"
+    },
+    "microsoft/PowerToys:v0.102.3290:GroupPolicyObjectFiles-0.102.3290.0.zip": {
+      "syncedAt": "2026-12-02T02:33:56.781Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-PINcA",
+      "status": "synced"
+    },
+    "microsoft/PowerToys:v0.102.3290:PowerToysSetup-0.102.3290.0-arm64.exe": {
+      "syncedAt": "2026-12-02T02:34:05.704Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-Q6ocA",
+      "status": "synced"
+    },
+    "microsoft/PowerToys:v0.102.3290:PowerToysSetup-0.102.3290.0-x64.exe": {
+      "syncedAt": "2026-12-02T02:34:13.842Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-6ImeA",
+      "status": "synced"
+    },
+    "microsoft/PowerToys:v0.102.3290:PowerToysUserSetup-0.102.3290.0-arm64.exe": {
+      "syncedAt": "2026-12-02T02:34:22.559Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-Ol6cA",
+      "status": "synced"
+    },
+    "microsoft/PowerToys:v0.102.3290:PowerToysUserSetup-0.102.3290.0-x64.exe": {
+      "syncedAt": "2026-12-02T02:34:30.741Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-XINcA",
       "status": "synced"
     },
     "microsoft/PowerToys:v0.103.3006:GroupPolicyObjectFiles-0.103.3006.0.zip": {
