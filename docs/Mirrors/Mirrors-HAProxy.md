@@ -115,13 +115,13 @@ HAProxy. 国内直接从官网 https://www.haproxy.org 下载比较困难，需�
 
 
 
-
-
-
-
 ## 2.7
 
 - [2.7](https://mirrors.huaweicloud.com/haproxy/2.7/)
+
+
+
+
 
 
 
@@ -170,6 +170,12 @@ HAProxy. 国内直接从官网 https://www.haproxy.org 下载比较困难，需�
 ## 3.5
 
 - [3.5](https://mirrors.huaweicloud.com/haproxy/3.5/)
+
+
+
+## 3.6
+
+- [3.6](https://mirrors.huaweicloud.com/haproxy/3.6/)
 
 
 

@@ -2664,6 +2664,12 @@ Nodejs. 国内直接从官网 https://nodejs.org/en/download/ 下载比较困难
 
 
 
+## 24.23
+
+- [v24.23.0](https://repo.huaweicloud.com/nodejs/v24.23.0/)
+
+
+
 ## 25.0
 
 - [v25.0.0](https://repo.huaweicloud.com/nodejs/v25.0.0/)
@@ -2766,13 +2772,13 @@ Nodejs. 国内直接从官网 https://nodejs.org/en/download/ 下载比较困难
 
 
 
-
-
-
-
 ## 26.6
 
 - [v26.6.0](https://repo.huaweicloud.com/nodejs/v26.6.0/)
+
+
+
+
 
 
 
@@ -2820,6 +2826,12 @@ Nodejs. 国内直接从官网 https://nodejs.org/en/download/ 下载比较困难
 
 - [v26.13.0](https://repo.huaweicloud.com/nodejs/v26.13.0/)
 - [v26.13.1](https://repo.huaweicloud.com/nodejs/v26.13.1/)
+
+
+
+## 26.14
+
+- [v26.14.0](https://repo.huaweicloud.com/nodejs/v26.14.0/)
 
 
 
