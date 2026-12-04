@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T23:22:29.528321+00:00",
-  "recordCount": 3697,
+  "generatedAt": "2026-12-04T12:36:04.211658+00:00",
+  "recordCount": 3698,
   "records": {
     "Eugeny/tabby:v1.0.235:tabby-1.0.235-linux-arm64.AppImage": {
       "syncedAt": "2026-08-22T07:14:26.809Z",
@@ -17510,6 +17510,11 @@
     "ollama/ollama:v0.40.20-rc0:sha256sum.txt": {
       "syncedAt": "2026-11-29T13:23:50.494Z",
       "shareUrl": "https://www.123pan.com/s/zsClvd-jWheA",
+      "status": "synced"
+    },
+    "ollama/ollama:v0.40.21:OllamaSetup.exe": {
+      "syncedAt": "2026-12-04T08:11:53.085Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-o6ocA",
       "status": "synced"
     },
     "ollama/ollama:v0.40.2:Ollama-darwin.zip": {

@@ -3035,6 +3035,13 @@ Electron. 国内直接从官网 https://electronjs.org/ 下载比较困难，需
 
 
 
+## 43.9
+
+- [43.9.0](https://mirrors.huaweicloud.com/electron/43.9.0/)
+- [43.9.1](https://mirrors.huaweicloud.com/electron/43.9.1/)
+
+
+
 ## 44.0
 
 - [44.0.0](https://mirrors.huaweicloud.com/electron/44.0.0/)
@@ -3149,6 +3156,7 @@ Electron. 国内直接从官网 https://electronjs.org/ 下载比较困难，需
 ## 44.12
 
 - [44.12.0](https://mirrors.huaweicloud.com/electron/44.12.0/)
+- [44.12.1](https://mirrors.huaweicloud.com/electron/44.12.1/)
 
 
 
@@ -3221,6 +3229,7 @@ Electron. 国内直接从官网 https://electronjs.org/ 下载比较困难，需
 ## 45.6
 
 - [45.6.0](https://mirrors.huaweicloud.com/electron/45.6.0/)
+- [45.6.1](https://mirrors.huaweicloud.com/electron/45.6.1/)
 
 
 
@@ -3233,6 +3242,7 @@ Electron. 国内直接从官网 https://electronjs.org/ 下载比较困难，需
 - [46.0.0-alpha.13](https://mirrors.huaweicloud.com/electron/46.0.0-alpha.13/)
 - [46.0.0-alpha.14](https://mirrors.huaweicloud.com/electron/46.0.0-alpha.14/)
 - [46.0.0-alpha.15](https://mirrors.huaweicloud.com/electron/46.0.0-alpha.15/)
+- [46.0.0-alpha.16](https://mirrors.huaweicloud.com/electron/46.0.0-alpha.16/)
 - [46.0.0-alpha.2](https://mirrors.huaweicloud.com/electron/46.0.0-alpha.2/)
 - [46.0.0-alpha.3](https://mirrors.huaweicloud.com/electron/46.0.0-alpha.3/)
 - [46.0.0-alpha.4](https://mirrors.huaweicloud.com/electron/46.0.0-alpha.4/)
