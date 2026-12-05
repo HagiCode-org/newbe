@@ -14,7 +14,7 @@
   padding: 24px;
   background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(248, 250, 252, 0.85) 100%);
   border: 1px solid rgba(148, 163, 184, 0.2);
-  border-left: 4px solid #2563EB;
+  border-left: 4px solid #2563eb;
   border-radius: 12px;
   box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
   transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
@@ -22,7 +22,7 @@
 
 .adContainer:hover {
   box-shadow: 0 8px 28px rgba(15, 23, 42, 0.1);
-  border-left-color: #3B82F6;
+  border-left-color: #3b82f6;
   transform: translateY(-1px);
 }
 
@@ -46,7 +46,7 @@
   margin: 0;
   font-size: 1.125rem;
   font-weight: 600;
-  color: #0F172A;
+  color: #0f172a;
   letter-spacing: -0.01em;
 }
 
@@ -62,14 +62,14 @@
   margin: 0 0 10px;
   font-size: 1rem;
   font-weight: 600;
-  color: #1E293B;
+  color: #1e293b;
   letter-spacing: -0.01em;
 }
 
 .features {
   margin: 0;
   font-size: 0.875rem;
-  color: #64748B;
+  color: #64748b;
   line-height: 1.6;
 }
 
@@ -99,13 +99,13 @@
 }
 
 .ctaButtonPrimary {
-  background: linear-gradient(135deg, #2563EB 0%, #3B82F6 100%);
+  background: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%);
   color: white;
   box-shadow: 0 2px 10px rgba(37, 99, 235, 0.25);
 }
 
 .ctaButtonPrimary:hover {
-  background: linear-gradient(135deg, #1D4ED8 0%, #2563EB 100%);
+  background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 100%);
   box-shadow: 0 4px 16px rgba(37, 99, 235, 0.35);
   transform: translateY(-1px);
 }
@@ -116,15 +116,15 @@
 
 .ctaButtonSecondary {
   background-color: white;
-  color: #1E293B;
+  color: #1e293b;
   border: 1.5px solid rgba(100, 116, 139, 0.25);
   box-shadow: 0 1px 4px rgba(15, 23, 42, 0.05);
 }
 
 .ctaButtonSecondary:hover {
   background-color: rgba(37, 99, 235, 0.05);
-  border-color: #2563EB;
-  color: #2563EB;
+  border-color: #2563eb;
+  color: #2563eb;
   transform: translateY(-1px);
   box-shadow: 0 2px 8px rgba(37, 99, 235, 0.12);
 }
@@ -134,7 +134,7 @@
 }
 
 .ctaButton:focus-visible {
-  outline: 2px solid #F97316;
+  outline: 2px solid #f97316;
   outline-offset: 2px;
 }
 
@@ -157,7 +157,7 @@
   top: -1px;
   width: 60px;
   height: 2px;
-  background: linear-gradient(90deg, #2563EB, transparent);
+  background: linear-gradient(90deg, #2563eb, transparent);
 }
 
 /* ============================================
@@ -167,48 +167,48 @@
 [data-theme='dark'] .adContainer {
   background: linear-gradient(135deg, rgba(30, 41, 59, 0.9) 0%, rgba(15, 23, 42, 0.85) 100%);
   border-color: rgba(71, 85, 105, 0.4);
-  border-left-color: #3B82F6;
+  border-left-color: #3b82f6;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
 }
 
 [data-theme='dark'] .adContainer:hover {
   box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
-  border-left-color: #60A5FA;
+  border-left-color: #60a5fa;
 }
 
 [data-theme='dark'] .headerTitle {
-  color: #F1F5F9;
+  color: #f1f5f9;
 }
 
 [data-theme='dark'] .productName {
-  color: #E2E8F0;
+  color: #e2e8f0;
 }
 
 [data-theme='dark'] .features {
-  color: #94A3B8;
+  color: #94a3b8;
 }
 
 [data-theme='dark'] .ctaButtonSecondary {
   background-color: rgba(30, 41, 59, 0.8);
-  color: #E2E8F0;
+  color: #e2e8f0;
   border-color: rgba(100, 116, 139, 0.3);
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
 }
 
 [data-theme='dark'] .ctaButtonSecondary:hover {
   background-color: rgba(59, 130, 246, 0.15);
-  border-color: #3B82F6;
-  color: #60A5FA;
+  border-color: #3b82f6;
+  color: #60a5fa;
   box-shadow: 0 2px 8px rgba(59, 130, 246, 0.2);
 }
 
 [data-theme='dark'] .ctaButtonPrimary {
-  background: linear-gradient(135deg, #3B82F6 0%, #60A5FA 100%);
+  background: linear-gradient(135deg, #3b82f6 0%, #60a5fa 100%);
   box-shadow: 0 2px 10px rgba(59, 130, 246, 0.3);
 }
 
 [data-theme='dark'] .ctaButtonPrimary:hover {
-  background: linear-gradient(135deg, #2563EB 0%, #3B82F6 100%);
+  background: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%);
   box-shadow: 0 4px 16px rgba(59, 130, 246, 0.4);
 }
 
@@ -217,7 +217,7 @@
 }
 
 [data-theme='dark'] .separator::after {
-  background: linear-gradient(90deg, #3B82F6, transparent);
+  background: linear-gradient(90deg, #3b82f6, transparent);
 }
 
 /* ============================================

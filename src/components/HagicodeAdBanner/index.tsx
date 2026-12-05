@@ -1,25 +1,25 @@
-import React, { useState, useEffect } from 'react';
-import { gaEventAttributes } from '@hagicode/hagilight-core/analytics-events';
-import styles from './index.module.css';
-import { HagicodeConfig, HAGICODE_CONFIG } from '../HagicodeConfig';
+import React, { useState, useEffect } from 'react'
+import { gaEventAttributes } from '@hagicode/hagilight-core/analytics-events'
+import styles from './index.module.css'
+import { HagicodeConfig, HAGICODE_CONFIG } from '../HagicodeConfig'
 
 interface HagicodeAdBannerProps {
-  config?: HagicodeConfig;
+  config?: HagicodeConfig
 }
 
-const DISMISSAL_STORAGE_KEY = 'hagicode_header_ad_dismissed';
+const DISMISSAL_STORAGE_KEY = 'hagicode_header_ad_dismissed'
 
 const INSTALL_GA_ATTRIBUTES = gaEventAttributes({
   category: 'promotion',
   label: 'hagicode_ad_banner_install',
   location: 'header',
-});
+})
 
 const VIDEO_GA_ATTRIBUTES = gaEventAttributes({
   category: 'promotion',
   label: 'hagicode_ad_banner_video',
   location: 'header',
-});
+})
 
 /**
  * HagicodeAdBanner Component - Gamified Redesign
@@ -35,37 +35,37 @@ const VIDEO_GA_ATTRIBUTES = gaEventAttributes({
  * - Enhanced CTA buttons with glow effects
  */
 export default function HagicodeAdBanner({ config = HAGICODE_CONFIG }: HagicodeAdBannerProps) {
-  const [isDismissed, setIsDismissed] = useState(false);
-  const [isExiting, setIsExiting] = useState(false);
+  const [isDismissed, setIsDismissed] = useState(false)
+  const [isExiting, setIsExiting] = useState(false)
 
   useEffect(() => {
     // Check if banner was dismissed in current session
     try {
-      const dismissed = sessionStorage.getItem(DISMISSAL_STORAGE_KEY);
+      const dismissed = sessionStorage.getItem(DISMISSAL_STORAGE_KEY)
       if (dismissed === 'true') {
-        setIsDismissed(true);
+        setIsDismissed(true)
       }
     } catch (error) {
-      console.warn('sessionStorage not available:', error);
+      console.warn('sessionStorage not available:', error)
     }
-  }, []);
+  }, [])
 
   const handleDismiss = () => {
-    setIsExiting(true);
+    setIsExiting(true)
     // Wait for animation to complete before hiding
     setTimeout(() => {
       try {
-        sessionStorage.setItem(DISMISSAL_STORAGE_KEY, 'true');
-        setIsDismissed(true);
+        sessionStorage.setItem(DISMISSAL_STORAGE_KEY, 'true')
+        setIsDismissed(true)
       } catch (error) {
-        console.warn('Unable to write to sessionStorage:', error);
+        console.warn('Unable to write to sessionStorage:', error)
       }
-    }, 300);
-  };
+    }, 300)
+  }
 
   // Don't render if dismissed
   if (isDismissed) {
-    return null;
+    return null
   }
 
   return (
@@ -83,12 +83,14 @@ export default function HagicodeAdBanner({ config = HAGICODE_CONFIG }: HagicodeA
           <span
             key={i}
             className={styles.particle}
-            style={{
-              '--delay': `${i * 0.3}s`,
-              '--x': `${Math.random() * 100}%`,
-              '--y': `${Math.random() * 100}%`,
-              '--duration': `${3 + Math.random() * 4}s`,
-            } as React.CSSProperties}
+            style={
+              {
+                '--delay': `${i * 0.3}s`,
+                '--x': `${Math.random() * 100}%`,
+                '--y': `${Math.random() * 100}%`,
+                '--duration': `${3 + Math.random() * 4}s`,
+              } as React.CSSProperties
+            }
           ></span>
         ))}
       </div>
@@ -102,14 +104,9 @@ export default function HagicodeAdBanner({ config = HAGICODE_CONFIG }: HagicodeA
       {/* Main content */}
       <div className={styles.bannerInner}>
         {/* Close button */}
-        <button
-          className={styles.closeButton}
-          onClick={handleDismiss}
-          aria-label="关闭广告"
-          type="button"
-        >
+        <button className={styles.closeButton} onClick={handleDismiss} aria-label="关闭广告" type="button">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-            <path d="M18 6L6 18M6 6l12 12"/>
+            <path d="M18 6L6 18M6 6l12 12" />
           </svg>
         </button>
 
@@ -147,7 +144,7 @@ export default function HagicodeAdBanner({ config = HAGICODE_CONFIG }: HagicodeA
               <span className={styles.ctaText}>{config.modal.ctaButtons.install}</span>
               <span className={styles.ctaGlow}></span>
               <svg className={styles.ctaIcon} width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
-                <path d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                <path d="M13 7l5 5m0 0l-5 5m5-5H6" />
               </svg>
             </a>
             <a
@@ -159,7 +156,7 @@ export default function HagicodeAdBanner({ config = HAGICODE_CONFIG }: HagicodeA
               {...VIDEO_GA_ATTRIBUTES}
             >
               <svg className={styles.playIcon} width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-                <polygon points="5,3 19,12 5,21"/>
+                <polygon points="5,3 19,12 5,21" />
               </svg>
               <span>{config.modal.ctaButtons.video}</span>
             </a>
@@ -167,5 +164,5 @@ export default function HagicodeAdBanner({ config = HAGICODE_CONFIG }: HagicodeA
         </div>
       </div>
     </div>
-  );
+  )
 }

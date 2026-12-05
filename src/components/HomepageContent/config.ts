@@ -4,31 +4,31 @@
  */
 
 export interface FeaturedDoc {
-  title: string;
-  path: string;
-  description?: string;
+  title: string
+  path: string
+  description?: string
 }
 
 export interface Category {
-  id: string;
-  icon: string;
-  title: string;
-  description: string;
-  link: string;
-  featuredDocs: FeaturedDoc[];
+  id: string
+  icon: string
+  title: string
+  description: string
+  link: string
+  featuredDocs: FeaturedDoc[]
 }
 
 export interface LearningPathStep {
-  step: number;
-  title: string;
-  description: string;
-  link?: string;
+  step: number
+  title: string
+  description: string
+  link?: string
 }
 
 export interface HomepageContentConfig {
-  learningPath: LearningPathStep[];
-  categories: Category[];
-  featuredDocs: Array<FeaturedDoc & { badge?: string }>;
+  learningPath: LearningPathStep[]
+  categories: Category[]
+  featuredDocs: Array<FeaturedDoc & { badge?: string }>
 }
 
 export const homepageContent: HomepageContentConfig = {
@@ -172,4 +172,4 @@ export const homepageContent: HomepageContentConfig = {
       badge: '💡 技巧',
     },
   ],
-};
+}

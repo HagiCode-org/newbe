@@ -1,10 +1,10 @@
-import React from 'react';
-import styles from './index.module.css';
-import { HagicodeConfig, HAGICODE_CONFIG } from '../HagicodeConfig';
+import React from 'react'
+import styles from './index.module.css'
+import { HagicodeConfig, HAGICODE_CONFIG } from '../HagicodeConfig'
 
 interface HagicodeAdProps {
-  config?: HagicodeConfig;
-  compact?: boolean;
+  config?: HagicodeConfig
+  compact?: boolean
 }
 
 /**
@@ -20,11 +20,11 @@ interface HagicodeAdProps {
  * - Optional compact mode for tighter spacing
  */
 export default function HagicodeAd({ config = HAGICODE_CONFIG, compact = false }: HagicodeAdProps) {
-  const containerClass = compact ? `${styles.adContainer} ${styles.adCompact}` : styles.adContainer;
+  const containerClass = compact ? `${styles.adContainer} ${styles.adCompact}` : styles.adContainer
   const compactFeatures = config.features.items
     .slice(0, 4)
     .map((feature) => feature.split(' - ')[0])
-    .join('  •  ');
+    .join('  •  ')
 
   return (
     <>
@@ -41,31 +41,19 @@ export default function HagicodeAd({ config = HAGICODE_CONFIG, compact = false }
           <h4 className={styles.productName}>
             {config.name} - {config.tagline}
           </h4>
-          <p className={styles.features}>
-            {compact ? compactFeatures : config.features.items.map((feature) => feature.split(' - ')[0]).join('  •  ')}
-          </p>
+          <p className={styles.features}>{compact ? compactFeatures : config.features.items.map((feature) => feature.split(' - ')[0]).join('  •  ')}</p>
         </div>
 
         {/* CTA Buttons */}
         <div className={styles.ctaButtons}>
-          <a
-            href={config.links.installation}
-            target="_blank"
-            rel="noopener noreferrer"
-            className={`${styles.ctaButton} ${styles.ctaButtonPrimary}`}
-          >
+          <a href={config.links.installation} target="_blank" rel="noopener noreferrer" className={`${styles.ctaButton} ${styles.ctaButtonPrimary}`}>
             {config.modal.ctaButtons.install}
           </a>
-          <a
-            href={config.links.video}
-            target="_blank"
-            rel="noopener noreferrer"
-            className={styles.ctaButton}
-          >
+          <a href={config.links.video} target="_blank" rel="noopener noreferrer" className={styles.ctaButton}>
             {config.modal.ctaButtons.video}
           </a>
         </div>
       </div>
     </>
-  );
+  )
 }

@@ -4,44 +4,44 @@
  */
 
 export interface HagicodeLinks {
-  homepage: string;
-  video: string;
-  installation: string;
+  homepage: string
+  video: string
+  installation: string
 }
 
 export interface HagicodeFeatures {
-  title: string;
-  items: string[];
+  title: string
+  items: string[]
 }
 
 export interface HagicodeShowcaseItem {
-  id: string;
-  badge: string;
-  title: string;
-  subtitle: string;
-  description: string;
-  statValue: string;
-  statLabel: string;
-  highlights: string[];
+  id: string
+  badge: string
+  title: string
+  subtitle: string
+  description: string
+  statValue: string
+  statLabel: string
+  highlights: string[]
 }
 
 export interface HagicodeConfig {
-  name: string;
-  tagline: string;
-  description: string;
-  links: HagicodeLinks;
-  features: HagicodeFeatures;
+  name: string
+  tagline: string
+  description: string
+  links: HagicodeLinks
+  features: HagicodeFeatures
   showcase: {
-    title: string;
-    subtitle: string;
-    items: HagicodeShowcaseItem[];
-  };
+    title: string
+    subtitle: string
+    items: HagicodeShowcaseItem[]
+  }
   modal: {
     ctaButtons: {
-      install: string;
-      video: string;
-    };
-  };
+      install: string
+      video: string
+    }
+  }
 }
 
 /**
@@ -109,4 +109,4 @@ export const HAGICODE_CONFIG: HagicodeConfig = {
       video: '实战视频',
     },
   },
-};
+}

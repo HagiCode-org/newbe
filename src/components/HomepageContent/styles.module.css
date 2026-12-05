@@ -39,7 +39,10 @@
   background: var(--ifm-background-surface-color);
   border-radius: var(--ifm-card-border-radius);
   /* Use transition property instead of all for better performance */
-  transition: box-shadow 200ms ease, border-color 200ms ease, transform 200ms ease;
+  transition:
+    box-shadow 200ms ease,
+    border-color 200ms ease,
+    transform 200ms ease;
   cursor: pointer;
   text-decoration: none;
   color: inherit;
@@ -138,7 +141,10 @@
   border-radius: var(--ifm-card-border-radius);
   box-shadow: var(--ifm-card-shadow);
   /* Use transition property instead of all for better performance */
-  transition: box-shadow 200ms ease, border-color 200ms ease, transform 200ms ease;
+  transition:
+    box-shadow 200ms ease,
+    border-color 200ms ease,
+    transform 200ms ease;
   text-decoration: none;
   color: inherit;
   border: 1px solid var(--ifm-card-border-color);
@@ -266,7 +272,10 @@
   border-radius: var(--ifm-card-border-radius);
   box-shadow: var(--ifm-card-shadow);
   /* Use transition property instead of all for better performance */
-  transition: box-shadow 200ms ease, border-color 200ms ease, transform 200ms ease;
+  transition:
+    box-shadow 200ms ease,
+    border-color 200ms ease,
+    transform 200ms ease;
   text-decoration: none;
   color: inherit;
   border: 1px solid var(--ifm-card-border-color);

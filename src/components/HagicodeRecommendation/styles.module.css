@@ -57,9 +57,32 @@
 @supports (transition-timing-function: linear(0, 1)) {
   .promo {
     --spring: linear(
-      0, 0.009, 0.035 2.1%, 0.141, 0.281 6.7%, 0.723 12.9%, 0.938 16.7%, 1.017, 1.077, 1.121,
-      1.149 24.3%, 1.159, 1.163, 1.161, 1.154 29.9%, 1.129 32.8%, 1.051 39.6%, 1.017 43.1%,
-      0.991, 0.977 51%, 0.974 53.8%, 0.975 57.1%, 0.997 69.8%, 1.003 76.9%, 1.004 83.8%, 1
+      0,
+      0.009,
+      0.035 2.1%,
+      0.141,
+      0.281 6.7%,
+      0.723 12.9%,
+      0.938 16.7%,
+      1.017,
+      1.077,
+      1.121,
+      1.149 24.3%,
+      1.159,
+      1.163,
+      1.161,
+      1.154 29.9%,
+      1.129 32.8%,
+      1.051 39.6%,
+      1.017 43.1%,
+      0.991,
+      0.977 51%,
+      0.974 53.8%,
+      0.975 57.1%,
+      0.997 69.8%,
+      1.003 76.9%,
+      1.004 83.8%,
+      1
     );
   }
 }
@@ -119,7 +142,10 @@
   text-decoration: none;
   border-radius: 10px;
   border: 1px solid transparent;
-  transition: transform 0.2s var(--ease-out), box-shadow 0.2s var(--ease-out), border-color 0.2s;
+  transition:
+    transform 0.2s var(--ease-out),
+    box-shadow 0.2s var(--ease-out),
+    border-color 0.2s;
 }
 
 .ctaButton:hover {
@@ -317,11 +343,7 @@
   inset: 0;
   z-index: 0;
   border-radius: inherit;
-  background: radial-gradient(
-    18rem circle at var(--mx, 50%) var(--my, 100%),
-    color-mix(in oklch, var(--acc) 22%, transparent),
-    transparent 65%
-  );
+  background: radial-gradient(18rem circle at var(--mx, 50%) var(--my, 100%), color-mix(in oklch, var(--acc) 22%, transparent), transparent 65%);
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.3s;
@@ -414,7 +436,9 @@
   border: 0;
   border-radius: 6px;
   cursor: pointer;
-  transition: color 0.15s, background-color 0.15s;
+  transition:
+    color 0.15s,
+    background-color 0.15s;
 }
 
 .replay svg {
@@ -740,7 +764,9 @@
   box-shadow: 0 8px 14px -6px oklch(0.1 0.03 var(--hue) / 0.7);
   translate: var(--x) var(--y);
   rotate: var(--r);
-  transition: translate 0.5s var(--spring), rotate 0.5s var(--spring);
+  transition:
+    translate 0.5s var(--spring),
+    rotate 0.5s var(--spring);
 }
 
 .fanCard img {

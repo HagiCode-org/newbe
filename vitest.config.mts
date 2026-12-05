@@ -1,5 +1,5 @@
-import { fileURLToPath } from 'node:url';
-import { defineConfig } from 'vitest/config';
+import { fileURLToPath } from 'node:url'
+import { defineConfig } from 'vite-plus'
 
 export default defineConfig({
   // Docusaurus resolves `@site/...` to the site root; mirror it so image imports resolve under test.
@@ -14,4 +14,4 @@ export default defineConfig({
     include: ['src/**/*.test.{ts,tsx}'],
     exclude: ['node_modules', 'build', '.docusaurus', '**/*.config.*'],
   },
-});
+})

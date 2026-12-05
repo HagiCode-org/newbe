@@ -1,9 +1,9 @@
-import React from 'react';
-import styles from './index.module.css';
-import { HagicodeConfig, HAGICODE_CONFIG } from '../HagicodeConfig';
+import React from 'react'
+import styles from './index.module.css'
+import { HagicodeConfig, HAGICODE_CONFIG } from '../HagicodeConfig'
 
 interface HagicodeAdHeaderProps {
-  config?: HagicodeConfig;
+  config?: HagicodeConfig
 }
 
 /**
@@ -62,7 +62,7 @@ export default function HagicodeAdHeader({ config = HAGICODE_CONFIG }: HagicodeA
             <span className={styles.ctaButtonText}>{config.modal.ctaButtons.install}</span>
             <span className={styles.ctaButtonGlow}></span>
             <svg className={styles.ctaIcon} width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-              <path d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+              <path d="M13 7l5 5m0 0l-5 5m5-5H6" />
             </svg>
           </a>
           <a
@@ -73,12 +73,12 @@ export default function HagicodeAdHeader({ config = HAGICODE_CONFIG }: HagicodeA
             aria-label={`${config.modal.ctaButtons.video} - opens in new tab`}
           >
             <svg className={styles.playIcon} width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-              <polygon points="5,3 19,12 5,21"/>
+              <polygon points="5,3 19,12 5,21" />
             </svg>
             {config.modal.ctaButtons.video}
           </a>
         </div>
       </div>
     </div>
-  );
+  )
 }

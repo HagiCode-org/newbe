@@ -8,21 +8,21 @@
    ============================================ */
 
 :root {
-  --banner-bg-light: linear-gradient(135deg, #EFF6FF 0%, #DBEAFE 50%, #EFF6FF 100%);
-  --banner-bg-dark: linear-gradient(135deg, #0F172A 0%, #1E293B 50%, #0F172A 100%);
+  --banner-bg-light: linear-gradient(135deg, #eff6ff 0%, #dbeafe 50%, #eff6ff 100%);
+  --banner-bg-dark: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
   --banner-border-light: rgba(59, 130, 246, 0.3);
   --banner-border-dark: rgba(59, 130, 246, 0.4);
-  --banner-text-light: #0F172A;
-  --banner-text-dark: #F1F5F9;
+  --banner-text-light: #0f172a;
+  --banner-text-dark: #f1f5f9;
   --banner-text-muted-light: #475569;
-  --banner-text-muted-dark: #94A3B8;
+  --banner-text-muted-dark: #94a3b8;
   --banner-glass-light: rgba(255, 255, 255, 0.7);
   --banner-glass-dark: rgba(15, 23, 42, 0.6);
   --banner-blob-1: rgba(59, 130, 246, 0.4);
   --banner-blob-2: rgba(249, 115, 22, 0.3);
   --banner-blob-3: rgba(168, 85, 247, 0.25);
-  --banner-cta-primary: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%);
-  --banner-cta-primary-hover: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%);
+  --banner-cta-primary: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  --banner-cta-primary-hover: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
   --banner-cta-secondary-light: rgba(255, 255, 255, 0.9);
   --banner-cta-secondary-dark: rgba(30, 41, 59, 0.8);
 }
@@ -117,7 +117,8 @@
 }
 
 @keyframes blobFloat {
-  0%, 100% {
+  0%,
+  100% {
     transform: translate(0, 0) scale(1);
   }
   33% {
@@ -153,7 +154,8 @@
 }
 
 @keyframes particleFloat {
-  0%, 100% {
+  0%,
+  100% {
     opacity: 0;
     transform: translate(0, 0);
   }
@@ -164,10 +166,7 @@
     opacity: 1;
   }
   50% {
-    transform: translate(
-      calc(var(--x) * 0.1 + 10px),
-      calc(var(--y) * 0.1 - 20px)
-    );
+    transform: translate(calc(var(--x) * 0.1 + 10px), calc(var(--y) * 0.1 - 20px));
   }
 }
 
@@ -178,9 +177,7 @@
 .gridPattern {
   position: absolute;
   inset: 0;
-  background-image:
-    linear-gradient(rgba(59, 130, 246, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(59, 130, 246, 0.03) 1px, transparent 1px);
+  background-image: linear-gradient(rgba(59, 130, 246, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(59, 130, 246, 0.03) 1px, transparent 1px);
   background-size: 20px 20px;
   pointer-events: none;
 }
@@ -192,12 +189,7 @@
 .shineEffect {
   position: absolute;
   inset: 0;
-  background: linear-gradient(
-    90deg,
-    transparent,
-    rgba(255, 255, 255, 0.3),
-    transparent
-  );
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
   transform: translateX(-100%);
   transition: transform 0.8s ease;
   pointer-events: none;
@@ -267,7 +259,7 @@
 .closeButton:hover {
   background: rgba(239, 68, 68, 0.15);
   border-color: rgba(239, 68, 68, 0.3);
-  color: #DC2626;
+  color: #dc2626;
   transform: scale(1.05);
 }
 
@@ -276,7 +268,7 @@
 }
 
 .closeButton:focus-visible {
-  outline: 2px solid #F97316;
+  outline: 2px solid #f97316;
   outline-offset: 2px;
 }
 
@@ -301,7 +293,7 @@
   justify-content: center;
   width: 48px;
   height: 48px;
-  background: linear-gradient(135deg, #3B82F6, #2563EB);
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
   border-radius: 14px;
   box-shadow:
     0 4px 16px rgba(59, 130, 246, 0.3),
@@ -316,7 +308,8 @@
 }
 
 @keyframes iconBounce {
-  0%, 100% {
+  0%,
+  100% {
     transform: translateY(0);
   }
   50% {
@@ -361,7 +354,8 @@
 }
 
 @keyframes orbPulse {
-  0%, 100% {
+  0%,
+  100% {
     transform: scale(1);
     opacity: 0.5;
   }
@@ -395,7 +389,7 @@
 }
 
 .titleHighlight {
-  background: linear-gradient(135deg, #3B82F6, #2563EB);
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -496,7 +490,7 @@
 .ctaSecondary:hover {
   background: rgba(59, 130, 246, 0.1);
   border-color: rgba(59, 130, 246, 0.35);
-  color: #2563EB;
+  color: #2563eb;
   box-shadow: 0 4px 12px rgba(59, 130, 246, 0.15);
   transform: translateY(-2px);
 }
@@ -516,7 +510,7 @@
 }
 
 .ctaButton:focus-visible {
-  outline: 2px solid #F97316;
+  outline: 2px solid #f97316;
   outline-offset: 2px;
 }
 
@@ -552,11 +546,11 @@
 [data-theme='dark'] .closeButton:hover {
   background: rgba(239, 68, 68, 0.2);
   border-color: rgba(239, 68, 68, 0.4);
-  color: #F87171;
+  color: #f87171;
 }
 
 [data-theme='dark'] .iconWrapper {
-  background: linear-gradient(135deg, #3B82F6, #60A5FA);
+  background: linear-gradient(135deg, #3b82f6, #60a5fa);
   box-shadow:
     0 4px 16px rgba(59, 130, 246, 0.4),
     inset 0 1px 0 rgba(255, 255, 255, 0.2);
@@ -579,14 +573,14 @@
 }
 
 [data-theme='dark'] .ctaPrimary {
-  background: linear-gradient(135deg, #3B82F6, #60A5FA);
+  background: linear-gradient(135deg, #3b82f6, #60a5fa);
   box-shadow:
     0 2px 12px rgba(59, 130, 246, 0.4),
     inset 0 1px 0 rgba(255, 255, 255, 0.15);
 }
 
 [data-theme='dark'] .ctaPrimary:hover {
-  background: linear-gradient(135deg, #2563EB, #3B82F6);
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
   box-shadow:
     0 4px 20px rgba(59, 130, 246, 0.5),
     inset 0 1px 0 rgba(255, 255, 255, 0.15);
@@ -594,20 +588,18 @@
 
 [data-theme='dark'] .ctaSecondary {
   background: var(--banner-cta-secondary-dark);
-  color: #E2E8F0;
+  color: #e2e8f0;
   border-color: rgba(100, 116, 139, 0.3);
 }
 
 [data-theme='dark'] .ctaSecondary:hover {
   background: rgba(59, 130, 246, 0.15);
   border-color: rgba(59, 130, 246, 0.4);
-  color: #60A5FA;
+  color: #60a5fa;
 }
 
 [data-theme='dark'] .gridPattern {
-  background-image:
-    linear-gradient(rgba(59, 130, 246, 0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(59, 130, 246, 0.05) 1px, transparent 1px);
+  background-image: linear-gradient(rgba(59, 130, 246, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(59, 130, 246, 0.05) 1px, transparent 1px);
 }
 
 /* ============================================

@@ -1,11 +1,19 @@
 {
   // This file is not used in compilation. It is here just for a nice editor experience.
-  "extends": "@tsconfig/docusaurus/tsconfig.json",
+  // Inlined from @tsconfig/docusaurus@2 (no `extends`): its `baseUrl` makes `vp lint` abort with tsconfig-error.
   "compilerOptions": {
-    "baseUrl": ".",
+    "allowJs": true,
+    "esModuleInterop": true,
+    "jsx": "react",
+    "lib": ["dom"],
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "noEmit": true,
+    "types": ["node", "@docusaurus/module-type-aliases", "@docusaurus/theme-classic"],
     "ignoreDeprecations": "6.0",
     "paths": {
       "@site/*": ["./*"]
-    }
+    },
+    "skipLibCheck": true
   }
 }

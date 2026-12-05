@@ -2,22 +2,22 @@
  * TypeScript type definitions for GithubMirrorLink component
  */
 
-import type { ResolvedMirrorInput, ResolvedMirrorLink } from './config';
+import type { ResolvedMirrorInput, ResolvedMirrorLink } from './config'
 
 /**
  * Props for the main GithubMirrorLink component
  */
 export interface GithubMirrorLinkProps {
   /** Display text for the trigger link */
-  text: string;
+  text: string
   /** GitHub resource URL to mirror */
-  link: string;
+  link: string
   /** Optional repository key used for repository-scoped mirror policy */
-  repositoryKey?: string;
+  repositoryKey?: string
   /** Optional preferred provider order for repository-scoped recommendations */
-  preferredProviders?: string[];
+  preferredProviders?: string[]
   /** Optional resolved direct mirrors produced at documentation generation time */
-  resolvedMirrors?: ResolvedMirrorInput[];
+  resolvedMirrors?: ResolvedMirrorInput[]
 }
 
 /**
@@ -25,11 +25,11 @@ export interface GithubMirrorLinkProps {
  */
 export interface MirrorCardProps {
   /** Resolved mirror entry */
-  mirror: ResolvedMirrorLink;
+  mirror: ResolvedMirrorLink
   /** Callback when copy is clicked */
-  onCopy: (url: string) => Promise<void>;
+  onCopy: (url: string) => Promise<void>
   /** Optional CSS class name */
-  className?: string;
+  className?: string
 }
 
 /**
@@ -37,13 +37,13 @@ export interface MirrorCardProps {
  */
 export interface MirrorSectionProps {
   /** Section title */
-  title: string;
+  title: string
   /** Section icon/emoji */
-  icon: string;
+  icon: string
   /** Mirror cards to render */
-  children: React.ReactNode;
+  children: React.ReactNode
   /** Optional CSS class name */
-  className?: string;
+  className?: string
 }
 
 /**
@@ -51,21 +51,21 @@ export interface MirrorSectionProps {
  */
 export interface ToastProps {
   /** Whether toast is visible */
-  visible: boolean;
+  visible: boolean
   /** Message to display */
-  message: string;
+  message: string
   /** Optional duration in milliseconds (default: 2000) */
-  duration?: number;
+  duration?: number
   /** Callback when toast should be hidden */
-  onHide?: () => void;
+  onHide?: () => void
 }
 
 /**
  * Toast state for managing copy feedback
  */
 export interface ToastState {
-  visible: boolean;
-  message: string;
+  visible: boolean
+  message: string
 }
 
 /**
@@ -73,9 +73,9 @@ export interface ToastState {
  */
 export interface SectionConfig {
   /** Section title */
-  title: string;
+  title: string
   /** Section icon */
-  icon: string;
+  icon: string
   /** Mirrors in this section */
-  mirrors: ResolvedMirrorLink[];
+  mirrors: ResolvedMirrorLink[]
 }

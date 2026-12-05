@@ -14,12 +14,12 @@
   --ad-border-dark: rgba(59, 130, 246, 0.4);
   --ad-glow-light: rgba(59, 130, 246, 0.4);
   --ad-glow-dark: rgba(59, 130, 246, 0.6);
-  --ad-text-light: #0F172A;
-  --ad-text-dark: #F1F5F9;
+  --ad-text-light: #0f172a;
+  --ad-text-dark: #f1f5f9;
   --ad-text-muted-light: #475569;
-  --ad-text-muted-dark: #94A3B8;
-  --ad-cta-primary: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%);
-  --ad-cta-primary-hover: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%);
+  --ad-text-muted-dark: #94a3b8;
+  --ad-cta-primary: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  --ad-cta-primary-hover: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
   --ad-cta-secondary-bg-light: rgba(248, 250, 252, 0.9);
   --ad-cta-secondary-bg-dark: rgba(30, 41, 59, 0.8);
   --ad-shine-light: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
@@ -53,11 +53,10 @@
   inset: 0;
   padding: 1px;
   border-radius: 12px;
-  background: linear-gradient(135deg,
-    rgba(59, 130, 246, 0.5) 0%,
-    rgba(249, 115, 22, 0.3) 50%,
-    rgba(59, 130, 246, 0.5) 100%);
-  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.5) 0%, rgba(249, 115, 22, 0.3) 50%, rgba(59, 130, 246, 0.5) 100%);
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
   -webkit-mask-composite: xor;
   mask-composite: exclude;
   opacity: 0.8;
@@ -86,9 +85,7 @@
   left: 0;
   width: 60%;
   height: 100%;
-  background: radial-gradient(ellipse at left,
-    rgba(59, 130, 246, 0.25) 0%,
-    transparent 70%);
+  background: radial-gradient(ellipse at left, rgba(59, 130, 246, 0.25) 0%, transparent 70%);
   transform: translateY(-50%);
   filter: blur(20px);
   animation: glowPulse 3s ease-in-out infinite;
@@ -101,9 +98,7 @@
   right: 0;
   width: 40%;
   height: 100%;
-  background: radial-gradient(ellipse at right,
-    rgba(249, 115, 22, 0.15) 0%,
-    transparent 70%);
+  background: radial-gradient(ellipse at right, rgba(249, 115, 22, 0.15) 0%, transparent 70%);
   transform: translateY(-50%);
   filter: blur(16px);
   animation: glowPulse 3s ease-in-out infinite 1.5s;
@@ -111,7 +106,8 @@
 }
 
 @keyframes glowPulse {
-  0%, 100% {
+  0%,
+  100% {
     opacity: 0.6;
     transform: translateY(-50%) scaleX(0.95);
   }
@@ -136,7 +132,7 @@
   position: absolute;
   width: 3px;
   height: 3px;
-  background: linear-gradient(135deg, #3B82F6, #60A5FA);
+  background: linear-gradient(135deg, #3b82f6, #60a5fa);
   border-radius: 50%;
   opacity: 0;
   filter: blur(0.5px);
@@ -161,7 +157,8 @@
 }
 
 @keyframes particleFloat1 {
-  0%, 100% {
+  0%,
+  100% {
     opacity: 0;
     transform: translate(0, 0) scale(0.5);
   }
@@ -177,7 +174,8 @@
 }
 
 @keyframes particleFloat2 {
-  0%, 100% {
+  0%,
+  100% {
     opacity: 0;
     transform: translate(0, 0) scale(0.6);
   }
@@ -193,7 +191,8 @@
 }
 
 @keyframes particleFloat3 {
-  0%, 100% {
+  0%,
+  100% {
     opacity: 0;
     transform: translate(0, 0) scale(0.4);
   }
@@ -260,7 +259,8 @@
 }
 
 @keyframes iconFloat {
-  0%, 100% {
+  0%,
+  100% {
     transform: translateY(0) rotate(0deg);
   }
   50% {
@@ -303,7 +303,7 @@
 }
 
 .titleHighlight {
-  background: linear-gradient(135deg, #3B82F6, #2563EB);
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -404,7 +404,7 @@
 .ctaSecondary:hover {
   background: rgba(59, 130, 246, 0.08);
   border-color: rgba(59, 130, 246, 0.3);
-  color: #2563EB;
+  color: #2563eb;
   box-shadow: 0 2px 8px rgba(59, 130, 246, 0.1);
   transform: translateY(-1px);
 }
@@ -426,7 +426,7 @@
 /* Focus Visible States */
 
 .ctaButton:focus-visible {
-  outline: 2px solid #F97316;
+  outline: 2px solid #f97316;
   outline-offset: 2px;
 }
 
@@ -439,10 +439,7 @@
 }
 
 [data-theme='dark'] .headerAdContainer::before {
-  background: linear-gradient(135deg,
-    rgba(59, 130, 246, 0.6) 0%,
-    rgba(249, 115, 22, 0.4) 50%,
-    rgba(59, 130, 246, 0.6) 100%);
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.6) 0%, rgba(249, 115, 22, 0.4) 50%, rgba(59, 130, 246, 0.6) 100%);
 }
 
 [data-theme='dark'] .headerAdContainer:hover {
@@ -453,15 +450,11 @@
 }
 
 [data-theme='dark'] .glowEffect {
-  background: radial-gradient(ellipse at left,
-    rgba(59, 130, 246, 0.35) 0%,
-    transparent 70%);
+  background: radial-gradient(ellipse at left, rgba(59, 130, 246, 0.35) 0%, transparent 70%);
 }
 
 [data-theme='dark'] .glowEffectSecondary {
-  background: radial-gradient(ellipse at right,
-    rgba(249, 115, 22, 0.25) 0%,
-    transparent 70%);
+  background: radial-gradient(ellipse at right, rgba(249, 115, 22, 0.25) 0%, transparent 70%);
 }
 
 [data-theme='dark'] .shineLayer {
@@ -477,14 +470,14 @@
 }
 
 [data-theme='dark'] .ctaPrimary {
-  background: linear-gradient(135deg, #3B82F6 0%, #60A5FA 100%);
+  background: linear-gradient(135deg, #3b82f6 0%, #60a5fa 100%);
   box-shadow:
     0 2px 8px rgba(59, 130, 246, 0.35),
     inset 0 1px 0 rgba(255, 255, 255, 0.15);
 }
 
 [data-theme='dark'] .ctaPrimary:hover {
-  background: linear-gradient(135deg, #2563EB 0%, #3B82F6 100%);
+  background: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%);
   box-shadow:
     0 4px 16px rgba(59, 130, 246, 0.45),
     inset 0 1px 0 rgba(255, 255, 255, 0.15);
@@ -492,18 +485,18 @@
 
 [data-theme='dark'] .ctaSecondary {
   background: var(--ad-cta-secondary-bg-dark);
-  color: #E2E8F0;
+  color: #e2e8f0;
   border-color: rgba(100, 116, 139, 0.3);
 }
 
 [data-theme='dark'] .ctaSecondary:hover {
   background: rgba(59, 130, 246, 0.15);
   border-color: rgba(59, 130, 246, 0.4);
-  color: #60A5FA;
+  color: #60a5fa;
 }
 
 [data-theme='dark'] .particle {
-  background: linear-gradient(135deg, #60A5FA, #93C5FD);
+  background: linear-gradient(135deg, #60a5fa, #93c5fd);
 }
 
 /* ============================================

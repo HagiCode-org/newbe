@@ -1,11 +1,10 @@
 // @ts-check
 // Note: type annotations allow type checking and IDEs autocompletion
 
-import { themes } from 'prism-react-renderer';
-import { hagilightDocusaurus } from '@hagicode/hagilight-docusaurus';
+import { themes } from 'prism-react-renderer'
+import { hagilightDocusaurus } from '@hagicode/hagilight-docusaurus'
 
-const lightCodeTheme = themes.github;
-const darkCodeTheme = themes.dracula;
+const darkCodeTheme = themes.dracula
 
 // Reverse the sidebar items ordering (including nested category items)
 /**
@@ -17,17 +16,16 @@ function reverseSidebarItems(items) {
   const result = items.map((item) => {
     if (item.type === 'category') {
       if (item.label === '随笔') {
-        item.items.reverse();
-        return {...item, items: item.items};
-      }else{
-        return {...item, items: reverseSidebarItems(item.items)};
+        item.items.reverse()
+        return { ...item, items: item.items }
+      } else {
+        return { ...item, items: reverseSidebarItems(item.items) }
       }
     }
-    return item;
-  });
-  return result;
+    return item
+  })
+  return result
 }
-
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -64,9 +62,9 @@ const config = {
   themes: [
     // ... Your other themes.
     [
-      "@easyops-cn/docusaurus-search-local",
+      '@easyops-cn/docusaurus-search-local',
       // /** @type {import("@easyops-cn/docusaurus-search-local").PluginOptions} */
-      ({
+      {
         // ... Your options.
         // `hashed` is recommended as long-term-cache of index file is possible.
         hashed: true,
@@ -75,9 +73,9 @@ const config = {
 
         // For Docs using Chinese, The `language` is recommended to set to:
         // ```
-        language: ["en", "zh"],
+        language: ['en', 'zh'],
         // ```
-      }),
+      },
     ],
   ],
 
@@ -162,9 +160,9 @@ var _mtac = {};
         docs: {
           sidebarPath: './sidebars.js',
           routeBasePath: '/',
-          async sidebarItemsGenerator({defaultSidebarItemsGenerator, ...args}) {
-            const sidebarItems = await defaultSidebarItemsGenerator(args);
-            return reverseSidebarItems(sidebarItems);
+          async sidebarItemsGenerator({ defaultSidebarItemsGenerator, ...args }) {
+            const sidebarItems = await defaultSidebarItemsGenerator(args)
+            return reverseSidebarItems(sidebarItems)
           },
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
@@ -223,11 +221,11 @@ var _mtac = {};
         ],
       },
       prism: {
-        additionalLanguages: ['powershell','csharp','java','sql'],
+        additionalLanguages: ['powershell', 'csharp', 'java', 'sql'],
         theme: darkCodeTheme,
         darkTheme: darkCodeTheme,
-      }
+      },
     }),
-};
+}
 
-export default config;
+export default config

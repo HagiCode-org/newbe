@@ -1,7 +1,7 @@
-import React from 'react';
-import CategoryCard from './CategoryCard';
-import styles from './styles.module.css';
-import { homepageContent } from './config';
+import React from 'react'
+import CategoryCard from './CategoryCard'
+import styles from './styles.module.css'
+import { homepageContent } from './config'
 
 export default function CategoryGrid(): JSX.Element {
   return (
@@ -13,5 +13,5 @@ export default function CategoryGrid(): JSX.Element {
         ))}
       </div>
     </section>
-  );
+  )
 }

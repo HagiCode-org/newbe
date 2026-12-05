@@ -1,8 +1,8 @@
-import React from 'react';
-import LearningPath from './LearningPath';
-import CategoryGrid from './CategoryGrid';
-import FeaturedDocsSection from './FeaturedDocsSection';
-import styles from './styles.module.css';
+import React from 'react'
+import LearningPath from './LearningPath'
+import CategoryGrid from './CategoryGrid'
+import FeaturedDocsSection from './FeaturedDocsSection'
+import styles from './styles.module.css'
 
 /**
  * HomepageContent Component
@@ -22,5 +22,5 @@ export default function HomepageContent(): JSX.Element {
       <CategoryGrid />
       <FeaturedDocsSection />
     </div>
-  );
+  )
 }
