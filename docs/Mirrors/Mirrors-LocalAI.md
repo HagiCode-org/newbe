@@ -20,6 +20,38 @@ LocalAI 是一个开源 AI 引擎，目标是在本地硬件上运行大语言�
 import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 
+## v5.2.0
+
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/addons-index.yaml" text="addons-index.yaml" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/latest-linux-arm64.yml" text="latest-linux-arm64.yml" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/latest-linux.yml" text="latest-linux.yml" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/latest-mac.yml" text="latest-mac.yml" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/latest.yml" text="latest.yml" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/local-ai-v5.2.0-darwin-arm64" text="local-ai-v5.2.0-darwin-arm64" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/local-ai-v5.2.0-linux-amd64" text="local-ai-v5.2.0-linux-amd64" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/local-ai-v5.2.0-linux-arm64" text="local-ai-v5.2.0-linux-arm64" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/local-ai-v5.2.0-windows-amd64.exe" text="local-ai-v5.2.0-windows-amd64.exe" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Android-experimental-debug-key.apk" text="LocalAI-Android-experimental-debug-key.apk" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Android-experimental-debug-key.apk.sha256" text="LocalAI-Android-experimental-debug-key.apk.sha256" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Launcher-5.2.0-arm64-mac.zip" text="LocalAI-Launcher-5.2.0-arm64-mac.zip" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Launcher-5.2.0-arm64-mac.zip.blockmap" text="LocalAI-Launcher-5.2.0-arm64-mac.zip.blockmap" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Launcher-5.2.0-arm64-mac.zip.sha256" text="LocalAI-Launcher-5.2.0-arm64-mac.zip.sha256" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Launcher-arm64.AppImage" text="LocalAI-Launcher-arm64.AppImage" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Launcher-arm64.AppImage.sha256" text="LocalAI-Launcher-arm64.AppImage.sha256" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Launcher-Setup-x64.exe" text="LocalAI-Launcher-Setup-x64.exe" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Launcher-Setup-x64.exe.blockmap" text="LocalAI-Launcher-Setup-x64.exe.blockmap" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Launcher-Setup-x64.exe.sha256" text="LocalAI-Launcher-Setup-x64.exe.sha256" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Launcher-win-x64.zip" text="LocalAI-Launcher-win-x64.zip" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Launcher-win-x64.zip.sha256" text="LocalAI-Launcher-win-x64.zip.sha256" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Launcher-x86_64.AppImage" text="LocalAI-Launcher-x86_64.AppImage" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-Launcher-x86_64.AppImage.sha256" text="LocalAI-Launcher-x86_64.AppImage.sha256" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-v5.2.0-checksums.txt" text="LocalAI-v5.2.0-checksums.txt" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-v5.2.0-source.tar.gz" text="LocalAI-v5.2.0-source.tar.gz" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI.dmg" text="LocalAI.dmg" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI.dmg.sha256" text="LocalAI.dmg.sha256" repositoryKey="mudler/LocalAI" />
+
+
+
 ## v5.1.1
 
 - <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.1.1/addons-index.yaml" text="addons-index.yaml" repositoryKey="mudler/LocalAI" />
@@ -315,6 +347,8 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 
 
+
+
 ## v4.5.4
 
 - <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.5.4/local-ai-launcher-linux.tar.xz" text="local-ai-launcher-linux.tar.xz" repositoryKey="mudler/LocalAI" />
@@ -324,8 +358,6 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 - <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.5.4/LocalAI-v4.5.4-checksums.txt" text="LocalAI-v4.5.4-checksums.txt" repositoryKey="mudler/LocalAI" />
 - <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.5.4/LocalAI-v4.5.4-source.tar.gz" text="LocalAI-v4.5.4-source.tar.gz" repositoryKey="mudler/LocalAI" />
 - <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.5.4/LocalAI.dmg" text="LocalAI.dmg" repositoryKey="mudler/LocalAI" />
-
-
 
 
 
@@ -434,18 +466,6 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 - <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.3.5/LocalAI-v4.3.5-checksums.txt" text="LocalAI-v4.3.5-checksums.txt" repositoryKey="mudler/LocalAI" />
 - <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.3.5/LocalAI-v4.3.5-source.tar.gz" text="LocalAI-v4.3.5-source.tar.gz" repositoryKey="mudler/LocalAI" />
 - <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.3.5/LocalAI.dmg" text="LocalAI.dmg" repositoryKey="mudler/LocalAI" />
-
-
-
-## v4.3.4
-
-- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.3.4/local-ai-launcher-linux.tar.xz" text="local-ai-launcher-linux.tar.xz" repositoryKey="mudler/LocalAI" />
-- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.3.4/local-ai-v4.3.4-darwin-arm64" text="local-ai-v4.3.4-darwin-arm64" repositoryKey="mudler/LocalAI" />
-- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.3.4/local-ai-v4.3.4-linux-amd64" text="local-ai-v4.3.4-linux-amd64" repositoryKey="mudler/LocalAI" />
-- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.3.4/local-ai-v4.3.4-linux-arm64" text="local-ai-v4.3.4-linux-arm64" repositoryKey="mudler/LocalAI" />
-- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.3.4/LocalAI-v4.3.4-checksums.txt" text="LocalAI-v4.3.4-checksums.txt" repositoryKey="mudler/LocalAI" />
-- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.3.4/LocalAI-v4.3.4-source.tar.gz" text="LocalAI-v4.3.4-source.tar.gz" repositoryKey="mudler/LocalAI" />
-- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.3.4/LocalAI.dmg" text="LocalAI.dmg" repositoryKey="mudler/LocalAI" />
 
 
 

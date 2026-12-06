@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T05:44:13.038297+00:00",
-  "recordCount": 3698,
+  "generatedAt": "2026-12-06T05:28:04.759229+00:00",
+  "recordCount": 3700,
   "records": {
     "Eugeny/tabby:v1.0.235:tabby-1.0.235-linux-arm64.AppImage": {
       "syncedAt": "2026-08-22T07:14:26.809Z",
@@ -7250,6 +7250,11 @@
     "desktop/desktop:release-3.7.1:GitHubDesktopSetup-x64.msi": {
       "syncedAt": "2026-11-28T07:50:04.711Z",
       "shareUrl": "https://www.123pan.com/s/zsClvd-dYueA",
+      "status": "synced"
+    },
+    "desktop/desktop:release-3.7.2:GitHubDesktopSetup-x64.exe": {
+      "syncedAt": "2026-12-05T20:31:50.359Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-DVNtA",
       "status": "synced"
     },
     "electron/fiddle:v0.39.0:Electron.Fiddle-0.39.0-arm64.AppImage": {
@@ -17510,6 +17515,11 @@
     "ollama/ollama:v0.40.20-rc0:sha256sum.txt": {
       "syncedAt": "2026-11-29T13:23:50.494Z",
       "shareUrl": "https://www.123pan.com/s/zsClvd-jWheA",
+      "status": "synced"
+    },
+    "ollama/ollama:v0.40.21:Ollama-darwin.zip": {
+      "syncedAt": "2026-12-05T07:56:26.015Z",
+      "shareUrl": "https://www.123pan.com/s/zsClvd-CINcA",
       "status": "synced"
     },
     "ollama/ollama:v0.40.21:OllamaSetup.exe": {
