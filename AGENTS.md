@@ -24,7 +24,7 @@ node --test tests/*.test.cjs
 node scripts/convert-to-avif.mjs <file...>   # PNG/WebP/JPEG under src/assets -> AVIF next to the source
 ```
 
-Requires Node.js 24+. The `node --test` suites (plugin integration and footer checks) have no npm script. Other scripts: `pnpm run serve` (preview a built site), `pnpm run clear`, `pnpm run write-heading-ids`, `pnpm run write-translations`.
+Requires Node.js 24+. `pnpm test` runs `vp test run` (the Vite+ test runner, after the Vite+ migration). The `node --test` suites (plugin integration and footer checks) have no npm script. Other scripts: `pnpm run serve` (preview a built site), `pnpm run clear`, `pnpm run write-heading-ids`, `pnpm run write-translations`.
 
 ## Key Paths
 

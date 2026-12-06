@@ -17,3 +17,15 @@
 ## 社区与联系
 
 QQ 群、微信公众号、Bilibili 等社区与联系入口，请见站点的[相关链接](https://newbe.hagicode.com/links)页面。
+
+## 本地开发
+
+站点基于 Docusaurus 构建，需要 Node.js 24 及以上。pnpm 版本由 `package.json` 的 `packageManager` 固定，首次使用先执行 `corepack enable`。
+
+```bash
+pnpm install
+pnpm run dev        # 本地开发服务器
+pnpm run build      # 生产构建
+pnpm run serve      # 预览构建产物（需先执行 build）
+pnpm test           # 运行测试（vp test run）
+```
