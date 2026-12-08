@@ -623,10 +623,6 @@ Kibana. 国内直接从官网 https://www.elastic.co 下载比较困难，需要
 
 
 
-
-
-
-
 ## 8.17
 
 - [8.17.0](https://mirrors.huaweicloud.com/kibana/8.17.0/)
@@ -640,6 +636,10 @@ Kibana. 国内直接从官网 https://www.elastic.co 下载比较困难，需要
 - [8.17.8](https://mirrors.huaweicloud.com/kibana/8.17.8/)
 - [8.17.9](https://mirrors.huaweicloud.com/kibana/8.17.9/)
 - [8.17.10](https://mirrors.huaweicloud.com/kibana/8.17.10/)
+
+
+
+
 
 
 
@@ -770,6 +770,12 @@ Kibana. 国内直接从官网 https://www.elastic.co 下载比较困难，需要
 - [9.5.5](https://mirrors.huaweicloud.com/kibana/9.5.5/)
 - [9.5.6](https://mirrors.huaweicloud.com/kibana/9.5.6/)
 - [9.5.7](https://mirrors.huaweicloud.com/kibana/9.5.7/)
+
+
+
+## 9.6
+
+- [9.6.0](https://mirrors.huaweicloud.com/kibana/9.6.0/)
 
 
 

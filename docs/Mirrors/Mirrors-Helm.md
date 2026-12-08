@@ -375,6 +375,7 @@ Helm. 国内直接从官网 https://helm.sh 下载比较困难，需要一些技
 - [v3.22.0](https://mirrors.huaweicloud.com/helm/v3.22.0/)
 - [v3.22.0-rc.1](https://mirrors.huaweicloud.com/helm/v3.22.0-rc.1/)
 - [v3.22.1](https://mirrors.huaweicloud.com/helm/v3.22.1/)
+- [v3.22.2](https://mirrors.huaweicloud.com/helm/v3.22.2/)
 
 
 
@@ -418,6 +419,7 @@ Helm. 国内直接从官网 https://helm.sh 下载比较困难，需要一些技
 - [v4.3.0-rc.1](https://mirrors.huaweicloud.com/helm/v4.3.0-rc.1/)
 - [v4.3.1](https://mirrors.huaweicloud.com/helm/v4.3.1/)
 - [v4.3.2](https://mirrors.huaweicloud.com/helm/v4.3.2/)
+- [v4.3.3](https://mirrors.huaweicloud.com/helm/v4.3.3/)
 
 
 

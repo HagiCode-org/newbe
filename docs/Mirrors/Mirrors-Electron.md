@@ -3251,6 +3251,7 @@ Electron. 国内直接从官网 https://electronjs.org/ 下载比较困难，需
 - [46.0.0-alpha.7](https://mirrors.huaweicloud.com/electron/46.0.0-alpha.7/)
 - [46.0.0-alpha.8](https://mirrors.huaweicloud.com/electron/46.0.0-alpha.8/)
 - [46.0.0-alpha.9](https://mirrors.huaweicloud.com/electron/46.0.0-alpha.9/)
+- [46.0.0-beta.1](https://mirrors.huaweicloud.com/electron/46.0.0-beta.1/)
 
 
 
