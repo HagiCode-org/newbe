@@ -45,6 +45,7 @@ Requires Node.js 24+. `pnpm test` runs `vp test run` (the Vite+ test runner, aft
 - Do not re-add `src/theme/Footer`, `themeConfig.footer`, `themeConfig.gtag` or a preset `gtag` option; they duplicate the plugin's footer and analytics.
 - Run `pnpm run typecheck` to validate TypeScript before building.
 - Do not hand-edit `docs/Mirrors/`; change the generator in `tools/` (or its definition JSON) and let `mirror-update` regenerate the pages. `build/` and `.docusaurus/` are gitignored output.
+- Git: workflow form `local-hub-source-2way` (see `hagi:repo-workflow`). Commit on `main`, run `git pull --rebase origin main`, then `git push origin main` to the NAS hub. A bot also commits to GitHub's `main` (`mirror-update.yml`, daily), and `.gitea/workflows/sync-main-2way.yml` merges both ways every 30 minutes. After a relay conflict, merge GitHub's `main` into the clone, fix it, and push to `origin`. Never force-push, and never push to the GitHub remote yourself.
 
 ## Images
 
