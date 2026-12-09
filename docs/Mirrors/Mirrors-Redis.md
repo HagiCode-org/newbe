@@ -486,6 +486,7 @@ Redis. 国内直接从官网 https://redis.io 下载比较困难，需要一些�
 - [redis-8.2.10.tar.gz](https://repo.huaweicloud.com/redis/redis-8.2.10.tar.gz)
 - [redis-8.2.11.tar.gz](https://repo.huaweicloud.com/redis/redis-8.2.11.tar.gz)
 - [redis-8.2.12.tar.gz](https://repo.huaweicloud.com/redis/redis-8.2.12.tar.gz)
+- [redis-8.2.13.tar.gz](https://repo.huaweicloud.com/redis/redis-8.2.13.tar.gz)
 
 
 
@@ -501,6 +502,7 @@ Redis. 国内直接从官网 https://redis.io 下载比较困难，需要一些�
 - [redis-8.4.7.tar.gz](https://repo.huaweicloud.com/redis/redis-8.4.7.tar.gz)
 - [redis-8.4.8.tar.gz](https://repo.huaweicloud.com/redis/redis-8.4.8.tar.gz)
 - [redis-8.4.9.tar.gz](https://repo.huaweicloud.com/redis/redis-8.4.9.tar.gz)
+- [redis-8.4.10.tar.gz](https://repo.huaweicloud.com/redis/redis-8.4.10.tar.gz)
 
 
 
@@ -517,6 +519,7 @@ Redis. 国内直接从官网 https://redis.io 下载比较困难，需要一些�
 - [redis-8.6.7.tar.gz](https://repo.huaweicloud.com/redis/redis-8.6.7.tar.gz)
 - [redis-8.6.8.tar.gz](https://repo.huaweicloud.com/redis/redis-8.6.8.tar.gz)
 - [redis-8.6.9.tar.gz](https://repo.huaweicloud.com/redis/redis-8.6.9.tar.gz)
+- [redis-8.6.10.tar.gz](https://repo.huaweicloud.com/redis/redis-8.6.10.tar.gz)
 
 
 
@@ -529,6 +532,7 @@ Redis. 国内直接从官网 https://redis.io 下载比较困难，需要一些�
 - [redis-8.8.3.tar.gz](https://repo.huaweicloud.com/redis/redis-8.8.3.tar.gz)
 - [redis-8.8.4.tar.gz](https://repo.huaweicloud.com/redis/redis-8.8.4.tar.gz)
 - [redis-8.8.5.tar.gz](https://repo.huaweicloud.com/redis/redis-8.8.5.tar.gz)
+- [redis-8.8.6.tar.gz](https://repo.huaweicloud.com/redis/redis-8.8.6.tar.gz)
 
 
 
@@ -541,6 +545,7 @@ Redis. 国内直接从官网 https://redis.io 下载比较困难，需要一些�
 - [redis-8.10.2.tar.gz](https://repo.huaweicloud.com/redis/redis-8.10.2.tar.gz)
 - [redis-8.10.3.tar.gz](https://repo.huaweicloud.com/redis/redis-8.10.3.tar.gz)
 - [redis-8.10.4.tar.gz](https://repo.huaweicloud.com/redis/redis-8.10.4.tar.gz)
+- [redis-8.10.5.tar.gz](https://repo.huaweicloud.com/redis/redis-8.10.5.tar.gz)
 
 
 
@@ -551,6 +556,7 @@ Redis. 国内直接从官网 https://redis.io 下载比较困难，需要一些�
 - [redis-8.12-rc3.tar.gz](https://repo.huaweicloud.com/redis/redis-8.12-rc3.tar.gz)
 - [redis-8.12.0.tar.gz](https://repo.huaweicloud.com/redis/redis-8.12.0.tar.gz)
 - [redis-8.12.1.tar.gz](https://repo.huaweicloud.com/redis/redis-8.12.1.tar.gz)
+- [redis-8.12.2.tar.gz](https://repo.huaweicloud.com/redis/redis-8.12.2.tar.gz)
 
 
 

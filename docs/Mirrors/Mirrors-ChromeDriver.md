@@ -3295,6 +3295,7 @@ ChromeDriver 可用于 Android 上的 Chrome 和桌面版 Chrome（Mac、Linux�
 - [159.0.8154.13](https://mirrors.huaweicloud.com/chromedriver/159.0.8154.13/)
 - [159.0.8154.2](https://mirrors.huaweicloud.com/chromedriver/159.0.8154.2/)
 - [159.0.8154.33](https://mirrors.huaweicloud.com/chromedriver/159.0.8154.33/)
+- [159.0.8154.59](https://mirrors.huaweicloud.com/chromedriver/159.0.8154.59/)
 - [159.0.8154.6](https://mirrors.huaweicloud.com/chromedriver/159.0.8154.6/)
 
 
@@ -3360,6 +3361,8 @@ ChromeDriver 可用于 Android 上的 Chrome 和桌面版 Chrome（Mac、Linux�
 - [161.0.8205.0](https://mirrors.huaweicloud.com/chromedriver/161.0.8205.0/)
 - [161.0.8206.0](https://mirrors.huaweicloud.com/chromedriver/161.0.8206.0/)
 - [161.0.8207.0](https://mirrors.huaweicloud.com/chromedriver/161.0.8207.0/)
+- [161.0.8208.0](https://mirrors.huaweicloud.com/chromedriver/161.0.8208.0/)
+- [161.0.8209.0](https://mirrors.huaweicloud.com/chromedriver/161.0.8209.0/)
 
 
 
