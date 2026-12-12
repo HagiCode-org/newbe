@@ -18,6 +18,14 @@ KeeAnywhere是一个KeePass插件，提供对云存储供应商（云驱动器�
 import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 
+## v2.4.0
+
+- <GithubMirrorLink link="https://github.com/Kyrodan/KeeAnywhere/releases/download/v2.4.0/KeeAnywhere-2.4.0.plgx" text="KeeAnywhere-2.4.0.plgx" repositoryKey="Kyrodan/KeeAnywhere" />
+- <GithubMirrorLink link="https://github.com/Kyrodan/KeeAnywhere/releases/download/v2.4.0/KeeAnywhere-2.4.0.zip" text="KeeAnywhere-2.4.0.zip" repositoryKey="Kyrodan/KeeAnywhere" />
+- <GithubMirrorLink link="https://github.com/Kyrodan/KeeAnywhere/releases/download/v2.4.0/keepass-plugin-keeanywhere.2.4.0.nupkg" text="keepass-plugin-keeanywhere.2.4.0.nupkg" repositoryKey="Kyrodan/KeeAnywhere" />
+
+
+
 ## v2.4.0-beta.3
 
 - <GithubMirrorLink link="https://github.com/Kyrodan/KeeAnywhere/releases/download/v2.4.0-beta.3/KeeAnywhere-2.4.0-beta.3.plgx" text="KeeAnywhere-2.4.0-beta.3.plgx" repositoryKey="Kyrodan/KeeAnywhere" />
