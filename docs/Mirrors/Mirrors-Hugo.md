@@ -18,6 +18,37 @@ Hugo 是由 Go 语言实现的静态网站生成器。简单、易用、高效�
 import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 
+## v0.172.2
+
+- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_checksums.txt" text="hugo_0.172.2_checksums.txt" repositoryKey="gohugoio/hugo" />
+- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_darwin-universal.pkg" text="hugo_0.172.2_darwin-universal.pkg" repositoryKey="gohugoio/hugo" />
+- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_dragonfly-amd64.tar.gz" text="hugo_0.172.2_dragonfly-amd64.tar.gz" repositoryKey="gohugoio/hugo" />
+- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_freebsd-amd64.tar.gz" text="hugo_0.172.2_freebsd-amd64.tar.gz" repositoryKey="gohugoio/hugo" />
+- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_Linux-64bit.tar.gz" text="hugo_0.172.2_Linux-64bit.tar.gz" repositoryKey="gohugoio/hugo" />
+- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_linux-amd64.deb" text="hugo_0.172.2_linux-amd64.deb" repositoryKey="gohugoio/hugo" />
+- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_linux-amd64.tar.gz" text="hugo_0.172.2_linux-amd64.tar.gz" repositoryKey="gohugoio/hugo" />
+- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_linux-arm.tar.gz" text="hugo_0.172.2_linux-arm.tar.gz" repositoryKey="gohugoio/hugo" />
+- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_linux-arm64.deb" text="hugo_0.172.2_linux-arm64.deb" repositoryKey="gohugoio/hugo" />
+- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_linux-arm64.tar.gz" text="hugo_0.172.2_linux-arm64.tar.gz" repositoryKey="gohugoio/hugo" />
+- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_netbsd-amd64.tar.gz" text="hugo_0.172.2_netbsd-amd64.tar.gz" repositoryKey="gohugoio/hugo" />
+- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_openbsd-amd64.tar.gz" text="hugo_0.172.2_openbsd-amd64.tar.gz" repositoryKey="gohugoio/hugo" />
+- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_solaris-amd64.tar.gz" text="hugo_0.172.2_solaris-amd64.tar.gz" repositoryKey="gohugoio/hugo" />
+- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_windows-amd64.zip" text="hugo_0.172.2_windows-amd64.zip" repositoryKey="gohugoio/hugo" />
+- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_windows-arm64.zip" text="hugo_0.172.2_windows-arm64.zip" repositoryKey="gohugoio/hugo" />
+- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_extended_0.172.2_Linux-64bit.tar.gz" text="hugo_extended_0.172.2_Linux-64bit.tar.gz" repositoryKey="gohugoio/hugo" />
+- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_extended_0.172.2_linux-amd64.deb" text="hugo_extended_0.172.2_linux-amd64.deb" repositoryKey="gohugoio/hugo" />
+- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_extended_0.172.2_linux-amd64.tar.gz" text="hugo_extended_0.172.2_linux-amd64.tar.gz" repositoryKey="gohugoio/hugo" />
+- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_extended_0.172.2_linux-arm64.tar.gz" text="hugo_extended_0.172.2_linux-arm64.tar.gz" repositoryKey="gohugoio/hugo" />
+- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_extended_0.172.2_windows-amd64.zip" text="hugo_extended_0.172.2_windows-amd64.zip" repositoryKey="gohugoio/hugo" />
+- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_withdeploy_0.172.2_darwin-universal.pkg" text="hugo_withdeploy_0.172.2_darwin-universal.pkg" repositoryKey="gohugoio/hugo" />
+- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_withdeploy_0.172.2_linux-amd64.deb" text="hugo_withdeploy_0.172.2_linux-amd64.deb" repositoryKey="gohugoio/hugo" />
+- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_withdeploy_0.172.2_linux-amd64.tar.gz" text="hugo_withdeploy_0.172.2_linux-amd64.tar.gz" repositoryKey="gohugoio/hugo" />
+- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_withdeploy_0.172.2_linux-arm64.deb" text="hugo_withdeploy_0.172.2_linux-arm64.deb" repositoryKey="gohugoio/hugo" />
+- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_withdeploy_0.172.2_linux-arm64.tar.gz" text="hugo_withdeploy_0.172.2_linux-arm64.tar.gz" repositoryKey="gohugoio/hugo" />
+- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_withdeploy_0.172.2_windows-amd64.zip" text="hugo_withdeploy_0.172.2_windows-amd64.zip" repositoryKey="gohugoio/hugo" />
+
+
+
 ## v0.172.1
 
 - <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.172.1/hugo_0.172.1_checksums.txt" text="hugo_0.172.1_checksums.txt" repositoryKey="gohugoio/hugo" />
@@ -727,6 +758,8 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 
 
+
+
 ## v0.161.1
 
 - <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.161.1/hugo_0.161.1_checksums.txt" text="hugo_0.161.1_checksums.txt" repositoryKey="gohugoio/hugo" />
@@ -765,8 +798,6 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 - <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.161.1/hugo_withdeploy_0.161.1_linux-arm64.deb" text="hugo_withdeploy_0.161.1_linux-arm64.deb" repositoryKey="gohugoio/hugo" />
 - <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.161.1/hugo_withdeploy_0.161.1_linux-arm64.tar.gz" text="hugo_withdeploy_0.161.1_linux-arm64.tar.gz" repositoryKey="gohugoio/hugo" />
 - <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.161.1/hugo_withdeploy_0.161.1_windows-amd64.zip" text="hugo_withdeploy_0.161.1_windows-amd64.zip" repositoryKey="gohugoio/hugo" />
-
-
 
 
 
@@ -1101,40 +1132,6 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 - <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.156.0/hugo_extended_withdeploy_0.156.0_linux-arm64.deb" text="hugo_extended_withdeploy_0.156.0_linux-arm64.deb" repositoryKey="gohugoio/hugo" />
 - <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.156.0/hugo_extended_withdeploy_0.156.0_linux-arm64.tar.gz" text="hugo_extended_withdeploy_0.156.0_linux-arm64.tar.gz" repositoryKey="gohugoio/hugo" />
 - <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.156.0/hugo_extended_withdeploy_0.156.0_windows-amd64.zip" text="hugo_extended_withdeploy_0.156.0_windows-amd64.zip" repositoryKey="gohugoio/hugo" />
-
-
-
-## v0.155.3
-
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_0.155.3_checksums.txt" text="hugo_0.155.3_checksums.txt" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_0.155.3_darwin-universal.pkg" text="hugo_0.155.3_darwin-universal.pkg" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_0.155.3_dragonfly-amd64.tar.gz" text="hugo_0.155.3_dragonfly-amd64.tar.gz" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_0.155.3_freebsd-amd64.tar.gz" text="hugo_0.155.3_freebsd-amd64.tar.gz" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_0.155.3_Linux-64bit.tar.gz" text="hugo_0.155.3_Linux-64bit.tar.gz" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_0.155.3_linux-amd64.deb" text="hugo_0.155.3_linux-amd64.deb" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_0.155.3_linux-amd64.tar.gz" text="hugo_0.155.3_linux-amd64.tar.gz" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_0.155.3_linux-arm.tar.gz" text="hugo_0.155.3_linux-arm.tar.gz" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_0.155.3_linux-arm64.deb" text="hugo_0.155.3_linux-arm64.deb" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_0.155.3_linux-arm64.tar.gz" text="hugo_0.155.3_linux-arm64.tar.gz" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_0.155.3_netbsd-amd64.tar.gz" text="hugo_0.155.3_netbsd-amd64.tar.gz" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_0.155.3_openbsd-amd64.tar.gz" text="hugo_0.155.3_openbsd-amd64.tar.gz" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_0.155.3_solaris-amd64.tar.gz" text="hugo_0.155.3_solaris-amd64.tar.gz" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_0.155.3_windows-amd64.zip" text="hugo_0.155.3_windows-amd64.zip" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_0.155.3_windows-arm64.zip" text="hugo_0.155.3_windows-arm64.zip" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_extended_0.155.3_darwin-universal.pkg" text="hugo_extended_0.155.3_darwin-universal.pkg" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_extended_0.155.3_Linux-64bit.tar.gz" text="hugo_extended_0.155.3_Linux-64bit.tar.gz" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_extended_0.155.3_linux-amd64.deb" text="hugo_extended_0.155.3_linux-amd64.deb" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_extended_0.155.3_linux-amd64.tar.gz" text="hugo_extended_0.155.3_linux-amd64.tar.gz" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_extended_0.155.3_linux-arm64.deb" text="hugo_extended_0.155.3_linux-arm64.deb" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_extended_0.155.3_linux-arm64.tar.gz" text="hugo_extended_0.155.3_linux-arm64.tar.gz" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_extended_0.155.3_windows-amd64.zip" text="hugo_extended_0.155.3_windows-amd64.zip" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_extended_withdeploy_0.155.3_darwin-universal.pkg" text="hugo_extended_withdeploy_0.155.3_darwin-universal.pkg" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_extended_withdeploy_0.155.3_Linux-64bit.tar.gz" text="hugo_extended_withdeploy_0.155.3_Linux-64bit.tar.gz" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_extended_withdeploy_0.155.3_linux-amd64.deb" text="hugo_extended_withdeploy_0.155.3_linux-amd64.deb" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_extended_withdeploy_0.155.3_linux-amd64.tar.gz" text="hugo_extended_withdeploy_0.155.3_linux-amd64.tar.gz" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_extended_withdeploy_0.155.3_linux-arm64.deb" text="hugo_extended_withdeploy_0.155.3_linux-arm64.deb" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_extended_withdeploy_0.155.3_linux-arm64.tar.gz" text="hugo_extended_withdeploy_0.155.3_linux-arm64.tar.gz" repositoryKey="gohugoio/hugo" />
-- <GithubMirrorLink link="https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_extended_withdeploy_0.155.3_windows-amd64.zip" text="hugo_extended_withdeploy_0.155.3_windows-amd64.zip" repositoryKey="gohugoio/hugo" />
 
 
 
