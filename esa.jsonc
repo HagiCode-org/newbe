@@ -5,6 +5,6 @@
   "buildCommand": "pnpm run build",
   "assets": {
     "directory": "./build",
-    "notFoundStrategy": "singlePageApplication"
+    "notFoundStrategy": "404Page"
   }
 }
