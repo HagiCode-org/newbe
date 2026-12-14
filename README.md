@@ -29,3 +29,16 @@ pnpm run build      # 生产构建
 pnpm run serve      # 预览构建产物（需先执行 build）
 pnpm test           # 运行测试（vp test run）
 ```
+
+## 目录
+
+```text
+docs/                 文章与文档内容（docs/Mirrors/ 由生成器产出，不手改）
+i18n/zh/              中文翻译
+src/                  站点定制（组件、页面、样式、资源）
+static/               原样发布的静态文件（如图标）
+tests/                node:test 测试（HagiLight 集成、图片格式等）
+tools/                镜像生成器（Python，Pipenv / invoke）
+scripts/              维护脚本（AVIF 转换、registry 检查）
+docusaurus.config.mjs Docusaurus 配置
+```
