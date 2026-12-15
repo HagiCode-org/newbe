@@ -20,6 +20,62 @@ cc-switch 是一个面向 Claude Code、Codex、OpenCode、Gemini CLI 等工具�
 import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 
+## v4.0.56
+
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-Linux-arm64.AppImage" text="CC-Switch-v4.0.56-Linux-arm64.AppImage" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-Linux-arm64.AppImage.sig" text="CC-Switch-v4.0.56-Linux-arm64.AppImage.sig" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-Linux-arm64.deb" text="CC-Switch-v4.0.56-Linux-arm64.deb" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-Linux-arm64.deb.sig" text="CC-Switch-v4.0.56-Linux-arm64.deb.sig" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-Linux-arm64.rpm" text="CC-Switch-v4.0.56-Linux-arm64.rpm" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-Linux-arm64.rpm.sig" text="CC-Switch-v4.0.56-Linux-arm64.rpm.sig" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-Linux-x86_64.AppImage" text="CC-Switch-v4.0.56-Linux-x86_64.AppImage" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-Linux-x86_64.AppImage.sig" text="CC-Switch-v4.0.56-Linux-x86_64.AppImage.sig" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-Linux-x86_64.deb" text="CC-Switch-v4.0.56-Linux-x86_64.deb" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-Linux-x86_64.deb.sig" text="CC-Switch-v4.0.56-Linux-x86_64.deb.sig" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-Linux-x86_64.rpm" text="CC-Switch-v4.0.56-Linux-x86_64.rpm" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-Linux-x86_64.rpm.sig" text="CC-Switch-v4.0.56-Linux-x86_64.rpm.sig" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-macOS.dmg" text="CC-Switch-v4.0.56-macOS.dmg" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-macOS.tar.gz" text="CC-Switch-v4.0.56-macOS.tar.gz" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-macOS.tar.gz.sig" text="CC-Switch-v4.0.56-macOS.tar.gz.sig" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-macOS.zip" text="CC-Switch-v4.0.56-macOS.zip" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-Windows-arm64-Portable.zip" text="CC-Switch-v4.0.56-Windows-arm64-Portable.zip" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-Windows-arm64.msi" text="CC-Switch-v4.0.56-Windows-arm64.msi" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-Windows-arm64.msi.sig" text="CC-Switch-v4.0.56-Windows-arm64.msi.sig" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-Windows-Portable.zip" text="CC-Switch-v4.0.56-Windows-Portable.zip" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-Windows.msi" text="CC-Switch-v4.0.56-Windows.msi" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.56/CC-Switch-v4.0.56-Windows.msi.sig" text="CC-Switch-v4.0.56-Windows.msi.sig" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.56/latest.json" text="latest.json" repositoryKey="farion1231/cc-switch" />
+
+
+
+## v4.0.55
+
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-Linux-arm64.AppImage" text="CC-Switch-v4.0.55-Linux-arm64.AppImage" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-Linux-arm64.AppImage.sig" text="CC-Switch-v4.0.55-Linux-arm64.AppImage.sig" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-Linux-arm64.deb" text="CC-Switch-v4.0.55-Linux-arm64.deb" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-Linux-arm64.deb.sig" text="CC-Switch-v4.0.55-Linux-arm64.deb.sig" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-Linux-arm64.rpm" text="CC-Switch-v4.0.55-Linux-arm64.rpm" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-Linux-arm64.rpm.sig" text="CC-Switch-v4.0.55-Linux-arm64.rpm.sig" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-Linux-x86_64.AppImage" text="CC-Switch-v4.0.55-Linux-x86_64.AppImage" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-Linux-x86_64.AppImage.sig" text="CC-Switch-v4.0.55-Linux-x86_64.AppImage.sig" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-Linux-x86_64.deb" text="CC-Switch-v4.0.55-Linux-x86_64.deb" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-Linux-x86_64.deb.sig" text="CC-Switch-v4.0.55-Linux-x86_64.deb.sig" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-Linux-x86_64.rpm" text="CC-Switch-v4.0.55-Linux-x86_64.rpm" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-Linux-x86_64.rpm.sig" text="CC-Switch-v4.0.55-Linux-x86_64.rpm.sig" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-macOS.dmg" text="CC-Switch-v4.0.55-macOS.dmg" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-macOS.tar.gz" text="CC-Switch-v4.0.55-macOS.tar.gz" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-macOS.tar.gz.sig" text="CC-Switch-v4.0.55-macOS.tar.gz.sig" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-macOS.zip" text="CC-Switch-v4.0.55-macOS.zip" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-Windows-arm64-Portable.zip" text="CC-Switch-v4.0.55-Windows-arm64-Portable.zip" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-Windows-arm64.msi" text="CC-Switch-v4.0.55-Windows-arm64.msi" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-Windows-arm64.msi.sig" text="CC-Switch-v4.0.55-Windows-arm64.msi.sig" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-Windows-Portable.zip" text="CC-Switch-v4.0.55-Windows-Portable.zip" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-Windows.msi" text="CC-Switch-v4.0.55-Windows.msi" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.55/CC-Switch-v4.0.55-Windows.msi.sig" text="CC-Switch-v4.0.55-Windows.msi.sig" repositoryKey="farion1231/cc-switch" />
+- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.55/latest.json" text="latest.json" repositoryKey="farion1231/cc-switch" />
+
+
+
 ## v4.0.54
 
 - <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.54/CC-Switch-v4.0.54-Linux-arm64.AppImage" text="CC-Switch-v4.0.54-Linux-arm64.AppImage" repositoryKey="farion1231/cc-switch" />
@@ -524,6 +580,8 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 
 
+
+
 ## v4.0.36
 
 - <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.36/CC-Switch-v4.0.36-Linux-arm64.AppImage" text="CC-Switch-v4.0.36-Linux-arm64.AppImage" repositoryKey="farion1231/cc-switch" />
@@ -577,8 +635,6 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 - <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.35/CC-Switch-v4.0.35-Windows.msi" text="CC-Switch-v4.0.35-Windows.msi" repositoryKey="farion1231/cc-switch" />
 - <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.35/CC-Switch-v4.0.35-Windows.msi.sig" text="CC-Switch-v4.0.35-Windows.msi.sig" repositoryKey="farion1231/cc-switch" />
 - <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.35/latest.json" text="latest.json" repositoryKey="farion1231/cc-switch" />
-
-
 
 
 
@@ -803,62 +859,6 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 - <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.27/CC-Switch-v4.0.27-Windows.msi" text="CC-Switch-v4.0.27-Windows.msi" repositoryKey="farion1231/cc-switch" />
 - <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.27/CC-Switch-v4.0.27-Windows.msi.sig" text="CC-Switch-v4.0.27-Windows.msi.sig" repositoryKey="farion1231/cc-switch" />
 - <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.27/latest.json" text="latest.json" repositoryKey="farion1231/cc-switch" />
-
-
-
-## v4.0.26
-
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.26/CC-Switch-v4.0.26-Linux-arm64.AppImage" text="CC-Switch-v4.0.26-Linux-arm64.AppImage" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.26/CC-Switch-v4.0.26-Linux-arm64.AppImage.sig" text="CC-Switch-v4.0.26-Linux-arm64.AppImage.sig" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.26/CC-Switch-v4.0.26-Linux-arm64.deb" text="CC-Switch-v4.0.26-Linux-arm64.deb" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.26/CC-Switch-v4.0.26-Linux-arm64.deb.sig" text="CC-Switch-v4.0.26-Linux-arm64.deb.sig" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.26/CC-Switch-v4.0.26-Linux-arm64.rpm" text="CC-Switch-v4.0.26-Linux-arm64.rpm" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.26/CC-Switch-v4.0.26-Linux-arm64.rpm.sig" text="CC-Switch-v4.0.26-Linux-arm64.rpm.sig" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.26/CC-Switch-v4.0.26-Linux-x86_64.AppImage" text="CC-Switch-v4.0.26-Linux-x86_64.AppImage" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.26/CC-Switch-v4.0.26-Linux-x86_64.AppImage.sig" text="CC-Switch-v4.0.26-Linux-x86_64.AppImage.sig" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.26/CC-Switch-v4.0.26-Linux-x86_64.deb" text="CC-Switch-v4.0.26-Linux-x86_64.deb" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.26/CC-Switch-v4.0.26-Linux-x86_64.deb.sig" text="CC-Switch-v4.0.26-Linux-x86_64.deb.sig" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.26/CC-Switch-v4.0.26-Linux-x86_64.rpm" text="CC-Switch-v4.0.26-Linux-x86_64.rpm" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.26/CC-Switch-v4.0.26-Linux-x86_64.rpm.sig" text="CC-Switch-v4.0.26-Linux-x86_64.rpm.sig" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.26/CC-Switch-v4.0.26-macOS.dmg" text="CC-Switch-v4.0.26-macOS.dmg" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.26/CC-Switch-v4.0.26-macOS.tar.gz" text="CC-Switch-v4.0.26-macOS.tar.gz" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.26/CC-Switch-v4.0.26-macOS.tar.gz.sig" text="CC-Switch-v4.0.26-macOS.tar.gz.sig" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.26/CC-Switch-v4.0.26-macOS.zip" text="CC-Switch-v4.0.26-macOS.zip" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.26/CC-Switch-v4.0.26-Windows-arm64-Portable.zip" text="CC-Switch-v4.0.26-Windows-arm64-Portable.zip" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.26/CC-Switch-v4.0.26-Windows-arm64.msi" text="CC-Switch-v4.0.26-Windows-arm64.msi" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.26/CC-Switch-v4.0.26-Windows-arm64.msi.sig" text="CC-Switch-v4.0.26-Windows-arm64.msi.sig" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.26/CC-Switch-v4.0.26-Windows-Portable.zip" text="CC-Switch-v4.0.26-Windows-Portable.zip" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.26/CC-Switch-v4.0.26-Windows.msi" text="CC-Switch-v4.0.26-Windows.msi" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.26/CC-Switch-v4.0.26-Windows.msi.sig" text="CC-Switch-v4.0.26-Windows.msi.sig" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.26/latest.json" text="latest.json" repositoryKey="farion1231/cc-switch" />
-
-
-
-## v4.0.25
-
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.25/CC-Switch-v4.0.25-Linux-arm64.AppImage" text="CC-Switch-v4.0.25-Linux-arm64.AppImage" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.25/CC-Switch-v4.0.25-Linux-arm64.AppImage.sig" text="CC-Switch-v4.0.25-Linux-arm64.AppImage.sig" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.25/CC-Switch-v4.0.25-Linux-arm64.deb" text="CC-Switch-v4.0.25-Linux-arm64.deb" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.25/CC-Switch-v4.0.25-Linux-arm64.deb.sig" text="CC-Switch-v4.0.25-Linux-arm64.deb.sig" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.25/CC-Switch-v4.0.25-Linux-arm64.rpm" text="CC-Switch-v4.0.25-Linux-arm64.rpm" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.25/CC-Switch-v4.0.25-Linux-arm64.rpm.sig" text="CC-Switch-v4.0.25-Linux-arm64.rpm.sig" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.25/CC-Switch-v4.0.25-Linux-x86_64.AppImage" text="CC-Switch-v4.0.25-Linux-x86_64.AppImage" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.25/CC-Switch-v4.0.25-Linux-x86_64.AppImage.sig" text="CC-Switch-v4.0.25-Linux-x86_64.AppImage.sig" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.25/CC-Switch-v4.0.25-Linux-x86_64.deb" text="CC-Switch-v4.0.25-Linux-x86_64.deb" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.25/CC-Switch-v4.0.25-Linux-x86_64.deb.sig" text="CC-Switch-v4.0.25-Linux-x86_64.deb.sig" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.25/CC-Switch-v4.0.25-Linux-x86_64.rpm" text="CC-Switch-v4.0.25-Linux-x86_64.rpm" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.25/CC-Switch-v4.0.25-Linux-x86_64.rpm.sig" text="CC-Switch-v4.0.25-Linux-x86_64.rpm.sig" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.25/CC-Switch-v4.0.25-macOS.dmg" text="CC-Switch-v4.0.25-macOS.dmg" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.25/CC-Switch-v4.0.25-macOS.tar.gz" text="CC-Switch-v4.0.25-macOS.tar.gz" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.25/CC-Switch-v4.0.25-macOS.tar.gz.sig" text="CC-Switch-v4.0.25-macOS.tar.gz.sig" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.25/CC-Switch-v4.0.25-macOS.zip" text="CC-Switch-v4.0.25-macOS.zip" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.25/CC-Switch-v4.0.25-Windows-arm64-Portable.zip" text="CC-Switch-v4.0.25-Windows-arm64-Portable.zip" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.25/CC-Switch-v4.0.25-Windows-arm64.msi" text="CC-Switch-v4.0.25-Windows-arm64.msi" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.25/CC-Switch-v4.0.25-Windows-arm64.msi.sig" text="CC-Switch-v4.0.25-Windows-arm64.msi.sig" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.25/CC-Switch-v4.0.25-Windows-Portable.zip" text="CC-Switch-v4.0.25-Windows-Portable.zip" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.25/CC-Switch-v4.0.25-Windows.msi" text="CC-Switch-v4.0.25-Windows.msi" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.25/CC-Switch-v4.0.25-Windows.msi.sig" text="CC-Switch-v4.0.25-Windows.msi.sig" repositoryKey="farion1231/cc-switch" />
-- <GithubMirrorLink link="https://github.com/farion1231/cc-switch/releases/download/v4.0.25/latest.json" text="latest.json" repositoryKey="farion1231/cc-switch" />
 
 
 

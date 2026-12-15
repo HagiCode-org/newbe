@@ -379,6 +379,7 @@ RabbitMQ. 国内直接从官网 https://www.rabbitmq.com 下载比较困难，�
 - [v4.3.6](https://repo.huaweicloud.com/rabbitmq-server/v4.3.6/)
 - [v4.3.7](https://repo.huaweicloud.com/rabbitmq-server/v4.3.7/)
 - [v4.3.8](https://repo.huaweicloud.com/rabbitmq-server/v4.3.8/)
+- [v4.3.9](https://repo.huaweicloud.com/rabbitmq-server/v4.3.9/)
 
 
 
@@ -386,6 +387,7 @@ RabbitMQ. 国内直接从官网 https://www.rabbitmq.com 下载比较困难，�
 
 - [v4.4.0](https://repo.huaweicloud.com/rabbitmq-server/v4.4.0/)
 - [v4.4.1](https://repo.huaweicloud.com/rabbitmq-server/v4.4.1/)
+- [v4.4.2](https://repo.huaweicloud.com/rabbitmq-server/v4.4.2/)
 
 
 

@@ -3263,6 +3263,7 @@ Electron. 国内直接从官网 https://electronjs.org/ 下载比较困难，需
 - [46.0.0-beta.1](https://mirrors.huaweicloud.com/electron/46.0.0-beta.1/)
 - [46.0.0-beta.2](https://mirrors.huaweicloud.com/electron/46.0.0-beta.2/)
 - [46.0.0-beta.3](https://mirrors.huaweicloud.com/electron/46.0.0-beta.3/)
+- [46.0.0-beta.4](https://mirrors.huaweicloud.com/electron/46.0.0-beta.4/)
 
 
 
