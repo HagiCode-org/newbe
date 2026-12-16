@@ -20,6 +20,37 @@ LocalAI 是一个开源 AI 引擎，目标是在本地硬件上运行大语言�
 import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 
+## dev-master
+
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/dev-master/latest-linux-arm64.yml" text="latest-linux-arm64.yml" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/dev-master/latest-linux.yml" text="latest-linux.yml" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/dev-master/latest-mac.yml" text="latest-mac.yml" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/dev-master/latest.yml" text="latest.yml" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/dev-master/local-ai-master-darwin-arm64" text="local-ai-master-darwin-arm64" repositoryKey="mudler/LocalAI" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-PsheA", "paidShareUrl": null, "isLatest": true, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-11-15T19:05:55.543Z"}]} />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/dev-master/local-ai-master-darwin-arm64.sha256" text="local-ai-master-darwin-arm64.sha256" repositoryKey="mudler/LocalAI" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-5uBcA", "paidShareUrl": null, "isLatest": true, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-11-17T16:19:31.170Z"}, {"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-JYJtA", "paidShareUrl": null, "isLatest": true, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-11-16T22:34:57.782Z"}, {"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-SuBcA", "paidShareUrl": null, "isLatest": true, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-11-16T15:30:03.601Z"}, {"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-TJNcA", "paidShareUrl": null, "isLatest": true, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-11-17T21:27:34.498Z"}, {"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-YDmtA", "paidShareUrl": null, "isLatest": true, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-11-18T13:33:35.502Z"}, {"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-qRmtA", "paidShareUrl": null, "isLatest": true, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-11-15T19:06:04.616Z"}]} />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/dev-master/local-ai-master-linux-amd64" text="local-ai-master-linux-amd64" repositoryKey="mudler/LocalAI" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-2SNeA", "paidShareUrl": null, "isLatest": true, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-11-15T19:06:54.159Z"}]} />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/dev-master/local-ai-master-linux-amd64.sha256" text="local-ai-master-linux-amd64.sha256" repositoryKey="mudler/LocalAI" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-quBcA", "paidShareUrl": null, "isLatest": true, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-11-18T13:34:20.426Z"}, {"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-w5ocA", "paidShareUrl": null, "isLatest": true, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-11-16T22:35:47.623Z"}]} />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/dev-master/local-ai-master-linux-arm64" text="local-ai-master-linux-arm64" repositoryKey="mudler/LocalAI" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-6sheA", "paidShareUrl": null, "isLatest": true, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-11-17T21:29:15.198Z"}, {"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-NJmeA", "paidShareUrl": null, "isLatest": true, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-11-16T22:36:23.724Z"}]} />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/dev-master/local-ai-master-linux-arm64.sha256" text="local-ai-master-linux-arm64.sha256" repositoryKey="mudler/LocalAI" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-vCueA", "paidShareUrl": null, "isLatest": true, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-11-18T13:50:13.692Z"}]} />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/dev-master/local-ai-master-windows-amd64.exe" text="local-ai-master-windows-amd64.exe" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/dev-master/local-ai-master-windows-amd64.exe.sha256" text="local-ai-master-windows-amd64.exe.sha256" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/dev-master/LocalAI-Android-dev-debug-key.apk" text="LocalAI-Android-dev-debug-key.apk" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/dev-master/LocalAI-Android-dev-debug-key.apk.sha256" text="LocalAI-Android-dev-debug-key.apk.sha256" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/dev-master/LocalAI-Launcher-dev-arm64-mac.zip" text="LocalAI-Launcher-dev-arm64-mac.zip" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/dev-master/LocalAI-Launcher-dev-arm64-mac.zip.sha256" text="LocalAI-Launcher-dev-arm64-mac.zip.sha256" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/dev-master/LocalAI-Launcher-dev-arm64.AppImage" text="LocalAI-Launcher-dev-arm64.AppImage" repositoryKey="mudler/LocalAI" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-0U6cA", "paidShareUrl": null, "isLatest": true, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-11-15T19:08:25.101Z"}]} />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/dev-master/LocalAI-Launcher-dev-arm64.AppImage.sha256" text="LocalAI-Launcher-dev-arm64.AppImage.sha256" repositoryKey="mudler/LocalAI" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-e5ocA", "paidShareUrl": null, "isLatest": true, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-11-17T16:21:18.126Z"}, {"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-g5ocA", "paidShareUrl": null, "isLatest": true, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-11-15T19:08:34.363Z"}]} />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/dev-master/LocalAI-Launcher-dev-Setup-x64.exe" text="LocalAI-Launcher-dev-Setup-x64.exe" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/dev-master/LocalAI-Launcher-dev-Setup-x64.exe.sha256" text="LocalAI-Launcher-dev-Setup-x64.exe.sha256" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/dev-master/LocalAI-Launcher-dev-win-x64.zip" text="LocalAI-Launcher-dev-win-x64.zip" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/dev-master/LocalAI-Launcher-dev-win-x64.zip.sha256" text="LocalAI-Launcher-dev-win-x64.zip.sha256" repositoryKey="mudler/LocalAI" />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/dev-master/LocalAI-Launcher-dev-x86_64.AppImage" text="LocalAI-Launcher-dev-x86_64.AppImage" repositoryKey="mudler/LocalAI" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-F5ocA", "paidShareUrl": null, "isLatest": true, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-11-15T19:09:05.933Z"}]} />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/dev-master/LocalAI-Launcher-dev-x86_64.AppImage.sha256" text="LocalAI-Launcher-dev-x86_64.AppImage.sha256" repositoryKey="mudler/LocalAI" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-6RmtA", "paidShareUrl": null, "isLatest": true, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-11-15T19:09:12.873Z"}, {"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-cSNeA", "paidShareUrl": null, "isLatest": true, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-11-17T16:37:07.644Z"}]} />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/dev-master/LocalAI-Launcher-dev.dmg" text="LocalAI-Launcher-dev.dmg" repositoryKey="mudler/LocalAI" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-sSNeA", "paidShareUrl": null, "isLatest": true, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-11-15T19:09:45.053Z"}]} />
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/dev-master/LocalAI-Launcher-dev.dmg.sha256" text="LocalAI-Launcher-dev.dmg.sha256" repositoryKey="mudler/LocalAI" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-Y5ocA", "paidShareUrl": null, "isLatest": true, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-11-17T16:37:49.624Z"}]} />
+
+
+
 ## v5.2.0
 
 - <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.2.0/addons-index.yaml" text="addons-index.yaml" repositoryKey="mudler/LocalAI" />
@@ -335,6 +366,8 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 
 
+
+
 ## v4.5.5
 
 - <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.5.5/local-ai-launcher-linux.tar.xz" text="local-ai-launcher-linux.tar.xz" repositoryKey="mudler/LocalAI" />
@@ -344,8 +377,6 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 - <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.5.5/LocalAI-v4.5.5-checksums.txt" text="LocalAI-v4.5.5-checksums.txt" repositoryKey="mudler/LocalAI" />
 - <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.5.5/LocalAI-v4.5.5-source.tar.gz" text="LocalAI-v4.5.5-source.tar.gz" repositoryKey="mudler/LocalAI" />
 - <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.5.5/LocalAI.dmg" text="LocalAI.dmg" repositoryKey="mudler/LocalAI" />
-
-
 
 
 
@@ -454,18 +485,6 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 - <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.3.6/LocalAI-v4.3.6-checksums.txt" text="LocalAI-v4.3.6-checksums.txt" repositoryKey="mudler/LocalAI" />
 - <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.3.6/LocalAI-v4.3.6-source.tar.gz" text="LocalAI-v4.3.6-source.tar.gz" repositoryKey="mudler/LocalAI" />
 - <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.3.6/LocalAI.dmg" text="LocalAI.dmg" repositoryKey="mudler/LocalAI" />
-
-
-
-## v4.3.5
-
-- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.3.5/local-ai-launcher-linux.tar.xz" text="local-ai-launcher-linux.tar.xz" repositoryKey="mudler/LocalAI" />
-- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.3.5/local-ai-v4.3.5-darwin-arm64" text="local-ai-v4.3.5-darwin-arm64" repositoryKey="mudler/LocalAI" />
-- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.3.5/local-ai-v4.3.5-linux-amd64" text="local-ai-v4.3.5-linux-amd64" repositoryKey="mudler/LocalAI" />
-- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.3.5/local-ai-v4.3.5-linux-arm64" text="local-ai-v4.3.5-linux-arm64" repositoryKey="mudler/LocalAI" />
-- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.3.5/LocalAI-v4.3.5-checksums.txt" text="LocalAI-v4.3.5-checksums.txt" repositoryKey="mudler/LocalAI" />
-- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.3.5/LocalAI-v4.3.5-source.tar.gz" text="LocalAI-v4.3.5-source.tar.gz" repositoryKey="mudler/LocalAI" />
-- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v4.3.5/LocalAI.dmg" text="LocalAI.dmg" repositoryKey="mudler/LocalAI" />
 
 
 

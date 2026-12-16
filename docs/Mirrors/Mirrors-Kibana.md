@@ -770,6 +770,7 @@ Kibana. 国内直接从官网 https://www.elastic.co 下载比较困难，需要
 - [9.5.5](https://mirrors.huaweicloud.com/kibana/9.5.5/)
 - [9.5.6](https://mirrors.huaweicloud.com/kibana/9.5.6/)
 - [9.5.7](https://mirrors.huaweicloud.com/kibana/9.5.7/)
+- [9.5.8](https://mirrors.huaweicloud.com/kibana/9.5.8/)
 
 
 
