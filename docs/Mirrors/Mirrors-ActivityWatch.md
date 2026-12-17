@@ -17,6 +17,215 @@ ActivityWatch. 国内直接从官网 https://github.com/ActivityWatch/activitywa
 import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 
+## v0.14.4b2
+
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-linux-x86_64-manylinux_2_28.AppImage" text="activitywatch-linux-x86_64-manylinux_2_28.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-linux-x86_64.AppImage" text="activitywatch-linux-x86_64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-0.14.4b2-darwin-aarch64.app.tar.gz" text="activitywatch-tauri-0.14.4b2-darwin-aarch64.app.tar.gz" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-0.14.4b2-darwin-aarch64.app.tar.gz.sig" text="activitywatch-tauri-0.14.4b2-darwin-aarch64.app.tar.gz.sig" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-0.14.4b2-darwin-x86_64.app.tar.gz" text="activitywatch-tauri-0.14.4b2-darwin-x86_64.app.tar.gz" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-0.14.4b2-darwin-x86_64.app.tar.gz.sig" text="activitywatch-tauri-0.14.4b2-darwin-x86_64.app.tar.gz.sig" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-0.14.4b2-linux-aarch64-deb.deb" text="activitywatch-tauri-0.14.4b2-linux-aarch64-deb.deb" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-0.14.4b2-linux-aarch64-deb.deb.sig" text="activitywatch-tauri-0.14.4b2-linux-aarch64-deb.deb.sig" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-0.14.4b2-linux-aarch64-rpm.rpm" text="activitywatch-tauri-0.14.4b2-linux-aarch64-rpm.rpm" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-0.14.4b2-linux-aarch64-rpm.rpm.sig" text="activitywatch-tauri-0.14.4b2-linux-aarch64-rpm.rpm.sig" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-0.14.4b2-linux-aarch64.AppImage" text="activitywatch-tauri-0.14.4b2-linux-aarch64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-0.14.4b2-linux-aarch64.AppImage.sig" text="activitywatch-tauri-0.14.4b2-linux-aarch64.AppImage.sig" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-0.14.4b2-linux-x86_64-deb.deb" text="activitywatch-tauri-0.14.4b2-linux-x86_64-deb.deb" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-0.14.4b2-linux-x86_64-deb.deb.sig" text="activitywatch-tauri-0.14.4b2-linux-x86_64-deb.deb.sig" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-0.14.4b2-linux-x86_64-rpm.rpm" text="activitywatch-tauri-0.14.4b2-linux-x86_64-rpm.rpm" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-0.14.4b2-linux-x86_64-rpm.rpm.sig" text="activitywatch-tauri-0.14.4b2-linux-x86_64-rpm.rpm.sig" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-0.14.4b2-linux-x86_64.AppImage" text="activitywatch-tauri-0.14.4b2-linux-x86_64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-0.14.4b2-linux-x86_64.AppImage.sig" text="activitywatch-tauri-0.14.4b2-linux-x86_64.AppImage.sig" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-v0.14.4b2-linux-aarch64.AppImage" text="activitywatch-tauri-v0.14.4b2-linux-aarch64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-v0.14.4b2-linux-aarch64.deb" text="activitywatch-tauri-v0.14.4b2-linux-aarch64.deb" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-v0.14.4b2-linux-aarch64.rpm" text="activitywatch-tauri-v0.14.4b2-linux-aarch64.rpm" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-v0.14.4b2-linux-aarch64.zip" text="activitywatch-tauri-v0.14.4b2-linux-aarch64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-v0.14.4b2-linux-x86_64.AppImage" text="activitywatch-tauri-v0.14.4b2-linux-x86_64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-v0.14.4b2-linux-x86_64.deb" text="activitywatch-tauri-v0.14.4b2-linux-x86_64.deb" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-v0.14.4b2-linux-x86_64.rpm" text="activitywatch-tauri-v0.14.4b2-linux-x86_64.rpm" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-v0.14.4b2-linux-x86_64.zip" text="activitywatch-tauri-v0.14.4b2-linux-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-v0.14.4b2-macos-arm64.dmg" text="activitywatch-tauri-v0.14.4b2-macos-arm64.dmg" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-v0.14.4b2-macos-arm64.zip" text="activitywatch-tauri-v0.14.4b2-macos-arm64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-v0.14.4b2-macos-x86_64.dmg" text="activitywatch-tauri-v0.14.4b2-macos-x86_64.dmg" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-v0.14.4b2-macos-x86_64.zip" text="activitywatch-tauri-v0.14.4b2-macos-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-v0.14.4b2-windows-aarch64-setup.exe" text="activitywatch-tauri-v0.14.4b2-windows-aarch64-setup.exe" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-v0.14.4b2-windows-aarch64.zip" text="activitywatch-tauri-v0.14.4b2-windows-aarch64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-v0.14.4b2-windows-x86_64-setup.exe" text="activitywatch-tauri-v0.14.4b2-windows-x86_64-setup.exe" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-tauri-v0.14.4b2-windows-x86_64.zip" text="activitywatch-tauri-v0.14.4b2-windows-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-v0.14.4b2-linux-x86_64-manylinux_2_28.zip" text="activitywatch-v0.14.4b2-linux-x86_64-manylinux_2_28.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-v0.14.4b2-linux-x86_64.deb" text="activitywatch-v0.14.4b2-linux-x86_64.deb" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-v0.14.4b2-linux-x86_64.zip" text="activitywatch-v0.14.4b2-linux-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-v0.14.4b2-macos-arm64.dmg" text="activitywatch-v0.14.4b2-macos-arm64.dmg" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-v0.14.4b2-macos-arm64.zip" text="activitywatch-v0.14.4b2-macos-arm64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-v0.14.4b2-macos-x86_64.dmg" text="activitywatch-v0.14.4b2-macos-x86_64.dmg" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-v0.14.4b2-macos-x86_64.zip" text="activitywatch-v0.14.4b2-macos-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-v0.14.4b2-windows-x86_64-setup.exe" text="activitywatch-v0.14.4b2-windows-x86_64-setup.exe" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/activitywatch-v0.14.4b2-windows-x86_64.zip" text="activitywatch-v0.14.4b2-windows-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b2/latest.json" text="latest.json" repositoryKey="ActivityWatch/activitywatch" />
+
+
+
+## v0.14.2b1
+
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-linux-x86_64-manylinux_2_28.AppImage" text="activitywatch-linux-x86_64-manylinux_2_28.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-linux-x86_64.AppImage" text="activitywatch-linux-x86_64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-tauri-0.14.2b1-darwin-aarch64.app.tar.gz" text="activitywatch-tauri-0.14.2b1-darwin-aarch64.app.tar.gz" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-tauri-0.14.2b1-darwin-aarch64.app.tar.gz.sig" text="activitywatch-tauri-0.14.2b1-darwin-aarch64.app.tar.gz.sig" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-tauri-0.14.2b1-darwin-x86_64.app.tar.gz" text="activitywatch-tauri-0.14.2b1-darwin-x86_64.app.tar.gz" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-tauri-0.14.2b1-darwin-x86_64.app.tar.gz.sig" text="activitywatch-tauri-0.14.2b1-darwin-x86_64.app.tar.gz.sig" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-tauri-0.14.2b1-linux-aarch64.AppImage" text="activitywatch-tauri-0.14.2b1-linux-aarch64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-tauri-0.14.2b1-linux-aarch64.AppImage.sig" text="activitywatch-tauri-0.14.2b1-linux-aarch64.AppImage.sig" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-tauri-0.14.2b1-linux-x86_64.AppImage" text="activitywatch-tauri-0.14.2b1-linux-x86_64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-tauri-0.14.2b1-linux-x86_64.AppImage.sig" text="activitywatch-tauri-0.14.2b1-linux-x86_64.AppImage.sig" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-tauri-v0.14.2b1-linux-aarch64.AppImage" text="activitywatch-tauri-v0.14.2b1-linux-aarch64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-tauri-v0.14.2b1-linux-aarch64.deb" text="activitywatch-tauri-v0.14.2b1-linux-aarch64.deb" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-tauri-v0.14.2b1-linux-aarch64.rpm" text="activitywatch-tauri-v0.14.2b1-linux-aarch64.rpm" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-tauri-v0.14.2b1-linux-aarch64.zip" text="activitywatch-tauri-v0.14.2b1-linux-aarch64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-tauri-v0.14.2b1-linux-x86_64.AppImage" text="activitywatch-tauri-v0.14.2b1-linux-x86_64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-tauri-v0.14.2b1-linux-x86_64.deb" text="activitywatch-tauri-v0.14.2b1-linux-x86_64.deb" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-tauri-v0.14.2b1-linux-x86_64.rpm" text="activitywatch-tauri-v0.14.2b1-linux-x86_64.rpm" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-tauri-v0.14.2b1-linux-x86_64.zip" text="activitywatch-tauri-v0.14.2b1-linux-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-tauri-v0.14.2b1-macos-arm64.dmg" text="activitywatch-tauri-v0.14.2b1-macos-arm64.dmg" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-tauri-v0.14.2b1-macos-arm64.zip" text="activitywatch-tauri-v0.14.2b1-macos-arm64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-tauri-v0.14.2b1-macos-x86_64.dmg" text="activitywatch-tauri-v0.14.2b1-macos-x86_64.dmg" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-tauri-v0.14.2b1-macos-x86_64.zip" text="activitywatch-tauri-v0.14.2b1-macos-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-tauri-v0.14.2b1-windows-aarch64-setup.exe" text="activitywatch-tauri-v0.14.2b1-windows-aarch64-setup.exe" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-tauri-v0.14.2b1-windows-aarch64.zip" text="activitywatch-tauri-v0.14.2b1-windows-aarch64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-tauri-v0.14.2b1-windows-x86_64-setup.exe" text="activitywatch-tauri-v0.14.2b1-windows-x86_64-setup.exe" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-tauri-v0.14.2b1-windows-x86_64.zip" text="activitywatch-tauri-v0.14.2b1-windows-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-v0.14.2b1-linux-x86_64-manylinux_2_28.zip" text="activitywatch-v0.14.2b1-linux-x86_64-manylinux_2_28.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-v0.14.2b1-linux-x86_64.deb" text="activitywatch-v0.14.2b1-linux-x86_64.deb" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-v0.14.2b1-linux-x86_64.zip" text="activitywatch-v0.14.2b1-linux-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-v0.14.2b1-macos-arm64.dmg" text="activitywatch-v0.14.2b1-macos-arm64.dmg" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-v0.14.2b1-macos-arm64.zip" text="activitywatch-v0.14.2b1-macos-arm64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-v0.14.2b1-macos-x86_64.dmg" text="activitywatch-v0.14.2b1-macos-x86_64.dmg" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-v0.14.2b1-macos-x86_64.zip" text="activitywatch-v0.14.2b1-macos-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-v0.14.2b1-windows-x86_64-setup.exe" text="activitywatch-v0.14.2b1-windows-x86_64-setup.exe" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/activitywatch-v0.14.2b1-windows-x86_64.zip" text="activitywatch-v0.14.2b1-windows-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.2b1/latest.json" text="latest.json" repositoryKey="ActivityWatch/activitywatch" />
+
+
+
+## v0.14.1b1
+
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-linux-x86_64-manylinux_2_28.AppImage" text="activitywatch-linux-x86_64-manylinux_2_28.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-linux-x86_64.AppImage" text="activitywatch-linux-x86_64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-tauri-0.14.1b1-darwin-aarch64.app.tar.gz" text="activitywatch-tauri-0.14.1b1-darwin-aarch64.app.tar.gz" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-tauri-0.14.1b1-darwin-aarch64.app.tar.gz.sig" text="activitywatch-tauri-0.14.1b1-darwin-aarch64.app.tar.gz.sig" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-tauri-0.14.1b1-darwin-x86_64.app.tar.gz" text="activitywatch-tauri-0.14.1b1-darwin-x86_64.app.tar.gz" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-tauri-0.14.1b1-darwin-x86_64.app.tar.gz.sig" text="activitywatch-tauri-0.14.1b1-darwin-x86_64.app.tar.gz.sig" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-tauri-0.14.1b1-linux-aarch64.AppImage" text="activitywatch-tauri-0.14.1b1-linux-aarch64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-tauri-0.14.1b1-linux-aarch64.AppImage.sig" text="activitywatch-tauri-0.14.1b1-linux-aarch64.AppImage.sig" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-tauri-0.14.1b1-linux-x86_64.AppImage" text="activitywatch-tauri-0.14.1b1-linux-x86_64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-tauri-0.14.1b1-linux-x86_64.AppImage.sig" text="activitywatch-tauri-0.14.1b1-linux-x86_64.AppImage.sig" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-tauri-v0.14.1b1-linux-aarch64.AppImage" text="activitywatch-tauri-v0.14.1b1-linux-aarch64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-tauri-v0.14.1b1-linux-aarch64.deb" text="activitywatch-tauri-v0.14.1b1-linux-aarch64.deb" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-tauri-v0.14.1b1-linux-aarch64.rpm" text="activitywatch-tauri-v0.14.1b1-linux-aarch64.rpm" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-tauri-v0.14.1b1-linux-aarch64.zip" text="activitywatch-tauri-v0.14.1b1-linux-aarch64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-tauri-v0.14.1b1-linux-x86_64.AppImage" text="activitywatch-tauri-v0.14.1b1-linux-x86_64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-tauri-v0.14.1b1-linux-x86_64.deb" text="activitywatch-tauri-v0.14.1b1-linux-x86_64.deb" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-tauri-v0.14.1b1-linux-x86_64.rpm" text="activitywatch-tauri-v0.14.1b1-linux-x86_64.rpm" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-tauri-v0.14.1b1-linux-x86_64.zip" text="activitywatch-tauri-v0.14.1b1-linux-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-tauri-v0.14.1b1-macos-arm64.dmg" text="activitywatch-tauri-v0.14.1b1-macos-arm64.dmg" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-tauri-v0.14.1b1-macos-arm64.zip" text="activitywatch-tauri-v0.14.1b1-macos-arm64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-tauri-v0.14.1b1-macos-x86_64.dmg" text="activitywatch-tauri-v0.14.1b1-macos-x86_64.dmg" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-tauri-v0.14.1b1-macos-x86_64.zip" text="activitywatch-tauri-v0.14.1b1-macos-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-tauri-v0.14.1b1-windows-x86_64-setup.exe" text="activitywatch-tauri-v0.14.1b1-windows-x86_64-setup.exe" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-tauri-v0.14.1b1-windows-x86_64.zip" text="activitywatch-tauri-v0.14.1b1-windows-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-v0.14.1b1-linux-x86_64-manylinux_2_28.zip" text="activitywatch-v0.14.1b1-linux-x86_64-manylinux_2_28.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-v0.14.1b1-linux-x86_64.deb" text="activitywatch-v0.14.1b1-linux-x86_64.deb" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-v0.14.1b1-linux-x86_64.zip" text="activitywatch-v0.14.1b1-linux-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-v0.14.1b1-macos-arm64.dmg" text="activitywatch-v0.14.1b1-macos-arm64.dmg" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-v0.14.1b1-macos-arm64.zip" text="activitywatch-v0.14.1b1-macos-arm64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-v0.14.1b1-macos-x86_64.dmg" text="activitywatch-v0.14.1b1-macos-x86_64.dmg" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-v0.14.1b1-macos-x86_64.zip" text="activitywatch-v0.14.1b1-macos-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-v0.14.1b1-windows-x86_64-setup.exe" text="activitywatch-v0.14.1b1-windows-x86_64-setup.exe" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/activitywatch-v0.14.1b1-windows-x86_64.zip" text="activitywatch-v0.14.1b1-windows-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.1b1/latest.json" text="latest.json" repositoryKey="ActivityWatch/activitywatch" />
+
+
+
+## v0.14.0b10
+
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-linux-x86_64-manylinux_2_28.AppImage" text="activitywatch-linux-x86_64-manylinux_2_28.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-linux-x86_64.AppImage" text="activitywatch-linux-x86_64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-tauri-0.14.0b10-darwin-aarch64.app.tar.gz" text="activitywatch-tauri-0.14.0b10-darwin-aarch64.app.tar.gz" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-tauri-0.14.0b10-darwin-aarch64.app.tar.gz.sig" text="activitywatch-tauri-0.14.0b10-darwin-aarch64.app.tar.gz.sig" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-tauri-0.14.0b10-darwin-x86_64.app.tar.gz" text="activitywatch-tauri-0.14.0b10-darwin-x86_64.app.tar.gz" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-tauri-0.14.0b10-darwin-x86_64.app.tar.gz.sig" text="activitywatch-tauri-0.14.0b10-darwin-x86_64.app.tar.gz.sig" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-tauri-0.14.0b10-linux-aarch64.AppImage" text="activitywatch-tauri-0.14.0b10-linux-aarch64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-tauri-0.14.0b10-linux-aarch64.AppImage.sig" text="activitywatch-tauri-0.14.0b10-linux-aarch64.AppImage.sig" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-tauri-0.14.0b10-linux-x86_64.AppImage" text="activitywatch-tauri-0.14.0b10-linux-x86_64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-tauri-0.14.0b10-linux-x86_64.AppImage.sig" text="activitywatch-tauri-0.14.0b10-linux-x86_64.AppImage.sig" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-tauri-v0.14.0b10-linux-aarch64.AppImage" text="activitywatch-tauri-v0.14.0b10-linux-aarch64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-tauri-v0.14.0b10-linux-aarch64.deb" text="activitywatch-tauri-v0.14.0b10-linux-aarch64.deb" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-tauri-v0.14.0b10-linux-aarch64.rpm" text="activitywatch-tauri-v0.14.0b10-linux-aarch64.rpm" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-tauri-v0.14.0b10-linux-aarch64.zip" text="activitywatch-tauri-v0.14.0b10-linux-aarch64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-tauri-v0.14.0b10-linux-x86_64.AppImage" text="activitywatch-tauri-v0.14.0b10-linux-x86_64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-tauri-v0.14.0b10-linux-x86_64.deb" text="activitywatch-tauri-v0.14.0b10-linux-x86_64.deb" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-tauri-v0.14.0b10-linux-x86_64.rpm" text="activitywatch-tauri-v0.14.0b10-linux-x86_64.rpm" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-tauri-v0.14.0b10-linux-x86_64.zip" text="activitywatch-tauri-v0.14.0b10-linux-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-tauri-v0.14.0b10-macos-arm64.dmg" text="activitywatch-tauri-v0.14.0b10-macos-arm64.dmg" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-tauri-v0.14.0b10-macos-arm64.zip" text="activitywatch-tauri-v0.14.0b10-macos-arm64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-tauri-v0.14.0b10-macos-x86_64.dmg" text="activitywatch-tauri-v0.14.0b10-macos-x86_64.dmg" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-tauri-v0.14.0b10-macos-x86_64.zip" text="activitywatch-tauri-v0.14.0b10-macos-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-tauri-v0.14.0b10-windows-x86_64-setup.exe" text="activitywatch-tauri-v0.14.0b10-windows-x86_64-setup.exe" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-tauri-v0.14.0b10-windows-x86_64.zip" text="activitywatch-tauri-v0.14.0b10-windows-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-v0.14.0b10-linux-x86_64-manylinux_2_28.zip" text="activitywatch-v0.14.0b10-linux-x86_64-manylinux_2_28.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-v0.14.0b10-linux-x86_64.deb" text="activitywatch-v0.14.0b10-linux-x86_64.deb" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-v0.14.0b10-linux-x86_64.zip" text="activitywatch-v0.14.0b10-linux-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-v0.14.0b10-macos-arm64.dmg" text="activitywatch-v0.14.0b10-macos-arm64.dmg" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-v0.14.0b10-macos-arm64.zip" text="activitywatch-v0.14.0b10-macos-arm64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-v0.14.0b10-macos-x86_64.dmg" text="activitywatch-v0.14.0b10-macos-x86_64.dmg" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-v0.14.0b10-macos-x86_64.zip" text="activitywatch-v0.14.0b10-macos-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-v0.14.0b10-windows-x86_64-setup.exe" text="activitywatch-v0.14.0b10-windows-x86_64-setup.exe" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/activitywatch-v0.14.0b10-windows-x86_64.zip" text="activitywatch-v0.14.0b10-windows-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b10/latest.json" text="latest.json" repositoryKey="ActivityWatch/activitywatch" />
+
+
+
+## v0.14.0b9
+
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-linux-x86_64-manylinux_2_28.AppImage" text="activitywatch-linux-x86_64-manylinux_2_28.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-linux-x86_64.AppImage" text="activitywatch-linux-x86_64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-tauri-0.14.0b9-darwin-aarch64.app.tar.gz" text="activitywatch-tauri-0.14.0b9-darwin-aarch64.app.tar.gz" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-tauri-0.14.0b9-darwin-aarch64.app.tar.gz.sig" text="activitywatch-tauri-0.14.0b9-darwin-aarch64.app.tar.gz.sig" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-tauri-0.14.0b9-darwin-x86_64.app.tar.gz" text="activitywatch-tauri-0.14.0b9-darwin-x86_64.app.tar.gz" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-tauri-0.14.0b9-darwin-x86_64.app.tar.gz.sig" text="activitywatch-tauri-0.14.0b9-darwin-x86_64.app.tar.gz.sig" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-tauri-0.14.0b9-linux-aarch64.AppImage" text="activitywatch-tauri-0.14.0b9-linux-aarch64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-tauri-0.14.0b9-linux-aarch64.AppImage.sig" text="activitywatch-tauri-0.14.0b9-linux-aarch64.AppImage.sig" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-tauri-0.14.0b9-linux-x86_64.AppImage" text="activitywatch-tauri-0.14.0b9-linux-x86_64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-tauri-0.14.0b9-linux-x86_64.AppImage.sig" text="activitywatch-tauri-0.14.0b9-linux-x86_64.AppImage.sig" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-tauri-0.14.0b9-windows-x86_64.exe" text="activitywatch-tauri-0.14.0b9-windows-x86_64.exe" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-tauri-0.14.0b9-windows-x86_64.exe.sig" text="activitywatch-tauri-0.14.0b9-windows-x86_64.exe.sig" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-tauri-v0.14.0b9-linux-aarch64.AppImage" text="activitywatch-tauri-v0.14.0b9-linux-aarch64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-tauri-v0.14.0b9-linux-aarch64.deb" text="activitywatch-tauri-v0.14.0b9-linux-aarch64.deb" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-tauri-v0.14.0b9-linux-aarch64.rpm" text="activitywatch-tauri-v0.14.0b9-linux-aarch64.rpm" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-tauri-v0.14.0b9-linux-aarch64.zip" text="activitywatch-tauri-v0.14.0b9-linux-aarch64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-tauri-v0.14.0b9-linux-x86_64.AppImage" text="activitywatch-tauri-v0.14.0b9-linux-x86_64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-tauri-v0.14.0b9-linux-x86_64.deb" text="activitywatch-tauri-v0.14.0b9-linux-x86_64.deb" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-tauri-v0.14.0b9-linux-x86_64.rpm" text="activitywatch-tauri-v0.14.0b9-linux-x86_64.rpm" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-tauri-v0.14.0b9-linux-x86_64.zip" text="activitywatch-tauri-v0.14.0b9-linux-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-tauri-v0.14.0b9-macos-arm64.dmg" text="activitywatch-tauri-v0.14.0b9-macos-arm64.dmg" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-tauri-v0.14.0b9-macos-arm64.zip" text="activitywatch-tauri-v0.14.0b9-macos-arm64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-tauri-v0.14.0b9-macos-x86_64.dmg" text="activitywatch-tauri-v0.14.0b9-macos-x86_64.dmg" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-tauri-v0.14.0b9-macos-x86_64.zip" text="activitywatch-tauri-v0.14.0b9-macos-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-tauri-v0.14.0b9-windows-x86_64-setup.exe" text="activitywatch-tauri-v0.14.0b9-windows-x86_64-setup.exe" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-tauri-v0.14.0b9-windows-x86_64.zip" text="activitywatch-tauri-v0.14.0b9-windows-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-v0.14.0b9-linux-x86_64-manylinux_2_28.zip" text="activitywatch-v0.14.0b9-linux-x86_64-manylinux_2_28.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-v0.14.0b9-linux-x86_64.deb" text="activitywatch-v0.14.0b9-linux-x86_64.deb" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-v0.14.0b9-linux-x86_64.zip" text="activitywatch-v0.14.0b9-linux-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-v0.14.0b9-macos-arm64.dmg" text="activitywatch-v0.14.0b9-macos-arm64.dmg" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-v0.14.0b9-macos-arm64.zip" text="activitywatch-v0.14.0b9-macos-arm64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-v0.14.0b9-macos-x86_64.dmg" text="activitywatch-v0.14.0b9-macos-x86_64.dmg" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-v0.14.0b9-macos-x86_64.zip" text="activitywatch-v0.14.0b9-macos-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-v0.14.0b9-windows-x86_64-setup.exe" text="activitywatch-v0.14.0b9-windows-x86_64-setup.exe" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/activitywatch-v0.14.0b9-windows-x86_64.zip" text="activitywatch-v0.14.0b9-windows-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
+- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.0b9/latest.json" text="latest.json" repositoryKey="ActivityWatch/activitywatch" />
+
+
+
 ## v0.14.3
 
 - <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.3/activitywatch-linux-x86_64-manylinux_2_28.AppImage" text="activitywatch-linux-x86_64-manylinux_2_28.AppImage" repositoryKey="ActivityWatch/activitywatch" />
@@ -556,6 +765,8 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 
 
+
+
 ## v0.13.2
 
 - <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.13.2/activitywatch-linux-x86_64.AppImage" text="activitywatch-linux-x86_64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
@@ -616,8 +827,6 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 
 
-
-
 ## v0.12.3b17
 
 - <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b17/activitywatch-linux-x86_64.AppImage" text="activitywatch-linux-x86_64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
@@ -675,66 +884,6 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 - <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b13/activitywatch-v0.12.3b13-macos-x86_64.zip" text="activitywatch-v0.12.3b13-macos-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
 - <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b13/activitywatch-v0.12.3b13-windows-x86_64-setup.exe" text="activitywatch-v0.12.3b13-windows-x86_64-setup.exe" repositoryKey="ActivityWatch/activitywatch" />
 - <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b13/activitywatch-v0.12.3b13-windows-x86_64.zip" text="activitywatch-v0.12.3b13-windows-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
-
-
-
-## v0.12.3b12
-
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b12/activitywatch-linux-x86_64.AppImage" text="activitywatch-linux-x86_64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b12/activitywatch-v0.12.3b12-linux-x86_64.deb" text="activitywatch-v0.12.3b12-linux-x86_64.deb" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b12/activitywatch-v0.12.3b12-linux-x86_64.zip" text="activitywatch-v0.12.3b12-linux-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b12/activitywatch-v0.12.3b12-macos-x86_64.dmg" text="activitywatch-v0.12.3b12-macos-x86_64.dmg" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b12/activitywatch-v0.12.3b12-macos-x86_64.zip" text="activitywatch-v0.12.3b12-macos-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b12/activitywatch-v0.12.3b12-windows-x86_64-setup.exe" text="activitywatch-v0.12.3b12-windows-x86_64-setup.exe" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b12/activitywatch-v0.12.3b12-windows-x86_64.zip" text="activitywatch-v0.12.3b12-windows-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
-
-
-
-## v0.12.3b11
-
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b11/activitywatch-linux-x86_64.AppImage" text="activitywatch-linux-x86_64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b11/activitywatch-v0.12.3b11-linux-x86_64.deb" text="activitywatch-v0.12.3b11-linux-x86_64.deb" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b11/activitywatch-v0.12.3b11-linux-x86_64.zip" text="activitywatch-v0.12.3b11-linux-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b11/activitywatch-v0.12.3b11-macos-x86_64.dmg" text="activitywatch-v0.12.3b11-macos-x86_64.dmg" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b11/activitywatch-v0.12.3b11-macos-x86_64.zip" text="activitywatch-v0.12.3b11-macos-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b11/activitywatch-v0.12.3b11-windows-x86_64-setup.exe" text="activitywatch-v0.12.3b11-windows-x86_64-setup.exe" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b11/activitywatch-v0.12.3b11-windows-x86_64.zip" text="activitywatch-v0.12.3b11-windows-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
-
-
-
-## v0.12.3b10
-
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b10/activitywatch-linux-x86_64.AppImage" text="activitywatch-linux-x86_64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b10/activitywatch-v0.12.3b10-linux-x86_64.deb" text="activitywatch-v0.12.3b10-linux-x86_64.deb" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b10/activitywatch-v0.12.3b10-linux-x86_64.zip" text="activitywatch-v0.12.3b10-linux-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b10/activitywatch-v0.12.3b10-macos-x86_64.dmg" text="activitywatch-v0.12.3b10-macos-x86_64.dmg" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b10/activitywatch-v0.12.3b10-macos-x86_64.zip" text="activitywatch-v0.12.3b10-macos-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b10/activitywatch-v0.12.3b10-windows-x86_64-setup.exe" text="activitywatch-v0.12.3b10-windows-x86_64-setup.exe" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b10/activitywatch-v0.12.3b10-windows-x86_64.zip" text="activitywatch-v0.12.3b10-windows-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
-
-
-
-## v0.12.3b9
-
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b9/activitywatch-linux-x86_64.AppImage" text="activitywatch-linux-x86_64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b9/activitywatch-v0.12.3b9-linux-x86_64.deb" text="activitywatch-v0.12.3b9-linux-x86_64.deb" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b9/activitywatch-v0.12.3b9-linux-x86_64.zip" text="activitywatch-v0.12.3b9-linux-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b9/activitywatch-v0.12.3b9-macos-x86_64.dmg" text="activitywatch-v0.12.3b9-macos-x86_64.dmg" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b9/activitywatch-v0.12.3b9-macos-x86_64.zip" text="activitywatch-v0.12.3b9-macos-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b9/activitywatch-v0.12.3b9-windows-x86_64-setup.exe" text="activitywatch-v0.12.3b9-windows-x86_64-setup.exe" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b9/activitywatch-v0.12.3b9-windows-x86_64.zip" text="activitywatch-v0.12.3b9-windows-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
-
-
-
-## v0.12.3b8
-
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b8/activitywatch-linux-x86_64.AppImage" text="activitywatch-linux-x86_64.AppImage" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b8/activitywatch-v0.12.3b8-linux-x86_64.deb" text="activitywatch-v0.12.3b8-linux-x86_64.deb" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b8/activitywatch-v0.12.3b8-linux-x86_64.zip" text="activitywatch-v0.12.3b8-linux-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b8/activitywatch-v0.12.3b8-macos-x86_64.dmg" text="activitywatch-v0.12.3b8-macos-x86_64.dmg" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b8/activitywatch-v0.12.3b8-macos-x86_64.zip" text="activitywatch-v0.12.3b8-macos-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b8/activitywatch-v0.12.3b8-windows-x86_64-setup.exe" text="activitywatch-v0.12.3b8-windows-x86_64-setup.exe" repositoryKey="ActivityWatch/activitywatch" />
-- <GithubMirrorLink link="https://github.com/ActivityWatch/activitywatch/releases/download/v0.12.3b8/activitywatch-v0.12.3b8-windows-x86_64.zip" text="activitywatch-v0.12.3b8-windows-x86_64.zip" repositoryKey="ActivityWatch/activitywatch" />
 
 
 
