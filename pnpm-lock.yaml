@@ -197,11 +197,11 @@ importers:
         specifier: ^0.55.0
         version: 0.55.1(@docusaurus/theme-common@3.9.2(@docusaurus/plugin-content-docs@3.9.2(@mdx-js/react@3.1.1(@types/react@18.3.28)(react@18.3.1))(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(lightningcss@1.33.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@6.0.2))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1))(@mdx-js/react@3.1.1(@types/react@18.3.28)(react@18.3.1))(csso@5.0.5)(lightningcss@1.33.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@6.0.2)
       '@hagicode/hagilight-core':
-        specifier: 0.31.0
-        version: 0.31.0
+        specifier: 0.32.0
+        version: 0.32.0
       '@hagicode/hagilight-docusaurus':
-        specifier: 0.31.0
-        version: 0.31.0(@docusaurus/core@3.9.2(@mdx-js/react@3.1.1(@types/react@18.3.28)(react@18.3.1))(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(lightningcss@1.33.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@6.0.2))(@docusaurus/theme-classic@3.9.2(@types/react@18.3.28)(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(lightningcss@1.33.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@6.0.2))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
+        specifier: 0.32.0
+        version: 0.32.0(@docusaurus/core@3.9.2(@mdx-js/react@3.1.1(@types/react@18.3.28)(react@18.3.1))(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(lightningcss@1.33.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@6.0.2))(@docusaurus/theme-classic@3.9.2(@types/react@18.3.28)(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(lightningcss@1.33.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@6.0.2))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
       '@mdx-js/react':
         specifier: ^3.0.0
         version: 3.1.1(@types/react@18.3.28)(react@18.3.1)
@@ -1512,16 +1512,16 @@ packages:
       '@noble/hashes':
         optional: true
 
-  '@hagicode/hagilight-core@0.31.0':
-    resolution: {integrity: sha512-kY5pZABn9w7mriNVWzk1HqaqyFWhjWyPNWMZ0bVJNiH3KRCKFZC1oDoO+7QOp44ildbVfpiHURDTc7r/3LgHLQ==}
+  '@hagicode/hagilight-core@0.32.0':
+    resolution: {integrity: sha512-/Qx1A5gQbS03JELp7PPQ8BUaj3ofiSf6uRxuWwUyx7nCm2Hgd603kBc+eC/kghc0yowC5LsWo1isx+8VEA8Oqw==}
     peerDependencies:
       astro: '>=7'
     peerDependenciesMeta:
       astro:
         optional: true
 
-  '@hagicode/hagilight-docusaurus@0.31.0':
-    resolution: {integrity: sha512-ZugPsN5iRtnP/F8xTdoBII9VMKI8y79uiDLKY17kEv/F06cpfc/1/IeiylpcOzTDAMzJ9Ld+ZJEhWwepOZScGg==}
+  '@hagicode/hagilight-docusaurus@0.32.0':
+    resolution: {integrity: sha512-b9glhLyLxoZ22IkmeZ2BKpTig9npkydtDQs1xUvET7EZRCecJTiA/jaI/0G1AZJA5dYTUsJXNZ6jPzdOPpccpQ==}
     engines: {node: '>=24.0.0'}
     peerDependencies:
       '@docusaurus/core': ^3.9.2
@@ -8798,16 +8798,16 @@ snapshots:
 
   '@exodus/bytes@1.16.0': {}
 
-  '@hagicode/hagilight-core@0.31.0':
+  '@hagicode/hagilight-core@0.32.0':
     dependencies:
       '@astrojs/rss': 4.0.19
 
-  '@hagicode/hagilight-docusaurus@0.31.0(@docusaurus/core@3.9.2(@mdx-js/react@3.1.1(@types/react@18.3.28)(react@18.3.1))(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(lightningcss@1.33.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@6.0.2))(@docusaurus/theme-classic@3.9.2(@types/react@18.3.28)(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(lightningcss@1.33.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@6.0.2))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)':
+  '@hagicode/hagilight-docusaurus@0.32.0(@docusaurus/core@3.9.2(@mdx-js/react@3.1.1(@types/react@18.3.28)(react@18.3.1))(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(lightningcss@1.33.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@6.0.2))(@docusaurus/theme-classic@3.9.2(@types/react@18.3.28)(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(lightningcss@1.33.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@6.0.2))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)':
     dependencies:
       '@docusaurus/core': 3.9.2(@mdx-js/react@3.1.1(@types/react@18.3.28)(react@18.3.1))(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(lightningcss@1.33.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@6.0.2)
       '@docusaurus/theme-classic': 3.9.2(@types/react@18.3.28)(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(lightningcss@1.33.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@6.0.2)
       '@docusaurus/types': 3.9.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
-      '@hagicode/hagilight-core': 0.31.0
+      '@hagicode/hagilight-core': 0.32.0
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
     transitivePeerDependencies:
