@@ -21,20 +21,23 @@ pnpm run build
 pnpm run typecheck
 pnpm test
 node --test tests/*.test.cjs
+pnpm run check:registry
+pnpm run test:registry
 node scripts/convert-to-avif.mjs <file...>   # PNG/WebP/JPEG under src/assets -> AVIF next to the source
 ```
 
-Requires Node.js 24+. `pnpm test` runs `vp test run` (the Vite+ test runner, after the Vite+ migration). The `node --test` suites (plugin integration and footer checks) have no npm script. Other scripts: `pnpm run serve` (preview a built site), `pnpm run clear`, `pnpm run write-heading-ids`, `pnpm run write-translations`.
+Requires Node.js 24+. `pnpm test` runs `vp test run` (the Vite+ test runner, after the Vite+ migration) and only picks up `src/**/*.test.{ts,tsx}`. The `node --test` suites (HagiLight integration, footer, image format and PWA icon checks) have no npm script and are not run by `pnpm test`. Other scripts: `pnpm run serve` (preview a built site), `pnpm run clear`, `pnpm run write-heading-ids`, `pnpm run write-translations`.
 
 ## Key Paths
 
 - `docs/`: Docusaurus content; `docs/Mirrors/` is generated output
 - `i18n/zh/`: Chinese translations
 - `src/`: site customizations
-- `tests/`: `node:test` suites (`*.test.cjs`) guarding the HagiLight plugin integration
+- `tests/`: `node:test` suites (`*.test.cjs`) guarding the HagiLight plugin integration, footer, image format and PWA icon wiring
 - `tools/`: Python (Pipenv/invoke) mirror generator, with its own `unittest` tests in `tools/tests/` (modules import from `tools/`, so run from there, e.g. `python -m unittest discover -s tests`)
 - `.github/workflows/`: `newbe-deploy-gh-pages.yml` (deploy) and `mirror-update.yml` (daily mirror regeneration that commits to `main`); `labeler.yml` (PR labeler)
 - `docusaurus.config.mjs`: Docusaurus configuration (ESM; `@hagicode/hagilight-docusaurus` is ESM-only)
+- `esa.jsonc`: Alibaba Cloud ESA build config (`installCommand` uses `pnpm install --frozen-lockfile`, output is `./build`)
 
 ## Agent Guidelines
 
@@ -74,6 +77,6 @@ Site events go through `src/lib/posthog-events.ts` (`captureSiteEvent`). It send
 ## Package management
 
 - The repository uses pnpm, pinned in `package.json` `packageManager`. Run `corepack enable` once, then `pnpm install`. `pnpm-lock.yaml` is the only lockfile; do not commit `package-lock.json`.
-- Settings live in `pnpm-workspace.yaml`. `allowBuilds` lists the dependencies whose install scripts may run (reviewed individually, `false` means reviewed and denied); review any new dependency that has an install script and add it there.
+- Settings live in `pnpm-workspace.yaml`, including `overrides` (pinned patched transitive versions; pnpm 12 reads them from there, not from `package.json`). `allowBuilds` lists the dependencies whose install scripts may run (reviewed individually, `false` means reviewed and denied); review any new dependency that has an install script and add it there.
 - A local registry mirror belongs in `~/.npmrc` only. Never commit a `registry=` line or a mirror URL; `pnpm run check:registry` (also run in CI) fails on any non-`registry.npmjs.org` `tarball` in the lockfile and on mirror hosts in tracked files.
 - Undeclared imports fail under pnpm's strict layout: declare the package instead of hoisting it.

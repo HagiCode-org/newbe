@@ -28,6 +28,7 @@ pnpm run dev        # 本地开发服务器
 pnpm run build      # 生产构建
 pnpm run serve      # 预览构建产物（需先执行 build）
 pnpm test           # 运行测试（vp test run）
+node --test tests/*.test.cjs   # 运行 node:test 套件（不在 pnpm test 内）
 ```
 
 ## 目录
