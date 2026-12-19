@@ -2838,6 +2838,7 @@ Nodejs. 国内直接从官网 https://nodejs.org/en/download/ 下载比较困难
 ## 26.15
 
 - [v26.15.0](https://repo.huaweicloud.com/nodejs/v26.15.0/)
+- [v26.15.1](https://repo.huaweicloud.com/nodejs/v26.15.1/)
 
 
 
@@ -2848,6 +2849,7 @@ Nodejs. 国内直接从官网 https://nodejs.org/en/download/ 下载比较困难
 - [v27.0.0-alpha.0.1.1](https://repo.huaweicloud.com/nodejs/v27.0.0-alpha.0.1.1/)
 - [v27.0.0-alpha.0.2.0](https://repo.huaweicloud.com/nodejs/v27.0.0-alpha.0.2.0/)
 - [v27.0.0-alpha.0.3.0](https://repo.huaweicloud.com/nodejs/v27.0.0-alpha.0.3.0/)
+- [v27.0.0-alpha.0.4.0](https://repo.huaweicloud.com/nodejs/v27.0.0-alpha.0.4.0/)
 
 
 

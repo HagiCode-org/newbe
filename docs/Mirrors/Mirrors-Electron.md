@@ -3046,6 +3046,7 @@ Electron. 国内直接从官网 https://electronjs.org/ 下载比较困难，需
 ## 43.10
 
 - [43.10.0](https://mirrors.huaweicloud.com/electron/43.10.0/)
+- [43.10.1](https://mirrors.huaweicloud.com/electron/43.10.1/)
 
 
 
@@ -3260,6 +3261,7 @@ Electron. 国内直接从官网 https://electronjs.org/ 下载比较困难，需
 
 - [45.8.0](https://mirrors.huaweicloud.com/electron/45.8.0/)
 - [45.8.1](https://mirrors.huaweicloud.com/electron/45.8.1/)
+- [45.8.2](https://mirrors.huaweicloud.com/electron/45.8.2/)
 
 
 
@@ -3286,6 +3288,7 @@ Electron. 国内直接从官网 https://electronjs.org/ 下载比较困难，需
 - [46.0.0-beta.3](https://mirrors.huaweicloud.com/electron/46.0.0-beta.3/)
 - [46.0.0-beta.4](https://mirrors.huaweicloud.com/electron/46.0.0-beta.4/)
 - [46.0.0-beta.5](https://mirrors.huaweicloud.com/electron/46.0.0-beta.5/)
+- [46.0.0-beta.6](https://mirrors.huaweicloud.com/electron/46.0.0-beta.6/)
 
 
 
