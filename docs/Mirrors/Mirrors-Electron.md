@@ -3170,6 +3170,7 @@ Electron. 国内直接从官网 https://electronjs.org/ 下载比较困难，需
 - [44.13.0](https://mirrors.huaweicloud.com/electron/44.13.0/)
 - [44.13.1](https://mirrors.huaweicloud.com/electron/44.13.1/)
 - [44.13.2](https://mirrors.huaweicloud.com/electron/44.13.2/)
+- [44.13.3](https://mirrors.huaweicloud.com/electron/44.13.3/)
 
 
 

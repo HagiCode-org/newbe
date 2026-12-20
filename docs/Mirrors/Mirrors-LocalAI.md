@@ -22,6 +22,7 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 ## v5.3.0
 
+- <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.3.0/addons-index.yaml" text="addons-index.yaml" repositoryKey="mudler/LocalAI" />
 - <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.3.0/latest-linux-arm64.yml" text="latest-linux-arm64.yml" repositoryKey="mudler/LocalAI" />
 - <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.3.0/latest-linux.yml" text="latest-linux.yml" repositoryKey="mudler/LocalAI" />
 - <GithubMirrorLink link="https://github.com/mudler/LocalAI/releases/download/v5.3.0/latest-mac.yml" text="latest-mac.yml" repositoryKey="mudler/LocalAI" />

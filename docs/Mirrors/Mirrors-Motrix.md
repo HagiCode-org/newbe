@@ -20,6 +20,57 @@ Motrix 是一个全功能下载管理器，支持 HTTP、FTP、BT、磁力链接
 import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 
+## v2.7.1
+
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/beta-linux-arm64.yml" text="beta-linux-arm64.yml" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/beta-linux.yml" text="beta-linux.yml" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/beta-mac.yml" text="beta-mac.yml" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/beta.yml" text="beta.yml" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/latest-linux-arm64.yml" text="latest-linux-arm64.yml" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/latest-linux.yml" text="latest-linux.yml" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/latest-mac.yml" text="latest-mac.yml" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/latest.yml" text="latest.yml" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-13-dsm-arm64.spk" text="Motrix-2.7.1-13-dsm-arm64.spk" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-13-dsm-arm64.spk.abi.json" text="Motrix-2.7.1-13-dsm-arm64.spk.abi.json" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-13-dsm-arm64.spk.sha256" text="Motrix-2.7.1-13-dsm-arm64.spk.sha256" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-13-dsm-x64.spk" text="Motrix-2.7.1-13-dsm-x64.spk" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-13-dsm-x64.spk.abi.json" text="Motrix-2.7.1-13-dsm-x64.spk.abi.json" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-13-dsm-x64.spk.sha256" text="Motrix-2.7.1-13-dsm-x64.spk.sha256" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-aarch64.flatpak" text="Motrix-2.7.1-aarch64.flatpak" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-aarch64.pacman" text="Motrix-2.7.1-aarch64.pacman" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-arm64.AppImage" text="Motrix-2.7.1-arm64.AppImage" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-arm64.AppImage.zsync" text="Motrix-2.7.1-arm64.AppImage.zsync" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-arm64.dmg" text="Motrix-2.7.1-arm64.dmg" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-arm64.dmg.blockmap" text="Motrix-2.7.1-arm64.dmg.blockmap" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-arm64.zip" text="Motrix-2.7.1-arm64.zip" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-arm64.zip.blockmap" text="Motrix-2.7.1-arm64.zip.blockmap" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-fnos-arm64.fpk" text="Motrix-2.7.1-fnos-arm64.fpk" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-fnos-arm64.fpk.sha256" text="Motrix-2.7.1-fnos-arm64.fpk.sha256" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-fnos-x64.fpk" text="Motrix-2.7.1-fnos-x64.fpk" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-fnos-x64.fpk.sha256" text="Motrix-2.7.1-fnos-x64.fpk.sha256" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-win-arm64.zip" text="Motrix-2.7.1-win-arm64.zip" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-win.zip" text="Motrix-2.7.1-win.zip" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-x64.dmg" text="Motrix-2.7.1-x64.dmg" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-x64.dmg.blockmap" text="Motrix-2.7.1-x64.dmg.blockmap" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-x64.pacman" text="Motrix-2.7.1-x64.pacman" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-x64.zip" text="Motrix-2.7.1-x64.zip" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-x64.zip.blockmap" text="Motrix-2.7.1-x64.zip.blockmap" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-x86_64.AppImage" text="Motrix-2.7.1-x86_64.AppImage" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-x86_64.AppImage.zsync" text="Motrix-2.7.1-x86_64.AppImage.zsync" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-x86_64.flatpak" text="Motrix-2.7.1-x86_64.flatpak" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1.aarch64.rpm" text="Motrix-2.7.1.aarch64.rpm" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1.x86_64.rpm" text="Motrix-2.7.1.x86_64.rpm" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-Native-Host-2.7.1-linux-arm64.tar.gz" text="Motrix-Native-Host-2.7.1-linux-arm64.tar.gz" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-Native-Host-2.7.1-linux-x64.tar.gz" text="Motrix-Native-Host-2.7.1-linux-x64.tar.gz" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-Setup-2.7.1-arm64.exe" text="Motrix-Setup-2.7.1-arm64.exe" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-Setup-2.7.1-arm64.exe.blockmap" text="Motrix-Setup-2.7.1-arm64.exe.blockmap" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-Setup-2.7.1.exe" text="Motrix-Setup-2.7.1.exe" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-Setup-2.7.1.exe.blockmap" text="Motrix-Setup-2.7.1.exe.blockmap" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix_2.7.1_amd64.deb" text="Motrix_2.7.1_amd64.deb" repositoryKey="agalwood/Motrix" />
+- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix_2.7.1_arm64.deb" text="Motrix_2.7.1_arm64.deb" repositoryKey="agalwood/Motrix" />
+
+
+
 ## v2.6.1
 
 - <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.6.1/beta-linux-arm64.yml" text="beta-linux-arm64.yml" repositoryKey="agalwood/Motrix" />
@@ -923,6 +974,8 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 
 
+
+
 ## v2.0.0
 
 - <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0/beta-linux-arm64.yml" text="beta-linux-arm64.yml" repositoryKey="agalwood/Motrix" />
@@ -961,8 +1014,6 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 - <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0/Motrix-Setup-2.0.0.exe.blockmap" text="Motrix-Setup-2.0.0.exe.blockmap" repositoryKey="agalwood/Motrix" />
 - <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0/Motrix_2.0.0_amd64.deb" text="Motrix_2.0.0_amd64.deb" repositoryKey="agalwood/Motrix" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-IwJtA", "paidShareUrl": null, "isLatest": false, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-10-23T21:42:07.685Z"}]} />
 - <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0/Motrix_2.0.0_arm64.deb" text="Motrix_2.0.0_arm64.deb" repositoryKey="agalwood/Motrix" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-6fmeA", "paidShareUrl": null, "isLatest": false, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-10-23T21:42:29.967Z"}]} />
-
-
 
 
 
@@ -1272,40 +1323,6 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 - <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.42/Motrix-Setup-2.0.0-beta.42.exe.blockmap" text="Motrix-Setup-2.0.0-beta.42.exe.blockmap" repositoryKey="agalwood/Motrix" />
 - <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.42/Motrix_2.0.0-beta.42_amd64.deb" text="Motrix_2.0.0-beta.42_amd64.deb" repositoryKey="agalwood/Motrix" />
 - <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.42/Motrix_2.0.0-beta.42_arm64.deb" text="Motrix_2.0.0-beta.42_arm64.deb" repositoryKey="agalwood/Motrix" />
-
-
-
-## v2.0.0-beta.41
-
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/beta-linux-arm64.yml" text="beta-linux-arm64.yml" repositoryKey="agalwood/Motrix" />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/beta-linux.yml" text="beta-linux.yml" repositoryKey="agalwood/Motrix" />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/beta-mac.yml" text="beta-mac.yml" repositoryKey="agalwood/Motrix" />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/beta.yml" text="beta.yml" repositoryKey="agalwood/Motrix" />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/Motrix-2.0.0-beta.41-aarch64.flatpak" text="Motrix-2.0.0-beta.41-aarch64.flatpak" repositoryKey="agalwood/Motrix" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-17htA", "paidShareUrl": null, "isLatest": false, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-09-27T21:20:45.780Z"}]} />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/Motrix-2.0.0-beta.41-aarch64.pacman" text="Motrix-2.0.0-beta.41-aarch64.pacman" repositoryKey="agalwood/Motrix" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-W1NcA", "paidShareUrl": null, "isLatest": false, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-09-27T21:21:16.249Z"}]} />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/Motrix-2.0.0-beta.41-arm64.AppImage" text="Motrix-2.0.0-beta.41-arm64.AppImage" repositoryKey="agalwood/Motrix" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-C1NcA", "paidShareUrl": null, "isLatest": false, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-09-27T21:21:44.296Z"}]} />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/Motrix-2.0.0-beta.41-arm64.AppImage.zsync" text="Motrix-2.0.0-beta.41-arm64.AppImage.zsync" repositoryKey="agalwood/Motrix" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-F4eeA", "paidShareUrl": null, "isLatest": false, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-09-27T05:27:18.078Z"}]} />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/Motrix-2.0.0-beta.41-arm64.dmg" text="Motrix-2.0.0-beta.41-arm64.dmg" repositoryKey="agalwood/Motrix" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-N1NcA", "paidShareUrl": null, "isLatest": false, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-09-27T21:22:13.023Z"}]} />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/Motrix-2.0.0-beta.41-arm64.dmg.blockmap" text="Motrix-2.0.0-beta.41-arm64.dmg.blockmap" repositoryKey="agalwood/Motrix" />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/Motrix-2.0.0-beta.41-arm64.zip" text="Motrix-2.0.0-beta.41-arm64.zip" repositoryKey="agalwood/Motrix" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-O1NcA", "paidShareUrl": null, "isLatest": false, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-09-27T21:22:41.756Z"}]} />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/Motrix-2.0.0-beta.41-arm64.zip.blockmap" text="Motrix-2.0.0-beta.41-arm64.zip.blockmap" repositoryKey="agalwood/Motrix" />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/Motrix-2.0.0-beta.41-win.zip" text="Motrix-2.0.0-beta.41-win.zip" repositoryKey="agalwood/Motrix" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-R1NcA", "paidShareUrl": null, "isLatest": false, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-09-27T21:23:16.547Z"}]} />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/Motrix-2.0.0-beta.41-x64.dmg" text="Motrix-2.0.0-beta.41-x64.dmg" repositoryKey="agalwood/Motrix" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-94meA", "paidShareUrl": null, "isLatest": false, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-09-27T17:23:40.462Z"}]} />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/Motrix-2.0.0-beta.41-x64.dmg.blockmap" text="Motrix-2.0.0-beta.41-x64.dmg.blockmap" repositoryKey="agalwood/Motrix" />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/Motrix-2.0.0-beta.41-x64.pacman" text="Motrix-2.0.0-beta.41-x64.pacman" repositoryKey="agalwood/Motrix" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-s4eeA", "paidShareUrl": null, "isLatest": false, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-09-27T21:23:52.543Z"}]} />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/Motrix-2.0.0-beta.41-x64.zip" text="Motrix-2.0.0-beta.41-x64.zip" repositoryKey="agalwood/Motrix" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-97htA", "paidShareUrl": null, "isLatest": false, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-09-27T17:28:38.003Z"}]} />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/Motrix-2.0.0-beta.41-x64.zip.blockmap" text="Motrix-2.0.0-beta.41-x64.zip.blockmap" repositoryKey="agalwood/Motrix" />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/Motrix-2.0.0-beta.41-x86_64.AppImage" text="Motrix-2.0.0-beta.41-x86_64.AppImage" repositoryKey="agalwood/Motrix" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-eZocA", "paidShareUrl": null, "isLatest": false, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-09-27T17:31:24.297Z"}]} />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/Motrix-2.0.0-beta.41-x86_64.AppImage.zsync" text="Motrix-2.0.0-beta.41-x86_64.AppImage.zsync" repositoryKey="agalwood/Motrix" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-37htA", "paidShareUrl": null, "isLatest": false, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-09-27T05:50:11.306Z"}]} />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/Motrix-2.0.0-beta.41-x86_64.flatpak" text="Motrix-2.0.0-beta.41-x86_64.flatpak" repositoryKey="agalwood/Motrix" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-Q4meA", "paidShareUrl": null, "isLatest": false, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-09-27T17:31:58.152Z"}]} />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/Motrix-2.0.0-beta.41.aarch64.rpm" text="Motrix-2.0.0-beta.41.aarch64.rpm" repositoryKey="agalwood/Motrix" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-E4meA", "paidShareUrl": null, "isLatest": false, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-09-27T17:34:04.670Z"}]} />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/Motrix-2.0.0-beta.41.x86_64.rpm" text="Motrix-2.0.0-beta.41.x86_64.rpm" repositoryKey="agalwood/Motrix" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-X4eeA", "paidShareUrl": null, "isLatest": false, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-09-27T17:34:29.481Z"}]} />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/Motrix-Native-Host-2.0.0-beta.41-linux-arm64.tar.gz" text="Motrix-Native-Host-2.0.0-beta.41-linux-arm64.tar.gz" repositoryKey="agalwood/Motrix" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-MrNeA", "paidShareUrl": null, "isLatest": false, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-09-27T06:00:17.128Z"}]} />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/Motrix-Native-Host-2.0.0-beta.41-linux-x64.tar.gz" text="Motrix-Native-Host-2.0.0-beta.41-linux-x64.tar.gz" repositoryKey="agalwood/Motrix" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-bZocA", "paidShareUrl": null, "isLatest": false, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-09-27T06:00:45.844Z"}]} />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/Motrix-Setup-2.0.0-beta.41.exe" text="Motrix-Setup-2.0.0-beta.41.exe" repositoryKey="agalwood/Motrix" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-k4meA", "paidShareUrl": null, "isLatest": false, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-09-27T17:35:54.445Z"}]} />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/Motrix-Setup-2.0.0-beta.41.exe.blockmap" text="Motrix-Setup-2.0.0-beta.41.exe.blockmap" repositoryKey="agalwood/Motrix" />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/Motrix_2.0.0-beta.41_amd64.deb" text="Motrix_2.0.0-beta.41_amd64.deb" repositoryKey="agalwood/Motrix" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-grNeA", "paidShareUrl": null, "isLatest": false, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-09-27T17:36:15.993Z"}]} />
-- <GithubMirrorLink link="https://github.com/agalwood/Motrix/releases/download/v2.0.0-beta.41/Motrix_2.0.0-beta.41_arm64.deb" text="Motrix_2.0.0-beta.41_arm64.deb" repositoryKey="agalwood/Motrix" preferredProviders={["123pan"]} resolvedMirrors={[{"providerKey": "123pan", "fullUrl": "https://www.123pan.com/s/zsClvd-n1NcA", "paidShareUrl": null, "isLatest": false, "displayName": "123pan", "source": "syncer-r2", "status": "synced", "syncedAt": "2026-09-27T17:36:38.800Z"}]} />
 
 
 
