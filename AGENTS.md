@@ -33,11 +33,11 @@ Requires Node.js 24+. `pnpm test` runs `vp test run` (the Vite+ test runner, aft
 - `docs/`: Docusaurus content; `docs/Mirrors/` is generated output
 - `i18n/zh/`: Chinese translations
 - `src/`: site customizations
-- `tests/`: `node:test` suites (`*.test.cjs`) guarding the HagiLight plugin integration, footer, image format and PWA icon wiring
+- `tests/`: `node:test` suites (`*.test.cjs`) guarding the HagiLight plugin integration, footer, image format, PWA icon wiring and the ESA 404 strategy (`esa-not-found.test.cjs`)
 - `tools/`: Python (Pipenv/invoke) mirror generator, with its own `unittest` tests in `tools/tests/` (modules import from `tools/`, so run from there, e.g. `python -m unittest discover -s tests`)
 - `.github/workflows/`: `newbe-deploy-gh-pages.yml` (deploy) and `mirror-update.yml` (daily mirror regeneration that commits to `main`); `labeler.yml` (PR labeler)
 - `docusaurus.config.mjs`: Docusaurus configuration (ESM; `@hagicode/hagilight-docusaurus` is ESM-only)
-- `esa.jsonc`: Alibaba Cloud ESA build config (`installCommand` uses `pnpm install --frozen-lockfile`, output is `./build`)
+- `esa.jsonc`: Alibaba Cloud ESA build config (`installCommand` uses `pnpm install --frozen-lockfile`, output is `./build`). `assets.notFoundStrategy` must be `404Page` here and in `.github/gh-pages/esa.jsonc` (the copy the deploy workflow publishes), so a missing path answers 404 instead of `index.html`.
 
 ## Agent Guidelines
 
