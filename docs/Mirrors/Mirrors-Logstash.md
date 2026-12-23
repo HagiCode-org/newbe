@@ -654,6 +654,7 @@ Logstash. 国内直接从官网 https://www.elastic.co 下载比较困难，需�
 - [8.19.24](https://mirrors.huaweicloud.com/logstash/8.19.24/)
 - [8.19.25](https://mirrors.huaweicloud.com/logstash/8.19.25/)
 - [8.19.26](https://mirrors.huaweicloud.com/logstash/8.19.26/)
+- [8.19.27](https://mirrors.huaweicloud.com/logstash/8.19.27/)
 
 
 
@@ -740,6 +741,7 @@ Logstash. 国内直接从官网 https://www.elastic.co 下载比较困难，需�
 - [9.5.6](https://mirrors.huaweicloud.com/logstash/9.5.6/)
 - [9.5.7](https://mirrors.huaweicloud.com/logstash/9.5.7/)
 - [9.5.8](https://mirrors.huaweicloud.com/logstash/9.5.8/)
+- [9.5.9](https://mirrors.huaweicloud.com/logstash/9.5.9/)
 
 
 

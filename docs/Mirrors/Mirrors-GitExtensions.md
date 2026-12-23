@@ -18,6 +18,15 @@ Git Extensions是一个独立的UI工具，用于管理git存储库。它还与W
 import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 
+## v7.3.0
+
+- <GithubMirrorLink link="https://github.com/gitextensions/gitextensions/releases/download/v7.3.0/GitExtensions-arm64-7.3.0.8-6a1927faf.msi" text="GitExtensions-arm64-7.3.0.8-6a1927faf.msi" repositoryKey="gitextensions/gitextensions" />
+- <GithubMirrorLink link="https://github.com/gitextensions/gitextensions/releases/download/v7.3.0/GitExtensions-Portable-arm64-7.3.0.8-6a1927faf.zip" text="GitExtensions-Portable-arm64-7.3.0.8-6a1927faf.zip" repositoryKey="gitextensions/gitextensions" />
+- <GithubMirrorLink link="https://github.com/gitextensions/gitextensions/releases/download/v7.3.0/GitExtensions-Portable-x64-7.3.0.8-6a1927faf.zip" text="GitExtensions-Portable-x64-7.3.0.8-6a1927faf.zip" repositoryKey="gitextensions/gitextensions" />
+- <GithubMirrorLink link="https://github.com/gitextensions/gitextensions/releases/download/v7.3.0/GitExtensions-x64-7.3.0.8-6a1927faf.msi" text="GitExtensions-x64-7.3.0.8-6a1927faf.msi" repositoryKey="gitextensions/gitextensions" />
+
+
+
 ## v7.2.1
 
 - <GithubMirrorLink link="https://github.com/gitextensions/gitextensions/releases/download/v7.2.1/GitExtensions-arm64-7.2.1.7-0aea2d6df.msi" text="GitExtensions-arm64-7.2.1.7-0aea2d6df.msi" repositoryKey="gitextensions/gitextensions" />
@@ -165,12 +174,12 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 
 
+
+
 ## v4.1
 
 - <GithubMirrorLink link="https://github.com/gitextensions/gitextensions/releases/download/v4.1/GitExtensions-4.1.0.16698-1fe52a137.msi" text="GitExtensions-4.1.0.16698-1fe52a137.msi" repositoryKey="gitextensions/gitextensions" />
 - <GithubMirrorLink link="https://github.com/gitextensions/gitextensions/releases/download/v4.1/GitExtensions-Portable-4.1.0.16698-1fe52a137.zip" text="GitExtensions-Portable-4.1.0.16698-1fe52a137.zip" repositoryKey="gitextensions/gitextensions" />
-
-
 
 
 
@@ -234,13 +243,6 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 - <GithubMirrorLink link="https://github.com/gitextensions/gitextensions/releases/download/v3.5.1/GitExtensions-3.5.1.12196-9099a1e76.msi" text="GitExtensions-3.5.1.12196-9099a1e76.msi" repositoryKey="gitextensions/gitextensions" />
 - <GithubMirrorLink link="https://github.com/gitextensions/gitextensions/releases/download/v3.5.1/GitExtensions-Portable-3.5.1.12196-9099a1e76.zip" text="GitExtensions-Portable-3.5.1.12196-9099a1e76.zip" repositoryKey="gitextensions/gitextensions" />
-
-
-
-## v3.5
-
-- <GithubMirrorLink link="https://github.com/gitextensions/gitextensions/releases/download/v3.5/GitExtensions-3.5.0.11713-0a5ef9ca6.msi" text="GitExtensions-3.5.0.11713-0a5ef9ca6.msi" repositoryKey="gitextensions/gitextensions" />
-- <GithubMirrorLink link="https://github.com/gitextensions/gitextensions/releases/download/v3.5/GitExtensions-Portable-3.5.0.11713-0a5ef9ca6.zip" text="GitExtensions-Portable-3.5.0.11713-0a5ef9ca6.zip" repositoryKey="gitextensions/gitextensions" />
 
 
 
