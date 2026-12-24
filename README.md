@@ -43,3 +43,7 @@ tools/                镜像生成器（Python，Pipenv / invoke）
 scripts/              维护脚本（AVIF 转换、registry 检查）
 docusaurus.config.mjs Docusaurus 配置
 ```
+
+## 许可证
+
+本仓库未附带 LICENSE 文件，`package.json` 标记为 `private`，未声明许可证。
