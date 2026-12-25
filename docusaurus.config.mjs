@@ -127,29 +127,6 @@ const config = {
     { tagName: 'meta', attributes: { name: 'msapplication-TileColor', content: '#ffffff' } },
     { tagName: 'meta', attributes: { name: 'theme-color', content: '#ffffff', media: '(prefers-color-scheme: light)' } },
     { tagName: 'meta', attributes: { name: 'theme-color', content: '#1b1b1d', media: '(prefers-color-scheme: dark)' } },
-    {
-      tagName: 'script',
-      attributes: {},
-      innerHTML: `
-var _mtac = {};
-(function () {
-  var mta = document.createElement('script');
-  mta.src = '//pingjs.qq.com/h5/stats.js?v2.0.4';
-  mta.setAttribute('name', 'MTAH5');
-  mta.setAttribute('sid', '500724123');
-
-  var s = document.getElementsByTagName('script')[0];
-  s.parentNode.insertBefore(mta, s);
-})();
-
-
-(function(c,l,a,r,i,t,y){
-  c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-  t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;
-  y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-})(window, document, 'clarity', 'script', 'j15shshi6c');
-      `,
-    },
   ],
 
   presets: [
