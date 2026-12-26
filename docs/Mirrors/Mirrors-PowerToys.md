@@ -18,6 +18,18 @@ PowerToys. 国内直接从官网 https://github.com/microsoft/PowerToys/ 下载�
 import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 
+## v0.104.3581
+
+- <GithubMirrorLink link="https://github.com/microsoft/PowerToys/releases/download/v0.104.3581/GroupPolicyObjectFiles-0.104.3581.0.zip" text="GroupPolicyObjectFiles-0.104.3581.0.zip" repositoryKey="microsoft/PowerToys" />
+- <GithubMirrorLink link="https://github.com/microsoft/PowerToys/releases/download/v0.104.3581/PowerToysSetup-0.104.3581.0-arm64.exe" text="PowerToysSetup-0.104.3581.0-arm64.exe" repositoryKey="microsoft/PowerToys" />
+- <GithubMirrorLink link="https://github.com/microsoft/PowerToys/releases/download/v0.104.3581/PowerToysSetup-0.104.3581.0-x64.exe" text="PowerToysSetup-0.104.3581.0-x64.exe" repositoryKey="microsoft/PowerToys" />
+- <GithubMirrorLink link="https://github.com/microsoft/PowerToys/releases/download/v0.104.3581/PowerToysUserSetup-0.104.3581.0-arm64.exe" text="PowerToysUserSetup-0.104.3581.0-arm64.exe" repositoryKey="microsoft/PowerToys" />
+- <GithubMirrorLink link="https://github.com/microsoft/PowerToys/releases/download/v0.104.3581/PowerToysUserSetup-0.104.3581.0-x64.exe" text="PowerToysUserSetup-0.104.3581.0-x64.exe" repositoryKey="microsoft/PowerToys" />
+- <GithubMirrorLink link="https://github.com/microsoft/PowerToys/releases/download/v0.104.3581/symbols-arm64.zip" text="symbols-arm64.zip" repositoryKey="microsoft/PowerToys" />
+- <GithubMirrorLink link="https://github.com/microsoft/PowerToys/releases/download/v0.104.3581/symbols-x64.zip" text="symbols-x64.zip" repositoryKey="microsoft/PowerToys" />
+
+
+
 ## v0.104.3571
 
 - <GithubMirrorLink link="https://github.com/microsoft/PowerToys/releases/download/v0.104.3571/GroupPolicyObjectFiles-0.104.3571.0.zip" text="GroupPolicyObjectFiles-0.104.3571.0.zip" repositoryKey="microsoft/PowerToys" />
@@ -246,6 +258,8 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 
 
+
+
 ## v0.97.0
 
 - <GithubMirrorLink link="https://github.com/microsoft/PowerToys/releases/download/v0.97.0/GroupPolicyObjectFiles-0.97.0.zip" text="GroupPolicyObjectFiles-0.97.0.zip" repositoryKey="microsoft/PowerToys" />
@@ -255,8 +269,6 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 - <GithubMirrorLink link="https://github.com/microsoft/PowerToys/releases/download/v0.97.0/PowerToysUserSetup-0.97.0-x64.exe" text="PowerToysUserSetup-0.97.0-x64.exe" repositoryKey="microsoft/PowerToys" />
 - <GithubMirrorLink link="https://github.com/microsoft/PowerToys/releases/download/v0.97.0/symbols-arm64.zip" text="symbols-arm64.zip" repositoryKey="microsoft/PowerToys" />
 - <GithubMirrorLink link="https://github.com/microsoft/PowerToys/releases/download/v0.97.0/symbols-x64.zip" text="symbols-x64.zip" repositoryKey="microsoft/PowerToys" />
-
-
 
 
 
@@ -364,18 +376,6 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 - <GithubMirrorLink link="https://github.com/microsoft/PowerToys/releases/download/v0.92.1/PowerToysUserSetup-0.92.1-x64.exe" text="PowerToysUserSetup-0.92.1-x64.exe" repositoryKey="microsoft/PowerToys" />
 - <GithubMirrorLink link="https://github.com/microsoft/PowerToys/releases/download/v0.92.1/symbols-0.92.1-arm64.zip" text="symbols-0.92.1-arm64.zip" repositoryKey="microsoft/PowerToys" />
 - <GithubMirrorLink link="https://github.com/microsoft/PowerToys/releases/download/v0.92.1/symbols-0.92.1-x64.zip" text="symbols-0.92.1-x64.zip" repositoryKey="microsoft/PowerToys" />
-
-
-
-## v0.92.0
-
-- <GithubMirrorLink link="https://github.com/microsoft/PowerToys/releases/download/v0.92.0/GroupPolicyObjectsFiles-0.92.0.zip" text="GroupPolicyObjectsFiles-0.92.0.zip" repositoryKey="microsoft/PowerToys" />
-- <GithubMirrorLink link="https://github.com/microsoft/PowerToys/releases/download/v0.92.0/PowerToysSetup-0.92.0-arm64.exe" text="PowerToysSetup-0.92.0-arm64.exe" repositoryKey="microsoft/PowerToys" />
-- <GithubMirrorLink link="https://github.com/microsoft/PowerToys/releases/download/v0.92.0/PowerToysSetup-0.92.0-x64.exe" text="PowerToysSetup-0.92.0-x64.exe" repositoryKey="microsoft/PowerToys" />
-- <GithubMirrorLink link="https://github.com/microsoft/PowerToys/releases/download/v0.92.0/PowerToysUserSetup-0.92.0-arm64.exe" text="PowerToysUserSetup-0.92.0-arm64.exe" repositoryKey="microsoft/PowerToys" />
-- <GithubMirrorLink link="https://github.com/microsoft/PowerToys/releases/download/v0.92.0/PowerToysUserSetup-0.92.0-x64.exe" text="PowerToysUserSetup-0.92.0-x64.exe" repositoryKey="microsoft/PowerToys" />
-- <GithubMirrorLink link="https://github.com/microsoft/PowerToys/releases/download/v0.92.0/symbols-0.92.0-arm64.zip" text="symbols-0.92.0-arm64.zip" repositoryKey="microsoft/PowerToys" />
-- <GithubMirrorLink link="https://github.com/microsoft/PowerToys/releases/download/v0.92.0/symbols-0.92.0-x64.zip" text="symbols-0.92.0-x64.zip" repositoryKey="microsoft/PowerToys" />
 
 
 

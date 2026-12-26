@@ -21,6 +21,11 @@ chatbox. 国内直接从官网 https://github.com/Bin-Huang/chatbox/ 下载比�
 import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 
+## v1.25.2
+
+
+
+
 ## v1.25.1
 
 
@@ -125,9 +130,9 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 
 
+
+
 ## v1.18.1
-
-
 
 
 
@@ -279,26 +284,6 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 - <GithubMirrorLink link="https://github.com/chatboxai/chatbox/releases/download/v0.6.8/latest-linux.yml" text="latest-linux.yml" repositoryKey="Bin-Huang/chatbox" />
 - <GithubMirrorLink link="https://github.com/chatboxai/chatbox/releases/download/v0.6.8/latest-mac.yml" text="latest-mac.yml" repositoryKey="Bin-Huang/chatbox" />
 - <GithubMirrorLink link="https://github.com/chatboxai/chatbox/releases/download/v0.6.8/latest.yml" text="latest.yml" repositoryKey="Bin-Huang/chatbox" />
-
-
-
-## v0.6.6
-
-- <GithubMirrorLink link="https://github.com/chatboxai/chatbox/releases/download/v0.6.6/Chatbox-0.6.6-amd64.deb" text="Chatbox-0.6.6-amd64.deb" repositoryKey="Bin-Huang/chatbox" />
-- <GithubMirrorLink link="https://github.com/chatboxai/chatbox/releases/download/v0.6.6/Chatbox-0.6.6-arm64-mac.zip" text="Chatbox-0.6.6-arm64-mac.zip" repositoryKey="Bin-Huang/chatbox" />
-- <GithubMirrorLink link="https://github.com/chatboxai/chatbox/releases/download/v0.6.6/Chatbox-0.6.6-arm64-mac.zip.blockmap" text="Chatbox-0.6.6-arm64-mac.zip.blockmap" repositoryKey="Bin-Huang/chatbox" />
-- <GithubMirrorLink link="https://github.com/chatboxai/chatbox/releases/download/v0.6.6/Chatbox-0.6.6-arm64.dmg" text="Chatbox-0.6.6-arm64.dmg" repositoryKey="Bin-Huang/chatbox" />
-- <GithubMirrorLink link="https://github.com/chatboxai/chatbox/releases/download/v0.6.6/Chatbox-0.6.6-arm64.dmg.blockmap" text="Chatbox-0.6.6-arm64.dmg.blockmap" repositoryKey="Bin-Huang/chatbox" />
-- <GithubMirrorLink link="https://github.com/chatboxai/chatbox/releases/download/v0.6.6/Chatbox-0.6.6-mac.zip" text="Chatbox-0.6.6-mac.zip" repositoryKey="Bin-Huang/chatbox" />
-- <GithubMirrorLink link="https://github.com/chatboxai/chatbox/releases/download/v0.6.6/Chatbox-0.6.6-mac.zip.blockmap" text="Chatbox-0.6.6-mac.zip.blockmap" repositoryKey="Bin-Huang/chatbox" />
-- <GithubMirrorLink link="https://github.com/chatboxai/chatbox/releases/download/v0.6.6/Chatbox-0.6.6-Setup.exe" text="Chatbox-0.6.6-Setup.exe" repositoryKey="Bin-Huang/chatbox" />
-- <GithubMirrorLink link="https://github.com/chatboxai/chatbox/releases/download/v0.6.6/Chatbox-0.6.6-Setup.exe.blockmap" text="Chatbox-0.6.6-Setup.exe.blockmap" repositoryKey="Bin-Huang/chatbox" />
-- <GithubMirrorLink link="https://github.com/chatboxai/chatbox/releases/download/v0.6.6/Chatbox-0.6.6-x86_64.AppImage" text="Chatbox-0.6.6-x86_64.AppImage" repositoryKey="Bin-Huang/chatbox" />
-- <GithubMirrorLink link="https://github.com/chatboxai/chatbox/releases/download/v0.6.6/Chatbox-0.6.6.dmg" text="Chatbox-0.6.6.dmg" repositoryKey="Bin-Huang/chatbox" />
-- <GithubMirrorLink link="https://github.com/chatboxai/chatbox/releases/download/v0.6.6/Chatbox-0.6.6.dmg.blockmap" text="Chatbox-0.6.6.dmg.blockmap" repositoryKey="Bin-Huang/chatbox" />
-- <GithubMirrorLink link="https://github.com/chatboxai/chatbox/releases/download/v0.6.6/latest-linux.yml" text="latest-linux.yml" repositoryKey="Bin-Huang/chatbox" />
-- <GithubMirrorLink link="https://github.com/chatboxai/chatbox/releases/download/v0.6.6/latest-mac.yml" text="latest-mac.yml" repositoryKey="Bin-Huang/chatbox" />
-- <GithubMirrorLink link="https://github.com/chatboxai/chatbox/releases/download/v0.6.6/latest.yml" text="latest.yml" repositoryKey="Bin-Huang/chatbox" />
 
 
 
