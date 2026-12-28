@@ -18,6 +18,18 @@ NETworkManager. 国内直接从官网 https://github.com/BornToBeRoot/NETworkMan
 import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 
+## 2026.12.27.0
+
+- <GithubMirrorLink link="https://github.com/BornToBeRoot/NETworkManager/releases/download/2026.12.27.0/NETworkManager_2026.12.27.0_Archive_win-arm64.zip" text="NETworkManager_2026.12.27.0_Archive_win-arm64.zip" repositoryKey="BornToBeRoot/NETworkManager" />
+- <GithubMirrorLink link="https://github.com/BornToBeRoot/NETworkManager/releases/download/2026.12.27.0/NETworkManager_2026.12.27.0_Archive_win-x64.zip" text="NETworkManager_2026.12.27.0_Archive_win-x64.zip" repositoryKey="BornToBeRoot/NETworkManager" />
+- <GithubMirrorLink link="https://github.com/BornToBeRoot/NETworkManager/releases/download/2026.12.27.0/NETworkManager_2026.12.27.0_Portable_win-arm64.zip" text="NETworkManager_2026.12.27.0_Portable_win-arm64.zip" repositoryKey="BornToBeRoot/NETworkManager" />
+- <GithubMirrorLink link="https://github.com/BornToBeRoot/NETworkManager/releases/download/2026.12.27.0/NETworkManager_2026.12.27.0_Portable_win-x64.zip" text="NETworkManager_2026.12.27.0_Portable_win-x64.zip" repositoryKey="BornToBeRoot/NETworkManager" />
+- <GithubMirrorLink link="https://github.com/BornToBeRoot/NETworkManager/releases/download/2026.12.27.0/NETworkManager_2026.12.27.0_Setup_win-arm64.msi" text="NETworkManager_2026.12.27.0_Setup_win-arm64.msi" repositoryKey="BornToBeRoot/NETworkManager" />
+- <GithubMirrorLink link="https://github.com/BornToBeRoot/NETworkManager/releases/download/2026.12.27.0/NETworkManager_2026.12.27.0_Setup_win-x64.msi" text="NETworkManager_2026.12.27.0_Setup_win-x64.msi" repositoryKey="BornToBeRoot/NETworkManager" />
+- <GithubMirrorLink link="https://github.com/BornToBeRoot/NETworkManager/releases/download/2026.12.27.0/NETworkManager_2026.12.27.0_SHA256SUMS" text="NETworkManager_2026.12.27.0_SHA256SUMS" repositoryKey="BornToBeRoot/NETworkManager" />
+
+
+
 ## 2026.12.18.0
 
 - <GithubMirrorLink link="https://github.com/BornToBeRoot/NETworkManager/releases/download/2026.12.18.0/NETworkManager_2026.12.18.0_Archive_win-arm64.zip" text="NETworkManager_2026.12.18.0_Archive_win-arm64.zip" repositoryKey="BornToBeRoot/NETworkManager" />
@@ -214,14 +226,14 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 
 
+
+
 ## 2025.12.28.0
 
 - <GithubMirrorLink link="https://github.com/BornToBeRoot/NETworkManager/releases/download/2025.12.28.0/NETworkManager_2025.12.28.0_Archive.zip" text="NETworkManager_2025.12.28.0_Archive.zip" repositoryKey="BornToBeRoot/NETworkManager" />
 - <GithubMirrorLink link="https://github.com/BornToBeRoot/NETworkManager/releases/download/2025.12.28.0/NETworkManager_2025.12.28.0_Portable.zip" text="NETworkManager_2025.12.28.0_Portable.zip" repositoryKey="BornToBeRoot/NETworkManager" />
 - <GithubMirrorLink link="https://github.com/BornToBeRoot/NETworkManager/releases/download/2025.12.28.0/NETworkManager_2025.12.28.0_Setup.msi" text="NETworkManager_2025.12.28.0_Setup.msi" repositoryKey="BornToBeRoot/NETworkManager" />
 - <GithubMirrorLink link="https://github.com/BornToBeRoot/NETworkManager/releases/download/2025.12.28.0/NETworkManager_2025.12.28.0_SHA256SUMS" text="NETworkManager_2025.12.28.0_SHA256SUMS" repositoryKey="BornToBeRoot/NETworkManager" />
-
-
 
 
 
@@ -303,15 +315,6 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 - <GithubMirrorLink link="https://github.com/BornToBeRoot/NETworkManager/releases/download/2025.6.13.1/NETworkManager_2025.6.13.0_Checksums.sha256" text="NETworkManager_2025.6.13.0_Checksums.sha256" repositoryKey="BornToBeRoot/NETworkManager" />
 - <GithubMirrorLink link="https://github.com/BornToBeRoot/NETworkManager/releases/download/2025.6.13.1/NETworkManager_2025.6.13.0_Portable.zip" text="NETworkManager_2025.6.13.0_Portable.zip" repositoryKey="BornToBeRoot/NETworkManager" />
 - <GithubMirrorLink link="https://github.com/BornToBeRoot/NETworkManager/releases/download/2025.6.13.1/NETworkManager_2025.6.13.0_Setup.msi" text="NETworkManager_2025.6.13.0_Setup.msi" repositoryKey="BornToBeRoot/NETworkManager" />
-
-
-
-## 2025.4.12.0
-
-- <GithubMirrorLink link="https://github.com/BornToBeRoot/NETworkManager/releases/download/2025.4.12.0/NETworkManager_2025.04.12.0_Hash.txt" text="NETworkManager_2025.04.12.0_Hash.txt" repositoryKey="BornToBeRoot/NETworkManager" />
-- <GithubMirrorLink link="https://github.com/BornToBeRoot/NETworkManager/releases/download/2025.4.12.0/NETworkManager_2025.4.12.0_Archive.zip" text="NETworkManager_2025.4.12.0_Archive.zip" repositoryKey="BornToBeRoot/NETworkManager" />
-- <GithubMirrorLink link="https://github.com/BornToBeRoot/NETworkManager/releases/download/2025.4.12.0/NETworkManager_2025.4.12.0_Portable.zip" text="NETworkManager_2025.4.12.0_Portable.zip" repositoryKey="BornToBeRoot/NETworkManager" />
-- <GithubMirrorLink link="https://github.com/BornToBeRoot/NETworkManager/releases/download/2025.4.12.0/NETworkManager_2025.4.12.0_Setup.msi" text="NETworkManager_2025.4.12.0_Setup.msi" repositoryKey="BornToBeRoot/NETworkManager" />
 
 
 
