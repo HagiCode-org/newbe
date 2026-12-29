@@ -18,6 +18,26 @@ ScreenToGif. 国内直接从官网 https://github.com/NickeManarin/ScreenToGif/ 
 import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 
+## 2.43.3
+
+- <GithubMirrorLink link="https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.3/ScreenToGif.2.43.3.Light.Portable.Arm64.zip" text="ScreenToGif.2.43.3.Light.Portable.Arm64.zip" repositoryKey="NickeManarin/ScreenToGif" />
+- <GithubMirrorLink link="https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.3/ScreenToGif.2.43.3.Light.Portable.x64.zip" text="ScreenToGif.2.43.3.Light.Portable.x64.zip" repositoryKey="NickeManarin/ScreenToGif" />
+- <GithubMirrorLink link="https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.3/ScreenToGif.2.43.3.Light.Portable.x86.zip" text="ScreenToGif.2.43.3.Light.Portable.x86.zip" repositoryKey="NickeManarin/ScreenToGif" />
+- <GithubMirrorLink link="https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.3/ScreenToGif.2.43.3.Light.Setup.Arm64.msi" text="ScreenToGif.2.43.3.Light.Setup.Arm64.msi" repositoryKey="NickeManarin/ScreenToGif" />
+- <GithubMirrorLink link="https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.3/ScreenToGif.2.43.3.Light.Setup.x64.msi" text="ScreenToGif.2.43.3.Light.Setup.x64.msi" repositoryKey="NickeManarin/ScreenToGif" />
+- <GithubMirrorLink link="https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.3/ScreenToGif.2.43.3.Light.Setup.x86.msi" text="ScreenToGif.2.43.3.Light.Setup.x86.msi" repositoryKey="NickeManarin/ScreenToGif" />
+- <GithubMirrorLink link="https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.3/ScreenToGif.2.43.3.Package.arm64.msix" text="ScreenToGif.2.43.3.Package.arm64.msix" repositoryKey="NickeManarin/ScreenToGif" />
+- <GithubMirrorLink link="https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.3/ScreenToGif.2.43.3.Package.x64.msix" text="ScreenToGif.2.43.3.Package.x64.msix" repositoryKey="NickeManarin/ScreenToGif" />
+- <GithubMirrorLink link="https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.3/ScreenToGif.2.43.3.Package.x86.msix" text="ScreenToGif.2.43.3.Package.x86.msix" repositoryKey="NickeManarin/ScreenToGif" />
+- <GithubMirrorLink link="https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.3/ScreenToGif.2.43.3.Portable.Arm64.zip" text="ScreenToGif.2.43.3.Portable.Arm64.zip" repositoryKey="NickeManarin/ScreenToGif" />
+- <GithubMirrorLink link="https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.3/ScreenToGif.2.43.3.Portable.x64.zip" text="ScreenToGif.2.43.3.Portable.x64.zip" repositoryKey="NickeManarin/ScreenToGif" />
+- <GithubMirrorLink link="https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.3/ScreenToGif.2.43.3.Portable.x86.zip" text="ScreenToGif.2.43.3.Portable.x86.zip" repositoryKey="NickeManarin/ScreenToGif" />
+- <GithubMirrorLink link="https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.3/ScreenToGif.2.43.3.Setup.Arm64.msi" text="ScreenToGif.2.43.3.Setup.Arm64.msi" repositoryKey="NickeManarin/ScreenToGif" />
+- <GithubMirrorLink link="https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.3/ScreenToGif.2.43.3.Setup.x64.msi" text="ScreenToGif.2.43.3.Setup.x64.msi" repositoryKey="NickeManarin/ScreenToGif" />
+- <GithubMirrorLink link="https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.3/ScreenToGif.2.43.3.Setup.x86.msi" text="ScreenToGif.2.43.3.Setup.x86.msi" repositoryKey="NickeManarin/ScreenToGif" />
+
+
+
 ## 2.43.2
 
 - <GithubMirrorLink link="https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.2/ScreenToGif.2.43.2.Light.Portable.Arm64.zip" text="ScreenToGif.2.43.2.Light.Portable.Arm64.zip" repositoryKey="NickeManarin/ScreenToGif" />
@@ -398,6 +418,8 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 
 
+
+
 ## 2.36
 
 - <GithubMirrorLink link="https://github.com/NickeManarin/ScreenToGif/releases/download/2.36/ScreenToGif.2.36.Light.Portable.Arm64.zip" text="ScreenToGif.2.36.Light.Portable.Arm64.zip" repositoryKey="NickeManarin/ScreenToGif" />
@@ -415,8 +437,6 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 - <GithubMirrorLink link="https://github.com/NickeManarin/ScreenToGif/releases/download/2.36/ScreenToGif.2.36.Setup.Arm64.msi" text="ScreenToGif.2.36.Setup.Arm64.msi" repositoryKey="NickeManarin/ScreenToGif" />
 - <GithubMirrorLink link="https://github.com/NickeManarin/ScreenToGif/releases/download/2.36/ScreenToGif.2.36.Setup.x64.msi" text="ScreenToGif.2.36.Setup.x64.msi" repositoryKey="NickeManarin/ScreenToGif" />
 - <GithubMirrorLink link="https://github.com/NickeManarin/ScreenToGif/releases/download/2.36/ScreenToGif.2.36.Setup.x86.msi" text="ScreenToGif.2.36.Setup.x86.msi" repositoryKey="NickeManarin/ScreenToGif" />
-
-
 
 
 
@@ -500,13 +520,6 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 - <GithubMirrorLink link="https://github.com/NickeManarin/ScreenToGif/releases/download/2.33/ScreenToGif.2.33.Portable.zip" text="ScreenToGif.2.33.Portable.zip" repositoryKey="NickeManarin/ScreenToGif" />
 - <GithubMirrorLink link="https://github.com/NickeManarin/ScreenToGif/releases/download/2.33/ScreenToGif.2.33.Setup.msi" text="ScreenToGif.2.33.Setup.msi" repositoryKey="NickeManarin/ScreenToGif" />
-
-
-
-## 2.32.1
-
-- <GithubMirrorLink link="https://github.com/NickeManarin/ScreenToGif/releases/download/2.32.1/ScreenToGif.2.32.1.Portable.zip" text="ScreenToGif.2.32.1.Portable.zip" repositoryKey="NickeManarin/ScreenToGif" />
-- <GithubMirrorLink link="https://github.com/NickeManarin/ScreenToGif/releases/download/2.32.1/ScreenToGif.2.32.1.Setup.msi" text="ScreenToGif.2.32.1.Setup.msi" repositoryKey="NickeManarin/ScreenToGif" />
 
 
 
