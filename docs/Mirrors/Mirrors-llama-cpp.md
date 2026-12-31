@@ -20,6 +20,727 @@ llama.cpp 是一个面向本地大模型推理的 C/C++ 运行时项目，强调
 import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 
+## b13849
+
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13849/cudart-llama-b13849-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13849-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13849/cudart-llama-b13849-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13849-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13849/cudart-llama-b13849-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13849-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13849/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13849/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13849/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13849/llama-b13849-bin-android-arm64-snapdragon.tar.gz" text="llama-b13849-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13849/llama-b13849-bin-android-arm64.tar.gz" text="llama-b13849-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13849/llama-b13849-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13849-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13849/llama-b13849-bin-macos-arm64.tar.gz" text="llama-b13849-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13849/llama-b13849-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13849-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13849/llama-b13849-bin-ubuntu-arm64.tar.gz" text="llama-b13849-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13849/llama-b13849-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13849-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13849/llama-b13849-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13849-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13849/llama-b13849-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13849-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13849/llama-b13849-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13849-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13849/llama-b13849-bin-ubuntu-s390x.tar.gz" text="llama-b13849-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13849/llama-b13849-bin-ubuntu-sycl-x64.tar.gz" text="llama-b13849-bin-ubuntu-sycl-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13849/llama-b13849-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13849-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13849/llama-b13849-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13849-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13849/llama-b13849-bin-ubuntu-x64.tar.gz" text="llama-b13849-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13849/llama-b13849-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13849-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13849/llama-b13849-bin-win-cpu-arm64.zip" text="llama-b13849-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13849/llama-b13849-bin-win-cpu-x64.zip" text="llama-b13849-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13849/llama-b13849-bin-win-cuda-12.4-x64.zip" text="llama-b13849-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13849/llama-b13849-bin-win-cuda-13.5-arm64.zip" text="llama-b13849-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+
+
+
+## b13848
+
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/cudart-llama-b13848-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13848-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/cudart-llama-b13848-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13848-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/cudart-llama-b13848-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13848-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-android-arm64-snapdragon.tar.gz" text="llama-b13848-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-android-arm64.tar.gz" text="llama-b13848-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13848-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-macos-arm64.tar.gz" text="llama-b13848-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13848-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-ubuntu-arm64.tar.gz" text="llama-b13848-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13848-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13848-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13848-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13848-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-ubuntu-s390x.tar.gz" text="llama-b13848-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-ubuntu-sycl-x64.tar.gz" text="llama-b13848-bin-ubuntu-sycl-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13848-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13848-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-ubuntu-x64.tar.gz" text="llama-b13848-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13848-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-win-cpu-arm64.zip" text="llama-b13848-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-win-cpu-x64.zip" text="llama-b13848-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-win-cuda-12.4-x64.zip" text="llama-b13848-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-win-cuda-13.5-arm64.zip" text="llama-b13848-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-win-cuda-13.5-x64.zip" text="llama-b13848-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-win-opencl-adreno-arm64.zip" text="llama-b13848-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13848-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-win-rocm-10.0-x64.zip" text="llama-b13848-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-win-sycl-x64.zip" text="llama-b13848-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-win-vulkan-arm64.zip" text="llama-b13848-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-win-vulkan-x64.zip" text="llama-b13848-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-ui.tar.gz" text="llama-b13848-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-xcframework.zip" text="llama-b13848-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
+
+
+
+## b13847
+
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/cudart-llama-b13847-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13847-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/cudart-llama-b13847-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13847-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/cudart-llama-b13847-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13847-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-android-arm64-snapdragon.tar.gz" text="llama-b13847-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-android-arm64.tar.gz" text="llama-b13847-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13847-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-macos-arm64.tar.gz" text="llama-b13847-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13847-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-ubuntu-arm64.tar.gz" text="llama-b13847-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13847-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13847-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13847-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13847-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-ubuntu-s390x.tar.gz" text="llama-b13847-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-ubuntu-sycl-x64.tar.gz" text="llama-b13847-bin-ubuntu-sycl-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13847-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13847-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-ubuntu-x64.tar.gz" text="llama-b13847-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13847-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-win-cpu-arm64.zip" text="llama-b13847-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-win-cpu-x64.zip" text="llama-b13847-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-win-cuda-12.4-x64.zip" text="llama-b13847-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-win-cuda-13.5-arm64.zip" text="llama-b13847-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-win-cuda-13.5-x64.zip" text="llama-b13847-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-win-opencl-adreno-arm64.zip" text="llama-b13847-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13847-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-win-rocm-10.0-x64.zip" text="llama-b13847-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-win-sycl-x64.zip" text="llama-b13847-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-win-vulkan-arm64.zip" text="llama-b13847-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-win-vulkan-x64.zip" text="llama-b13847-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-ui.tar.gz" text="llama-b13847-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-xcframework.zip" text="llama-b13847-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
+
+
+
+## b13846
+
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/cudart-llama-b13846-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13846-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/cudart-llama-b13846-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13846-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/cudart-llama-b13846-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13846-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-android-arm64-snapdragon.tar.gz" text="llama-b13846-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-android-arm64.tar.gz" text="llama-b13846-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13846-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-macos-arm64.tar.gz" text="llama-b13846-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13846-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-ubuntu-arm64.tar.gz" text="llama-b13846-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13846-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13846-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13846-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13846-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-ubuntu-s390x.tar.gz" text="llama-b13846-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-ubuntu-sycl-x64.tar.gz" text="llama-b13846-bin-ubuntu-sycl-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13846-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13846-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-ubuntu-x64.tar.gz" text="llama-b13846-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13846-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-win-cpu-arm64.zip" text="llama-b13846-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-win-cpu-x64.zip" text="llama-b13846-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-win-cuda-12.4-x64.zip" text="llama-b13846-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-win-cuda-13.5-arm64.zip" text="llama-b13846-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-win-cuda-13.5-x64.zip" text="llama-b13846-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-win-opencl-adreno-arm64.zip" text="llama-b13846-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13846-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-win-rocm-10.0-x64.zip" text="llama-b13846-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-win-sycl-x64.zip" text="llama-b13846-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-win-vulkan-arm64.zip" text="llama-b13846-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-win-vulkan-x64.zip" text="llama-b13846-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-ui.tar.gz" text="llama-b13846-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-xcframework.zip" text="llama-b13846-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
+
+
+
+## b13845
+
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/cudart-llama-b13845-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13845-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/cudart-llama-b13845-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13845-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/cudart-llama-b13845-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13845-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-android-arm64-snapdragon.tar.gz" text="llama-b13845-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-android-arm64.tar.gz" text="llama-b13845-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13845-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-macos-arm64.tar.gz" text="llama-b13845-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13845-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-ubuntu-arm64.tar.gz" text="llama-b13845-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13845-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13845-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13845-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13845-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-ubuntu-s390x.tar.gz" text="llama-b13845-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-ubuntu-sycl-x64.tar.gz" text="llama-b13845-bin-ubuntu-sycl-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13845-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13845-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-ubuntu-x64.tar.gz" text="llama-b13845-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13845-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-win-cpu-arm64.zip" text="llama-b13845-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-win-cpu-x64.zip" text="llama-b13845-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-win-cuda-12.4-x64.zip" text="llama-b13845-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-win-cuda-13.5-arm64.zip" text="llama-b13845-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-win-cuda-13.5-x64.zip" text="llama-b13845-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-win-opencl-adreno-arm64.zip" text="llama-b13845-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13845-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-win-rocm-10.0-x64.zip" text="llama-b13845-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-win-sycl-x64.zip" text="llama-b13845-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-win-vulkan-arm64.zip" text="llama-b13845-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-win-vulkan-x64.zip" text="llama-b13845-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-ui.tar.gz" text="llama-b13845-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-xcframework.zip" text="llama-b13845-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
+
+
+
+## b13844
+
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/cudart-llama-b13844-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13844-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/cudart-llama-b13844-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13844-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/cudart-llama-b13844-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13844-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-android-arm64-snapdragon.tar.gz" text="llama-b13844-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-android-arm64.tar.gz" text="llama-b13844-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13844-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-macos-arm64.tar.gz" text="llama-b13844-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13844-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-ubuntu-arm64.tar.gz" text="llama-b13844-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13844-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13844-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13844-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13844-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-ubuntu-s390x.tar.gz" text="llama-b13844-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-ubuntu-sycl-x64.tar.gz" text="llama-b13844-bin-ubuntu-sycl-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13844-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13844-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-ubuntu-x64.tar.gz" text="llama-b13844-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13844-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-win-cpu-arm64.zip" text="llama-b13844-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-win-cpu-x64.zip" text="llama-b13844-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-win-cuda-12.4-x64.zip" text="llama-b13844-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-win-cuda-13.5-arm64.zip" text="llama-b13844-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-win-cuda-13.5-x64.zip" text="llama-b13844-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-win-opencl-adreno-arm64.zip" text="llama-b13844-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13844-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-win-rocm-10.0-x64.zip" text="llama-b13844-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-win-sycl-x64.zip" text="llama-b13844-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-win-vulkan-arm64.zip" text="llama-b13844-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-bin-win-vulkan-x64.zip" text="llama-b13844-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-ui.tar.gz" text="llama-b13844-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13844/llama-b13844-xcframework.zip" text="llama-b13844-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
+
+
+
+## b13843
+
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/cudart-llama-b13843-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13843-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/cudart-llama-b13843-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13843-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/cudart-llama-b13843-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13843-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-bin-android-arm64-snapdragon.tar.gz" text="llama-b13843-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-bin-android-arm64.tar.gz" text="llama-b13843-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13843-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-bin-macos-arm64.tar.gz" text="llama-b13843-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13843-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-bin-ubuntu-arm64.tar.gz" text="llama-b13843-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13843-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13843-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13843-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13843-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-bin-ubuntu-s390x.tar.gz" text="llama-b13843-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-bin-ubuntu-sycl-x64.tar.gz" text="llama-b13843-bin-ubuntu-sycl-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13843-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13843-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-bin-ubuntu-x64.tar.gz" text="llama-b13843-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13843-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-bin-win-cpu-arm64.zip" text="llama-b13843-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-bin-win-cpu-x64.zip" text="llama-b13843-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-bin-win-cuda-12.4-x64.zip" text="llama-b13843-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-bin-win-cuda-13.5-arm64.zip" text="llama-b13843-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-bin-win-cuda-13.5-x64.zip" text="llama-b13843-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-bin-win-opencl-adreno-arm64.zip" text="llama-b13843-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13843-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-bin-win-rocm-10.0-x64.zip" text="llama-b13843-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-bin-win-sycl-x64.zip" text="llama-b13843-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-bin-win-vulkan-arm64.zip" text="llama-b13843-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-bin-win-vulkan-x64.zip" text="llama-b13843-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-ui.tar.gz" text="llama-b13843-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13843/llama-b13843-xcframework.zip" text="llama-b13843-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
+
+
+
+## b13842
+
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/cudart-llama-b13842-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13842-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/cudart-llama-b13842-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13842-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/cudart-llama-b13842-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13842-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-android-arm64-snapdragon.tar.gz" text="llama-b13842-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-android-arm64.tar.gz" text="llama-b13842-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13842-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-macos-arm64.tar.gz" text="llama-b13842-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13842-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-ubuntu-arm64.tar.gz" text="llama-b13842-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13842-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13842-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13842-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13842-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-ubuntu-s390x.tar.gz" text="llama-b13842-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-ubuntu-sycl-x64.tar.gz" text="llama-b13842-bin-ubuntu-sycl-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13842-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13842-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-ubuntu-x64.tar.gz" text="llama-b13842-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13842-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-win-cpu-arm64.zip" text="llama-b13842-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-win-cpu-x64.zip" text="llama-b13842-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-win-cuda-12.4-x64.zip" text="llama-b13842-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-win-cuda-13.5-arm64.zip" text="llama-b13842-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-win-cuda-13.5-x64.zip" text="llama-b13842-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-win-opencl-adreno-arm64.zip" text="llama-b13842-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13842-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-win-rocm-10.0-x64.zip" text="llama-b13842-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-win-sycl-x64.zip" text="llama-b13842-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-win-vulkan-arm64.zip" text="llama-b13842-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-win-vulkan-x64.zip" text="llama-b13842-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-ui.tar.gz" text="llama-b13842-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-xcframework.zip" text="llama-b13842-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
+
+
+
+## b13841
+
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/cudart-llama-b13841-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13841-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/cudart-llama-b13841-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13841-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/cudart-llama-b13841-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13841-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-bin-android-arm64-snapdragon.tar.gz" text="llama-b13841-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-bin-android-arm64.tar.gz" text="llama-b13841-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13841-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-bin-macos-arm64.tar.gz" text="llama-b13841-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13841-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-bin-ubuntu-arm64.tar.gz" text="llama-b13841-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13841-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13841-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13841-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13841-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-bin-ubuntu-s390x.tar.gz" text="llama-b13841-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-bin-ubuntu-sycl-x64.tar.gz" text="llama-b13841-bin-ubuntu-sycl-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13841-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13841-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-bin-ubuntu-x64.tar.gz" text="llama-b13841-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13841-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-bin-win-cpu-arm64.zip" text="llama-b13841-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-bin-win-cpu-x64.zip" text="llama-b13841-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-bin-win-cuda-12.4-x64.zip" text="llama-b13841-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-bin-win-cuda-13.5-arm64.zip" text="llama-b13841-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-bin-win-cuda-13.5-x64.zip" text="llama-b13841-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-bin-win-opencl-adreno-arm64.zip" text="llama-b13841-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13841-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-bin-win-rocm-10.0-x64.zip" text="llama-b13841-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-bin-win-sycl-x64.zip" text="llama-b13841-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-bin-win-vulkan-arm64.zip" text="llama-b13841-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-bin-win-vulkan-x64.zip" text="llama-b13841-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-ui.tar.gz" text="llama-b13841-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13841/llama-b13841-xcframework.zip" text="llama-b13841-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
+
+
+
+## b13840
+
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/cudart-llama-b13840-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13840-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/cudart-llama-b13840-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13840-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/cudart-llama-b13840-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13840-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-android-arm64-snapdragon.tar.gz" text="llama-b13840-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-android-arm64.tar.gz" text="llama-b13840-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13840-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-macos-arm64.tar.gz" text="llama-b13840-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13840-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-ubuntu-arm64.tar.gz" text="llama-b13840-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13840-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13840-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13840-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13840-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-ubuntu-s390x.tar.gz" text="llama-b13840-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-ubuntu-sycl-x64.tar.gz" text="llama-b13840-bin-ubuntu-sycl-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13840-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13840-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-ubuntu-x64.tar.gz" text="llama-b13840-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13840-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-win-cpu-arm64.zip" text="llama-b13840-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-win-cpu-x64.zip" text="llama-b13840-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-win-cuda-12.4-x64.zip" text="llama-b13840-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-win-cuda-13.5-arm64.zip" text="llama-b13840-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-win-cuda-13.5-x64.zip" text="llama-b13840-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-win-opencl-adreno-arm64.zip" text="llama-b13840-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13840-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-win-rocm-10.0-x64.zip" text="llama-b13840-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-win-sycl-x64.zip" text="llama-b13840-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-win-vulkan-arm64.zip" text="llama-b13840-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-win-vulkan-x64.zip" text="llama-b13840-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-ui.tar.gz" text="llama-b13840-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-xcframework.zip" text="llama-b13840-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
+
+
+
+## b13839
+
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/cudart-llama-b13839-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13839-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/cudart-llama-b13839-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13839-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/cudart-llama-b13839-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13839-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-android-arm64-snapdragon.tar.gz" text="llama-b13839-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-android-arm64.tar.gz" text="llama-b13839-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13839-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-macos-arm64.tar.gz" text="llama-b13839-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13839-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-ubuntu-arm64.tar.gz" text="llama-b13839-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13839-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13839-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13839-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13839-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-ubuntu-s390x.tar.gz" text="llama-b13839-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-ubuntu-sycl-x64.tar.gz" text="llama-b13839-bin-ubuntu-sycl-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13839-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13839-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-ubuntu-x64.tar.gz" text="llama-b13839-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13839-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-win-cpu-arm64.zip" text="llama-b13839-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-win-cpu-x64.zip" text="llama-b13839-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-win-cuda-12.4-x64.zip" text="llama-b13839-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-win-cuda-13.5-arm64.zip" text="llama-b13839-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-win-cuda-13.5-x64.zip" text="llama-b13839-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-win-opencl-adreno-arm64.zip" text="llama-b13839-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13839-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-win-rocm-10.0-x64.zip" text="llama-b13839-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-win-sycl-x64.zip" text="llama-b13839-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-win-vulkan-arm64.zip" text="llama-b13839-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-win-vulkan-x64.zip" text="llama-b13839-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-ui.tar.gz" text="llama-b13839-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-xcframework.zip" text="llama-b13839-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
+
+
+
+## b13838
+
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/cudart-llama-b13838-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13838-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/cudart-llama-b13838-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13838-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/cudart-llama-b13838-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13838-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-android-arm64-snapdragon.tar.gz" text="llama-b13838-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-android-arm64.tar.gz" text="llama-b13838-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13838-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-macos-arm64.tar.gz" text="llama-b13838-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13838-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-ubuntu-arm64.tar.gz" text="llama-b13838-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13838-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13838-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13838-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13838-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-ubuntu-s390x.tar.gz" text="llama-b13838-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-ubuntu-sycl-x64.tar.gz" text="llama-b13838-bin-ubuntu-sycl-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13838-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13838-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-ubuntu-x64.tar.gz" text="llama-b13838-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13838-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-win-cpu-arm64.zip" text="llama-b13838-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-win-cpu-x64.zip" text="llama-b13838-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-win-cuda-12.4-x64.zip" text="llama-b13838-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-win-cuda-13.5-arm64.zip" text="llama-b13838-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-win-cuda-13.5-x64.zip" text="llama-b13838-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-win-opencl-adreno-arm64.zip" text="llama-b13838-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13838-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-win-rocm-10.0-x64.zip" text="llama-b13838-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-win-sycl-x64.zip" text="llama-b13838-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-win-vulkan-arm64.zip" text="llama-b13838-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-win-vulkan-x64.zip" text="llama-b13838-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-ui.tar.gz" text="llama-b13838-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-xcframework.zip" text="llama-b13838-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
+
+
+
+## b13837
+
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/cudart-llama-b13837-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13837-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/cudart-llama-b13837-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13837-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/cudart-llama-b13837-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13837-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-bin-android-arm64-snapdragon.tar.gz" text="llama-b13837-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-bin-android-arm64.tar.gz" text="llama-b13837-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13837-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-bin-macos-arm64.tar.gz" text="llama-b13837-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13837-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-bin-ubuntu-arm64.tar.gz" text="llama-b13837-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13837-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13837-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13837-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13837-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-bin-ubuntu-s390x.tar.gz" text="llama-b13837-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-bin-ubuntu-sycl-x64.tar.gz" text="llama-b13837-bin-ubuntu-sycl-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13837-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13837-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-bin-ubuntu-x64.tar.gz" text="llama-b13837-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13837-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-bin-win-cpu-arm64.zip" text="llama-b13837-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-bin-win-cpu-x64.zip" text="llama-b13837-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-bin-win-cuda-12.4-x64.zip" text="llama-b13837-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-bin-win-cuda-13.5-arm64.zip" text="llama-b13837-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-bin-win-cuda-13.5-x64.zip" text="llama-b13837-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-bin-win-opencl-adreno-arm64.zip" text="llama-b13837-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13837-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-bin-win-rocm-10.0-x64.zip" text="llama-b13837-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-bin-win-sycl-x64.zip" text="llama-b13837-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-bin-win-vulkan-arm64.zip" text="llama-b13837-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-bin-win-vulkan-x64.zip" text="llama-b13837-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-ui.tar.gz" text="llama-b13837-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13837/llama-b13837-xcframework.zip" text="llama-b13837-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
+
+
+
+## b13836
+
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13836/cudart-llama-b13836-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13836-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+
+
+
+## b13833
+
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/cudart-llama-b13833-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13833-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/cudart-llama-b13833-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13833-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/cudart-llama-b13833-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13833-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-bin-android-arm64-snapdragon.tar.gz" text="llama-b13833-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-bin-android-arm64.tar.gz" text="llama-b13833-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13833-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-bin-macos-arm64.tar.gz" text="llama-b13833-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13833-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-bin-ubuntu-arm64.tar.gz" text="llama-b13833-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13833-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13833-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13833-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13833-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-bin-ubuntu-s390x.tar.gz" text="llama-b13833-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-bin-ubuntu-sycl-x64.tar.gz" text="llama-b13833-bin-ubuntu-sycl-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13833-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13833-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-bin-ubuntu-x64.tar.gz" text="llama-b13833-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13833-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-bin-win-cpu-arm64.zip" text="llama-b13833-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-bin-win-cpu-x64.zip" text="llama-b13833-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-bin-win-cuda-12.4-x64.zip" text="llama-b13833-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-bin-win-cuda-13.5-arm64.zip" text="llama-b13833-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-bin-win-cuda-13.5-x64.zip" text="llama-b13833-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-bin-win-opencl-adreno-arm64.zip" text="llama-b13833-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13833-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-bin-win-rocm-10.0-x64.zip" text="llama-b13833-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-bin-win-sycl-x64.zip" text="llama-b13833-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-bin-win-vulkan-arm64.zip" text="llama-b13833-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-bin-win-vulkan-x64.zip" text="llama-b13833-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-ui.tar.gz" text="llama-b13833-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13833/llama-b13833-xcframework.zip" text="llama-b13833-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
+
+
+
+## b13816
+
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/cudart-llama-b13816-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13816-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/cudart-llama-b13816-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13816-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/cudart-llama-b13816-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13816-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-android-arm64-snapdragon.tar.gz" text="llama-b13816-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-android-arm64.tar.gz" text="llama-b13816-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13816-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-macos-arm64.tar.gz" text="llama-b13816-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13816-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-ubuntu-arm64.tar.gz" text="llama-b13816-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13816-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13816-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13816-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13816-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-ubuntu-s390x.tar.gz" text="llama-b13816-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-ubuntu-sycl-fp16-x64.tar.gz" text="llama-b13816-bin-ubuntu-sycl-fp16-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-ubuntu-sycl-fp32-x64.tar.gz" text="llama-b13816-bin-ubuntu-sycl-fp32-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13816-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13816-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-ubuntu-x64.tar.gz" text="llama-b13816-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13816-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-win-cpu-arm64.zip" text="llama-b13816-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-win-cpu-x64.zip" text="llama-b13816-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-win-cuda-12.4-x64.zip" text="llama-b13816-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-win-cuda-13.5-arm64.zip" text="llama-b13816-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-win-cuda-13.5-x64.zip" text="llama-b13816-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-win-opencl-adreno-arm64.zip" text="llama-b13816-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13816-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-win-rocm-10.0-x64.zip" text="llama-b13816-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-win-sycl-x64.zip" text="llama-b13816-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-win-vulkan-arm64.zip" text="llama-b13816-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-bin-win-vulkan-x64.zip" text="llama-b13816-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-ui.tar.gz" text="llama-b13816-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13816/llama-b13816-xcframework.zip" text="llama-b13816-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
+
+
+
+## b13815
+
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/cudart-llama-b13815-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13815-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/cudart-llama-b13815-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13815-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/cudart-llama-b13815-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13815-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-android-arm64-snapdragon.tar.gz" text="llama-b13815-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-android-arm64.tar.gz" text="llama-b13815-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13815-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-macos-arm64.tar.gz" text="llama-b13815-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13815-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-ubuntu-arm64.tar.gz" text="llama-b13815-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13815-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13815-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13815-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13815-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-ubuntu-s390x.tar.gz" text="llama-b13815-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-ubuntu-sycl-fp16-x64.tar.gz" text="llama-b13815-bin-ubuntu-sycl-fp16-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-ubuntu-sycl-fp32-x64.tar.gz" text="llama-b13815-bin-ubuntu-sycl-fp32-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13815-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13815-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-ubuntu-x64.tar.gz" text="llama-b13815-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13815-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-win-cpu-arm64.zip" text="llama-b13815-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-win-cpu-x64.zip" text="llama-b13815-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-win-cuda-12.4-x64.zip" text="llama-b13815-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-win-cuda-13.5-arm64.zip" text="llama-b13815-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-win-cuda-13.5-x64.zip" text="llama-b13815-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-win-opencl-adreno-arm64.zip" text="llama-b13815-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13815-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-win-rocm-10.0-x64.zip" text="llama-b13815-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-win-sycl-x64.zip" text="llama-b13815-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-win-vulkan-arm64.zip" text="llama-b13815-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-win-vulkan-x64.zip" text="llama-b13815-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-ui.tar.gz" text="llama-b13815-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-xcframework.zip" text="llama-b13815-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
+
+
+
+## b13813
+
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/cudart-llama-b13813-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13813-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/cudart-llama-b13813-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13813-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/cudart-llama-b13813-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13813-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-android-arm64-snapdragon.tar.gz" text="llama-b13813-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-android-arm64.tar.gz" text="llama-b13813-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13813-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-macos-arm64.tar.gz" text="llama-b13813-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13813-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-ubuntu-arm64.tar.gz" text="llama-b13813-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13813-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13813-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13813-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13813-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-ubuntu-s390x.tar.gz" text="llama-b13813-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-ubuntu-sycl-fp16-x64.tar.gz" text="llama-b13813-bin-ubuntu-sycl-fp16-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-ubuntu-sycl-fp32-x64.tar.gz" text="llama-b13813-bin-ubuntu-sycl-fp32-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13813-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13813-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-ubuntu-x64.tar.gz" text="llama-b13813-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13813-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-win-cpu-arm64.zip" text="llama-b13813-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-win-cpu-x64.zip" text="llama-b13813-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-win-cuda-12.4-x64.zip" text="llama-b13813-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-win-cuda-13.5-arm64.zip" text="llama-b13813-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-win-cuda-13.5-x64.zip" text="llama-b13813-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-win-opencl-adreno-arm64.zip" text="llama-b13813-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13813-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-win-rocm-10.0-x64.zip" text="llama-b13813-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-win-sycl-x64.zip" text="llama-b13813-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-win-vulkan-arm64.zip" text="llama-b13813-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-bin-win-vulkan-x64.zip" text="llama-b13813-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-ui.tar.gz" text="llama-b13813-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13813/llama-b13813-xcframework.zip" text="llama-b13813-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
+
+
+
+## b13812
+
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/cudart-llama-b13812-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13812-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/cudart-llama-b13812-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13812-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/cudart-llama-b13812-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13812-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-android-arm64-snapdragon.tar.gz" text="llama-b13812-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-android-arm64.tar.gz" text="llama-b13812-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13812-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-macos-arm64.tar.gz" text="llama-b13812-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13812-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-ubuntu-arm64.tar.gz" text="llama-b13812-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13812-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13812-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13812-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13812-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-ubuntu-s390x.tar.gz" text="llama-b13812-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-ubuntu-sycl-fp16-x64.tar.gz" text="llama-b13812-bin-ubuntu-sycl-fp16-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-ubuntu-sycl-fp32-x64.tar.gz" text="llama-b13812-bin-ubuntu-sycl-fp32-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13812-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13812-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-ubuntu-x64.tar.gz" text="llama-b13812-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13812-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-win-cpu-arm64.zip" text="llama-b13812-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-win-cpu-x64.zip" text="llama-b13812-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-win-cuda-12.4-x64.zip" text="llama-b13812-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-win-cuda-13.5-arm64.zip" text="llama-b13812-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-win-cuda-13.5-x64.zip" text="llama-b13812-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-win-opencl-adreno-arm64.zip" text="llama-b13812-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13812-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-win-rocm-10.0-x64.zip" text="llama-b13812-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-win-sycl-x64.zip" text="llama-b13812-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-win-vulkan-arm64.zip" text="llama-b13812-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-bin-win-vulkan-x64.zip" text="llama-b13812-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-ui.tar.gz" text="llama-b13812-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
+- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13812/llama-b13812-xcframework.zip" text="llama-b13812-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
+
+
+
 ## b13810
 
 - <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13810/cudart-llama-b13810-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13810-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
@@ -58,6 +779,8 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 - <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13810/llama-b13810-bin-win-vulkan-x64.zip" text="llama-b13810-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
 - <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13810/llama-b13810-ui.tar.gz" text="llama-b13810-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
 - <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13810/llama-b13810-xcframework.zip" text="llama-b13810-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
+
+
 
 
 
@@ -433,635 +1156,6 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 - <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13799/llama-b13799-bin-win-vulkan-x64.zip" text="llama-b13799-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
 - <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13799/llama-b13799-ui.tar.gz" text="llama-b13799-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
 - <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13799/llama-b13799-xcframework.zip" text="llama-b13799-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
-
-
-
-## b13797
-
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/cudart-llama-b13797-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13797-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/cudart-llama-b13797-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13797-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/cudart-llama-b13797-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13797-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-android-arm64-snapdragon.tar.gz" text="llama-b13797-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-android-arm64.tar.gz" text="llama-b13797-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13797-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-macos-arm64.tar.gz" text="llama-b13797-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13797-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-ubuntu-arm64.tar.gz" text="llama-b13797-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13797-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13797-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13797-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13797-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-ubuntu-s390x.tar.gz" text="llama-b13797-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-ubuntu-sycl-fp16-x64.tar.gz" text="llama-b13797-bin-ubuntu-sycl-fp16-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-ubuntu-sycl-fp32-x64.tar.gz" text="llama-b13797-bin-ubuntu-sycl-fp32-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13797-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13797-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-ubuntu-x64.tar.gz" text="llama-b13797-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13797-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-win-cpu-arm64.zip" text="llama-b13797-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-win-cpu-x64.zip" text="llama-b13797-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-win-cuda-12.4-x64.zip" text="llama-b13797-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-win-cuda-13.5-arm64.zip" text="llama-b13797-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-win-cuda-13.5-x64.zip" text="llama-b13797-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-win-opencl-adreno-arm64.zip" text="llama-b13797-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13797-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-win-rocm-10.0-x64.zip" text="llama-b13797-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-win-sycl-x64.zip" text="llama-b13797-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-win-vulkan-arm64.zip" text="llama-b13797-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-bin-win-vulkan-x64.zip" text="llama-b13797-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-ui.tar.gz" text="llama-b13797-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13797/llama-b13797-xcframework.zip" text="llama-b13797-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
-
-
-
-## b13795
-
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13795/cudart-llama-b13795-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13795-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13795/cudart-llama-b13795-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13795-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13795/cudart-llama-b13795-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13795-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13795/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13795/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13795/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13795/llama-b13795-bin-android-arm64-snapdragon.tar.gz" text="llama-b13795-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13795/llama-b13795-bin-android-arm64.tar.gz" text="llama-b13795-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13795/llama-b13795-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13795-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13795/llama-b13795-bin-macos-arm64.tar.gz" text="llama-b13795-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13795/llama-b13795-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13795-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13795/llama-b13795-bin-ubuntu-arm64.tar.gz" text="llama-b13795-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13795/llama-b13795-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13795-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13795/llama-b13795-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13795-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13795/llama-b13795-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13795-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13795/llama-b13795-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13795-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13795/llama-b13795-bin-ubuntu-s390x.tar.gz" text="llama-b13795-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13795/llama-b13795-bin-ubuntu-sycl-fp16-x64.tar.gz" text="llama-b13795-bin-ubuntu-sycl-fp16-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-
-
-
-## b13793
-
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/cudart-llama-b13793-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13793-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/cudart-llama-b13793-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13793-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/cudart-llama-b13793-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13793-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-android-arm64-snapdragon.tar.gz" text="llama-b13793-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-android-arm64.tar.gz" text="llama-b13793-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13793-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-macos-arm64.tar.gz" text="llama-b13793-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13793-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-ubuntu-arm64.tar.gz" text="llama-b13793-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13793-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13793-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13793-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13793-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-ubuntu-s390x.tar.gz" text="llama-b13793-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-ubuntu-sycl-fp16-x64.tar.gz" text="llama-b13793-bin-ubuntu-sycl-fp16-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-ubuntu-sycl-fp32-x64.tar.gz" text="llama-b13793-bin-ubuntu-sycl-fp32-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13793-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13793-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-ubuntu-x64.tar.gz" text="llama-b13793-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13793-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-win-cpu-arm64.zip" text="llama-b13793-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-win-cpu-x64.zip" text="llama-b13793-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-win-cuda-12.4-x64.zip" text="llama-b13793-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-win-cuda-13.5-arm64.zip" text="llama-b13793-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-win-cuda-13.5-x64.zip" text="llama-b13793-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-win-opencl-adreno-arm64.zip" text="llama-b13793-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13793-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-win-rocm-10.0-x64.zip" text="llama-b13793-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-win-sycl-x64.zip" text="llama-b13793-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-win-vulkan-arm64.zip" text="llama-b13793-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-win-vulkan-x64.zip" text="llama-b13793-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-ui.tar.gz" text="llama-b13793-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-xcframework.zip" text="llama-b13793-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
-
-
-
-## b13792
-
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/cudart-llama-b13792-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13792-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/cudart-llama-b13792-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13792-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/cudart-llama-b13792-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13792-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-android-arm64-snapdragon.tar.gz" text="llama-b13792-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-android-arm64.tar.gz" text="llama-b13792-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13792-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-macos-arm64.tar.gz" text="llama-b13792-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13792-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-ubuntu-arm64.tar.gz" text="llama-b13792-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13792-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13792-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13792-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13792-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-ubuntu-s390x.tar.gz" text="llama-b13792-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-ubuntu-sycl-fp16-x64.tar.gz" text="llama-b13792-bin-ubuntu-sycl-fp16-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-ubuntu-sycl-fp32-x64.tar.gz" text="llama-b13792-bin-ubuntu-sycl-fp32-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13792-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13792-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-ubuntu-x64.tar.gz" text="llama-b13792-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13792-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-win-cpu-arm64.zip" text="llama-b13792-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-win-cpu-x64.zip" text="llama-b13792-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-win-cuda-12.4-x64.zip" text="llama-b13792-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-win-cuda-13.5-arm64.zip" text="llama-b13792-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-win-cuda-13.5-x64.zip" text="llama-b13792-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-win-opencl-adreno-arm64.zip" text="llama-b13792-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13792-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-win-rocm-10.0-x64.zip" text="llama-b13792-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-
-
-
-## b13791
-
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/cudart-llama-b13791-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13791-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/cudart-llama-b13791-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13791-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/cudart-llama-b13791-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13791-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-android-arm64-snapdragon.tar.gz" text="llama-b13791-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-android-arm64.tar.gz" text="llama-b13791-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13791-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-macos-arm64.tar.gz" text="llama-b13791-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13791-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-ubuntu-arm64.tar.gz" text="llama-b13791-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13791-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13791-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13791-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13791-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-ubuntu-s390x.tar.gz" text="llama-b13791-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-ubuntu-sycl-fp16-x64.tar.gz" text="llama-b13791-bin-ubuntu-sycl-fp16-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-ubuntu-sycl-fp32-x64.tar.gz" text="llama-b13791-bin-ubuntu-sycl-fp32-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13791-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13791-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-ubuntu-x64.tar.gz" text="llama-b13791-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13791-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-win-cpu-arm64.zip" text="llama-b13791-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-win-cpu-x64.zip" text="llama-b13791-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-win-cuda-12.4-x64.zip" text="llama-b13791-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-win-cuda-13.5-arm64.zip" text="llama-b13791-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-win-cuda-13.5-x64.zip" text="llama-b13791-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-win-opencl-adreno-arm64.zip" text="llama-b13791-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13791-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-win-rocm-10.0-x64.zip" text="llama-b13791-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-win-sycl-x64.zip" text="llama-b13791-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-win-vulkan-arm64.zip" text="llama-b13791-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-win-vulkan-x64.zip" text="llama-b13791-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-ui.tar.gz" text="llama-b13791-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-xcframework.zip" text="llama-b13791-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
-
-
-
-## b13789
-
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13789/cudart-llama-b13789-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13789-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13789/cudart-llama-b13789-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13789-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-
-
-
-## b13774
-
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/cudart-llama-b13774-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13774-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/cudart-llama-b13774-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13774-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/cudart-llama-b13774-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13774-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-android-arm64-snapdragon.tar.gz" text="llama-b13774-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-android-arm64.tar.gz" text="llama-b13774-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13774-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-macos-arm64.tar.gz" text="llama-b13774-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13774-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-ubuntu-arm64.tar.gz" text="llama-b13774-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13774-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13774-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13774-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13774-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-ubuntu-s390x.tar.gz" text="llama-b13774-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-ubuntu-sycl-fp16-x64.tar.gz" text="llama-b13774-bin-ubuntu-sycl-fp16-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-ubuntu-sycl-fp32-x64.tar.gz" text="llama-b13774-bin-ubuntu-sycl-fp32-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13774-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13774-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-ubuntu-x64.tar.gz" text="llama-b13774-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13774-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-win-cpu-arm64.zip" text="llama-b13774-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-win-cpu-x64.zip" text="llama-b13774-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-win-cuda-12.4-x64.zip" text="llama-b13774-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-win-cuda-13.5-arm64.zip" text="llama-b13774-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-win-cuda-13.5-x64.zip" text="llama-b13774-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-win-opencl-adreno-arm64.zip" text="llama-b13774-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13774-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-win-rocm-10.0-x64.zip" text="llama-b13774-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-win-sycl-x64.zip" text="llama-b13774-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-win-vulkan-arm64.zip" text="llama-b13774-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-bin-win-vulkan-x64.zip" text="llama-b13774-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-ui.tar.gz" text="llama-b13774-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13774/llama-b13774-xcframework.zip" text="llama-b13774-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
-
-
-
-## b13773
-
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/cudart-llama-b13773-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13773-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/cudart-llama-b13773-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13773-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/cudart-llama-b13773-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13773-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-android-arm64-snapdragon.tar.gz" text="llama-b13773-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-android-arm64.tar.gz" text="llama-b13773-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13773-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-macos-arm64.tar.gz" text="llama-b13773-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13773-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-ubuntu-arm64.tar.gz" text="llama-b13773-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13773-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13773-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13773-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13773-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-ubuntu-s390x.tar.gz" text="llama-b13773-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-ubuntu-sycl-fp16-x64.tar.gz" text="llama-b13773-bin-ubuntu-sycl-fp16-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-ubuntu-sycl-fp32-x64.tar.gz" text="llama-b13773-bin-ubuntu-sycl-fp32-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13773-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13773-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-ubuntu-x64.tar.gz" text="llama-b13773-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13773-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-win-cpu-arm64.zip" text="llama-b13773-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-win-cpu-x64.zip" text="llama-b13773-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-win-cuda-12.4-x64.zip" text="llama-b13773-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-win-cuda-13.5-arm64.zip" text="llama-b13773-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-win-cuda-13.5-x64.zip" text="llama-b13773-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-win-opencl-adreno-arm64.zip" text="llama-b13773-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13773-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-win-rocm-10.0-x64.zip" text="llama-b13773-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-win-sycl-x64.zip" text="llama-b13773-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-win-vulkan-arm64.zip" text="llama-b13773-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-bin-win-vulkan-x64.zip" text="llama-b13773-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-ui.tar.gz" text="llama-b13773-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13773/llama-b13773-xcframework.zip" text="llama-b13773-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
-
-
-
-## b13762
-
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/cudart-llama-b13762-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13762-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/cudart-llama-b13762-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13762-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/cudart-llama-b13762-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13762-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-android-arm64-snapdragon.tar.gz" text="llama-b13762-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-android-arm64.tar.gz" text="llama-b13762-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13762-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-macos-arm64.tar.gz" text="llama-b13762-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13762-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-ubuntu-arm64.tar.gz" text="llama-b13762-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13762-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13762-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13762-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13762-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-ubuntu-s390x.tar.gz" text="llama-b13762-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-ubuntu-sycl-fp16-x64.tar.gz" text="llama-b13762-bin-ubuntu-sycl-fp16-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-ubuntu-sycl-fp32-x64.tar.gz" text="llama-b13762-bin-ubuntu-sycl-fp32-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13762-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13762-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-ubuntu-x64.tar.gz" text="llama-b13762-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13762-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-win-cpu-arm64.zip" text="llama-b13762-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-win-cpu-x64.zip" text="llama-b13762-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-win-cuda-12.4-x64.zip" text="llama-b13762-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-win-cuda-13.5-arm64.zip" text="llama-b13762-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-win-cuda-13.5-x64.zip" text="llama-b13762-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-win-opencl-adreno-arm64.zip" text="llama-b13762-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13762-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-win-rocm-10.0-x64.zip" text="llama-b13762-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-win-sycl-x64.zip" text="llama-b13762-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-win-vulkan-arm64.zip" text="llama-b13762-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-bin-win-vulkan-x64.zip" text="llama-b13762-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-ui.tar.gz" text="llama-b13762-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13762/llama-b13762-xcframework.zip" text="llama-b13762-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
-
-
-
-
-
-## b13760
-
-
-
-
-## b13759
-
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/cudart-llama-b13759-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13759-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/cudart-llama-b13759-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13759-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/cudart-llama-b13759-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13759-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-android-arm64-snapdragon.tar.gz" text="llama-b13759-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-android-arm64.tar.gz" text="llama-b13759-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13759-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-macos-arm64.tar.gz" text="llama-b13759-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13759-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-ubuntu-arm64.tar.gz" text="llama-b13759-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13759-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13759-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13759-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13759-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-ubuntu-s390x.tar.gz" text="llama-b13759-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-ubuntu-sycl-fp16-x64.tar.gz" text="llama-b13759-bin-ubuntu-sycl-fp16-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-ubuntu-sycl-fp32-x64.tar.gz" text="llama-b13759-bin-ubuntu-sycl-fp32-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13759-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13759-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-ubuntu-x64.tar.gz" text="llama-b13759-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13759-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-win-cpu-arm64.zip" text="llama-b13759-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-win-cpu-x64.zip" text="llama-b13759-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-win-cuda-12.4-x64.zip" text="llama-b13759-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-win-cuda-13.5-arm64.zip" text="llama-b13759-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-win-cuda-13.5-x64.zip" text="llama-b13759-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-win-opencl-adreno-arm64.zip" text="llama-b13759-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13759-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-win-rocm-10.0-x64.zip" text="llama-b13759-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-win-sycl-x64.zip" text="llama-b13759-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-win-vulkan-arm64.zip" text="llama-b13759-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-bin-win-vulkan-x64.zip" text="llama-b13759-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-ui.tar.gz" text="llama-b13759-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13759/llama-b13759-xcframework.zip" text="llama-b13759-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
-
-
-
-## b13758
-
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/cudart-llama-b13758-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13758-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/cudart-llama-b13758-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13758-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/cudart-llama-b13758-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13758-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-android-arm64-snapdragon.tar.gz" text="llama-b13758-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-android-arm64.tar.gz" text="llama-b13758-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13758-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-macos-arm64.tar.gz" text="llama-b13758-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13758-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-ubuntu-arm64.tar.gz" text="llama-b13758-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13758-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13758-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13758-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13758-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-ubuntu-s390x.tar.gz" text="llama-b13758-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-ubuntu-sycl-fp16-x64.tar.gz" text="llama-b13758-bin-ubuntu-sycl-fp16-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-ubuntu-sycl-fp32-x64.tar.gz" text="llama-b13758-bin-ubuntu-sycl-fp32-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13758-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13758-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-ubuntu-x64.tar.gz" text="llama-b13758-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13758-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-win-cpu-arm64.zip" text="llama-b13758-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-win-cpu-x64.zip" text="llama-b13758-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-win-cuda-12.4-x64.zip" text="llama-b13758-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-win-cuda-13.5-arm64.zip" text="llama-b13758-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-win-cuda-13.5-x64.zip" text="llama-b13758-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-win-opencl-adreno-arm64.zip" text="llama-b13758-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13758-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-win-rocm-10.0-x64.zip" text="llama-b13758-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-win-sycl-x64.zip" text="llama-b13758-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-win-vulkan-arm64.zip" text="llama-b13758-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-bin-win-vulkan-x64.zip" text="llama-b13758-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-ui.tar.gz" text="llama-b13758-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13758/llama-b13758-xcframework.zip" text="llama-b13758-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
-
-
-
-## b13755
-
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/cudart-llama-b13755-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13755-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/cudart-llama-b13755-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13755-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/cudart-llama-b13755-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13755-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-android-arm64-snapdragon.tar.gz" text="llama-b13755-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-android-arm64.tar.gz" text="llama-b13755-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13755-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-macos-arm64.tar.gz" text="llama-b13755-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13755-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-ubuntu-arm64.tar.gz" text="llama-b13755-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13755-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13755-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13755-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13755-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-ubuntu-s390x.tar.gz" text="llama-b13755-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-ubuntu-sycl-fp16-x64.tar.gz" text="llama-b13755-bin-ubuntu-sycl-fp16-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-ubuntu-sycl-fp32-x64.tar.gz" text="llama-b13755-bin-ubuntu-sycl-fp32-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13755-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13755-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-ubuntu-x64.tar.gz" text="llama-b13755-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13755-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-win-cpu-arm64.zip" text="llama-b13755-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-win-cpu-x64.zip" text="llama-b13755-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-win-cuda-12.4-x64.zip" text="llama-b13755-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-win-cuda-13.5-arm64.zip" text="llama-b13755-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-win-cuda-13.5-x64.zip" text="llama-b13755-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-win-opencl-adreno-arm64.zip" text="llama-b13755-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13755-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-win-rocm-10.0-x64.zip" text="llama-b13755-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-win-sycl-x64.zip" text="llama-b13755-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-win-vulkan-arm64.zip" text="llama-b13755-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-bin-win-vulkan-x64.zip" text="llama-b13755-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-ui.tar.gz" text="llama-b13755-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13755/llama-b13755-xcframework.zip" text="llama-b13755-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
-
-
-
-## b13754
-
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13754/cudart-llama-b13754-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13754-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13754/cudart-llama-b13754-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13754-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13754/cudart-llama-b13754-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13754-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13754/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13754/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13754/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13754/llama-b13754-bin-android-arm64-snapdragon.tar.gz" text="llama-b13754-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13754/llama-b13754-bin-android-arm64.tar.gz" text="llama-b13754-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13754/llama-b13754-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13754-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13754/llama-b13754-bin-macos-arm64.tar.gz" text="llama-b13754-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13754/llama-b13754-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13754-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13754/llama-b13754-bin-ubuntu-arm64.tar.gz" text="llama-b13754-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-
-
-
-## b13753
-
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/cudart-llama-b13753-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13753-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/cudart-llama-b13753-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13753-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/cudart-llama-b13753-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13753-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-android-arm64-snapdragon.tar.gz" text="llama-b13753-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-android-arm64.tar.gz" text="llama-b13753-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13753-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-macos-arm64.tar.gz" text="llama-b13753-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13753-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-ubuntu-arm64.tar.gz" text="llama-b13753-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13753-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13753-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13753-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13753-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-ubuntu-s390x.tar.gz" text="llama-b13753-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-ubuntu-sycl-fp16-x64.tar.gz" text="llama-b13753-bin-ubuntu-sycl-fp16-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-ubuntu-sycl-fp32-x64.tar.gz" text="llama-b13753-bin-ubuntu-sycl-fp32-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13753-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13753-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-ubuntu-x64.tar.gz" text="llama-b13753-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13753-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-win-cpu-arm64.zip" text="llama-b13753-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-win-cpu-x64.zip" text="llama-b13753-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-win-cuda-12.4-x64.zip" text="llama-b13753-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-win-cuda-13.5-arm64.zip" text="llama-b13753-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-win-cuda-13.5-x64.zip" text="llama-b13753-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-win-opencl-adreno-arm64.zip" text="llama-b13753-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13753-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-win-rocm-10.0-x64.zip" text="llama-b13753-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-win-sycl-x64.zip" text="llama-b13753-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-win-vulkan-arm64.zip" text="llama-b13753-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-bin-win-vulkan-x64.zip" text="llama-b13753-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-ui.tar.gz" text="llama-b13753-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13753/llama-b13753-xcframework.zip" text="llama-b13753-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
-
-
-
-## b13752
-
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13752/cudart-llama-b13752-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13752-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-
-
-
-## b13751
-
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/cudart-llama-b13751-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13751-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/cudart-llama-b13751-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13751-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/cudart-llama-b13751-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13751-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-android-arm64-snapdragon.tar.gz" text="llama-b13751-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-android-arm64.tar.gz" text="llama-b13751-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13751-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-macos-arm64.tar.gz" text="llama-b13751-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13751-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-ubuntu-arm64.tar.gz" text="llama-b13751-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13751-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13751-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13751-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13751-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-ubuntu-s390x.tar.gz" text="llama-b13751-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-ubuntu-sycl-fp16-x64.tar.gz" text="llama-b13751-bin-ubuntu-sycl-fp16-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-ubuntu-sycl-fp32-x64.tar.gz" text="llama-b13751-bin-ubuntu-sycl-fp32-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13751-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13751-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-ubuntu-x64.tar.gz" text="llama-b13751-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13751-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-win-cpu-arm64.zip" text="llama-b13751-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-win-cpu-x64.zip" text="llama-b13751-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-win-cuda-12.4-x64.zip" text="llama-b13751-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-win-cuda-13.5-arm64.zip" text="llama-b13751-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-win-cuda-13.5-x64.zip" text="llama-b13751-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-win-opencl-adreno-arm64.zip" text="llama-b13751-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13751-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-win-rocm-10.0-x64.zip" text="llama-b13751-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-win-sycl-x64.zip" text="llama-b13751-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-win-vulkan-arm64.zip" text="llama-b13751-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-bin-win-vulkan-x64.zip" text="llama-b13751-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-ui.tar.gz" text="llama-b13751-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13751/llama-b13751-xcframework.zip" text="llama-b13751-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
-
-
-
-## b13749
-
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/cudart-llama-b13749-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13749-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/cudart-llama-b13749-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13749-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/cudart-llama-b13749-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13749-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-android-arm64-snapdragon.tar.gz" text="llama-b13749-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-android-arm64.tar.gz" text="llama-b13749-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13749-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-macos-arm64.tar.gz" text="llama-b13749-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13749-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-ubuntu-arm64.tar.gz" text="llama-b13749-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13749-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13749-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13749-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13749-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-ubuntu-s390x.tar.gz" text="llama-b13749-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-ubuntu-sycl-fp16-x64.tar.gz" text="llama-b13749-bin-ubuntu-sycl-fp16-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-ubuntu-sycl-fp32-x64.tar.gz" text="llama-b13749-bin-ubuntu-sycl-fp32-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13749-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13749-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-ubuntu-x64.tar.gz" text="llama-b13749-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13749-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-win-cpu-arm64.zip" text="llama-b13749-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-win-cpu-x64.zip" text="llama-b13749-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-win-cuda-12.4-x64.zip" text="llama-b13749-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-win-cuda-13.5-arm64.zip" text="llama-b13749-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-win-cuda-13.5-x64.zip" text="llama-b13749-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-win-opencl-adreno-arm64.zip" text="llama-b13749-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13749-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-win-rocm-10.0-x64.zip" text="llama-b13749-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-win-sycl-x64.zip" text="llama-b13749-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-win-vulkan-arm64.zip" text="llama-b13749-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-bin-win-vulkan-x64.zip" text="llama-b13749-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-ui.tar.gz" text="llama-b13749-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13749/llama-b13749-xcframework.zip" text="llama-b13749-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
-
-
-
-## b13748
-
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/cudart-llama-b13748-bin-ubuntu-cuda-12.8-x64.tar.gz" text="cudart-llama-b13748-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/cudart-llama-b13748-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="cudart-llama-b13748-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/cudart-llama-b13748-bin-ubuntu-cuda-13.5-x64.tar.gz" text="cudart-llama-b13748-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/cudart-llama-bin-win-cuda-12.4-x64.zip" text="cudart-llama-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/cudart-llama-bin-win-cuda-13.5-arm64.zip" text="cudart-llama-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/cudart-llama-bin-win-cuda-13.5-x64.zip" text="cudart-llama-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-android-arm64-snapdragon.tar.gz" text="llama-b13748-bin-android-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-android-arm64.tar.gz" text="llama-b13748-bin-android-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-linux-arm64-snapdragon.tar.gz" text="llama-b13748-bin-linux-arm64-snapdragon.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-macos-arm64.tar.gz" text="llama-b13748-bin-macos-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-ubuntu-26.04-s390x.tar.gz" text="llama-b13748-bin-ubuntu-26.04-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-ubuntu-arm64.tar.gz" text="llama-b13748-bin-ubuntu-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-ubuntu-cuda-12.8-x64.tar.gz" text="llama-b13748-bin-ubuntu-cuda-12.8-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-ubuntu-cuda-13.5-arm64.tar.gz" text="llama-b13748-bin-ubuntu-cuda-13.5-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-ubuntu-cuda-13.5-x64.tar.gz" text="llama-b13748-bin-ubuntu-cuda-13.5-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" text="llama-b13748-bin-ubuntu-openvino-2026.5.1-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-ubuntu-s390x.tar.gz" text="llama-b13748-bin-ubuntu-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-ubuntu-sycl-fp16-x64.tar.gz" text="llama-b13748-bin-ubuntu-sycl-fp16-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-ubuntu-sycl-fp32-x64.tar.gz" text="llama-b13748-bin-ubuntu-sycl-fp32-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-ubuntu-vulkan-arm64.tar.gz" text="llama-b13748-bin-ubuntu-vulkan-arm64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-ubuntu-vulkan-x64.tar.gz" text="llama-b13748-bin-ubuntu-vulkan-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-ubuntu-x64.tar.gz" text="llama-b13748-bin-ubuntu-x64.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-ubuntu-zdnn-s390x.tar.gz" text="llama-b13748-bin-ubuntu-zdnn-s390x.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-win-cpu-arm64.zip" text="llama-b13748-bin-win-cpu-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-win-cpu-x64.zip" text="llama-b13748-bin-win-cpu-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-win-cuda-12.4-x64.zip" text="llama-b13748-bin-win-cuda-12.4-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-win-cuda-13.5-arm64.zip" text="llama-b13748-bin-win-cuda-13.5-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-win-cuda-13.5-x64.zip" text="llama-b13748-bin-win-cuda-13.5-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-win-opencl-adreno-arm64.zip" text="llama-b13748-bin-win-opencl-adreno-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-win-openvino-2026.5.1-x64.zip" text="llama-b13748-bin-win-openvino-2026.5.1-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-win-rocm-10.0-x64.zip" text="llama-b13748-bin-win-rocm-10.0-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-win-sycl-x64.zip" text="llama-b13748-bin-win-sycl-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-win-vulkan-arm64.zip" text="llama-b13748-bin-win-vulkan-arm64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-bin-win-vulkan-x64.zip" text="llama-b13748-bin-win-vulkan-x64.zip" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-ui.tar.gz" text="llama-b13748-ui.tar.gz" repositoryKey="ggml-org/llama.cpp" />
-- <GithubMirrorLink link="https://github.com/ggml-org/llama.cpp/releases/download/b13748/llama-b13748-xcframework.zip" text="llama-b13748-xcframework.zip" repositoryKey="ggml-org/llama.cpp" />
 
 
 

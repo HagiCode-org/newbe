@@ -20,10 +20,6 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 ## v7.3.0
 
-- <GithubMirrorLink link="https://github.com/gitextensions/gitextensions/releases/download/v7.3.0/GitExtensions-arm64-7.3.0.8-6a1927faf.msi" text="GitExtensions-arm64-7.3.0.8-6a1927faf.msi" repositoryKey="gitextensions/gitextensions" />
-- <GithubMirrorLink link="https://github.com/gitextensions/gitextensions/releases/download/v7.3.0/GitExtensions-Portable-arm64-7.3.0.8-6a1927faf.zip" text="GitExtensions-Portable-arm64-7.3.0.8-6a1927faf.zip" repositoryKey="gitextensions/gitextensions" />
-- <GithubMirrorLink link="https://github.com/gitextensions/gitextensions/releases/download/v7.3.0/GitExtensions-Portable-x64-7.3.0.8-6a1927faf.zip" text="GitExtensions-Portable-x64-7.3.0.8-6a1927faf.zip" repositoryKey="gitextensions/gitextensions" />
-- <GithubMirrorLink link="https://github.com/gitextensions/gitextensions/releases/download/v7.3.0/GitExtensions-x64-7.3.0.8-6a1927faf.msi" text="GitExtensions-x64-7.3.0.8-6a1927faf.msi" repositoryKey="gitextensions/gitextensions" />
 
 
 
