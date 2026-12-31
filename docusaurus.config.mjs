@@ -3,6 +3,7 @@
 
 import { themes } from 'prism-react-renderer'
 import { hagilightDocusaurus } from '@hagicode/hagilight-docusaurus'
+import { QQ_GROUPS } from '@hagicode/hagilight-core/qq-group'
 
 const darkCodeTheme = themes.dracula
 
@@ -187,7 +188,7 @@ const config = {
           },
           {
             label: 'QQ 群 610394020',
-            href: 'https://jq.qq.com/?_wv=1027&k=3PUr2L5i',
+            href: QQ_GROUPS.main.joinUrl,
             position: 'left',
           },
           {

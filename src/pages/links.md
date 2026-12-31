@@ -10,7 +10,7 @@ title: 相关链接
 
 - 交流群：`610394020`
 
-点击链接加入群聊【Newbe】：https://jq.qq.com/?_wv=1027&k=3PUr2L5i
+点击链接加入群聊【Newbe】：https://qm.qq.com/q/Fwb0o094kw
 
 ## 微信公众号
 
