@@ -3,6 +3,7 @@
 
 import { themes } from 'prism-react-renderer'
 import { hagilightDocusaurus } from '@hagicode/hagilight-docusaurus'
+import { resolveHeader } from '@hagicode/hagilight-core/header'
 import { QQ_GROUPS } from '@hagicode/hagilight-core/qq-group'
 
 const darkCodeTheme = themes.dracula
@@ -27,6 +28,17 @@ function reverseSidebarItems(items) {
   })
   return result
 }
+
+// The Download and Product Docs links every HagiCode site carries; Docusaurus keeps its own navbar.
+const hagicodeNavbarItems = resolveHeader('zh-CN', { links: { siteId: 'newbe' } }).actions.map(
+  ({ href, label, primary, analytics }) => ({
+    href,
+    label,
+    position: 'right',
+    className: primary ? 'navbar-hagicode navbar-hagicode--primary' : 'navbar-hagicode',
+    ...analytics,
+  }),
+)
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -191,6 +203,7 @@ const config = {
             href: QQ_GROUPS.main.joinUrl,
             position: 'left',
           },
+          ...hagicodeNavbarItems,
           {
             href: 'https://github.com/newbe36524',
             label: 'GitHub',
