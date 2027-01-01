@@ -9,7 +9,6 @@ import NavbarMobileSidebarToggle from '@theme/Navbar/MobileSidebar/Toggle'
 import NavbarLogo from '@theme/Navbar/Logo'
 import NavbarSearch from '@theme/Navbar/Search'
 import HagicodeAdHeader from '@site/src/components/HagicodeAdHeader'
-import HagicodeAdBanner from '@site/src/components/HagicodeAdBanner'
 import styles from './styles.module.css'
 
 function useNavbarItems() {
@@ -53,7 +52,7 @@ function NavbarContentLayout({ left, right }) {
  *
  * Extends the original Docusaurus NavbarContent to add Hagicode advertisement.
  * - Desktop (>996px): Shows compact inline ad in navbar right section
- * - Mobile/Tablet (<996px): Shows full-width banner below navbar
+ * - Mobile/Tablet (<996px): the banner is rendered by ../index.js, below the navbar
  */
 export default function NavbarContent() {
   const mobileSidebar = useNavbarMobileSidebar()
@@ -88,8 +87,6 @@ export default function NavbarContent() {
           </>
         }
       />
-      {/* Banner ad for mobile/tablet (<996px) - displayed below navbar */}
-      <HagicodeAdBanner />
     </>
   )
 }
