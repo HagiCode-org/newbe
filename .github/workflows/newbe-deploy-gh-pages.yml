@@ -84,6 +84,16 @@ jobs:
           name: newbe-gh-pages-payload
           path: .deploy/gh-pages
 
+      - name: Retain recently retired hashed assets
+        run: |
+          if git ls-remote --exit-code --heads origin gh-pages; then
+            git fetch --depth=1 origin gh-pages
+            git worktree add "${RUNNER_TEMP}/previous-gh-pages" FETCH_HEAD
+            node scripts/retain-old-assets.mjs "${RUNNER_TEMP}/previous-gh-pages/dist" .deploy/gh-pages/dist
+          elif [ $? -ne 2 ]; then
+            exit 1
+          fi
+
       - name: Publish validated gh-pages payload
         uses: peaceiris/actions-gh-pages@v4
         with:
