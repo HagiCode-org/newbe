@@ -3294,6 +3294,7 @@ Electron. 国内直接从官网 https://electronjs.org/ 下载比较困难，需
 - [46.0.0-beta.6](https://mirrors.huaweicloud.com/electron/46.0.0-beta.6/)
 - [46.0.0-beta.7](https://mirrors.huaweicloud.com/electron/46.0.0-beta.7/)
 - [46.0.0-beta.8](https://mirrors.huaweicloud.com/electron/46.0.0-beta.8/)
+- [46.0.0-beta.9](https://mirrors.huaweicloud.com/electron/46.0.0-beta.9/)
 
 
 
