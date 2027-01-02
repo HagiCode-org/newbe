@@ -18,6 +18,18 @@ OBS的网络A/V与NewTek的NDI技术。
 import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 
+## 6.3.0-rc1
+
+- <GithubMirrorLink link="https://github.com/DistroAV/DistroAV/releases/download/6.3.0-rc1/distroav-6.3.0-rc1-macos-universal.pkg" text="distroav-6.3.0-rc1-macos-universal.pkg" repositoryKey="Palakis/obs-ndi" />
+- <GithubMirrorLink link="https://github.com/DistroAV/DistroAV/releases/download/6.3.0-rc1/distroav-6.3.0-rc1-source.tar.xz" text="distroav-6.3.0-rc1-source.tar.xz" repositoryKey="Palakis/obs-ndi" />
+- <GithubMirrorLink link="https://github.com/DistroAV/DistroAV/releases/download/6.3.0-rc1/distroav-6.3.0-rc1-ubuntu24-x86_64-linux-gnu.deb" text="distroav-6.3.0-rc1-ubuntu24-x86_64-linux-gnu.deb" repositoryKey="Palakis/obs-ndi" />
+- <GithubMirrorLink link="https://github.com/DistroAV/DistroAV/releases/download/6.3.0-rc1/distroav-6.3.0-rc1-windows-x64-Installer.exe" text="distroav-6.3.0-rc1-windows-x64-Installer.exe" repositoryKey="Palakis/obs-ndi" />
+- <GithubMirrorLink link="https://github.com/DistroAV/DistroAV/releases/download/6.3.0-rc1/distroav-6.3.0-rc1-windows-x64-portable.zip" text="distroav-6.3.0-rc1-windows-x64-portable.zip" repositoryKey="Palakis/obs-ndi" />
+- <GithubMirrorLink link="https://github.com/DistroAV/DistroAV/releases/download/6.3.0-rc1/distroav-6.3.0-rc1-windows-x64.zip" text="distroav-6.3.0-rc1-windows-x64.zip" repositoryKey="Palakis/obs-ndi" />
+- <GithubMirrorLink link="https://github.com/DistroAV/DistroAV/releases/download/6.3.0-rc1/distroav-6.3.0-rc1-x86_64-linux-gnu.deb" text="distroav-6.3.0-rc1-x86_64-linux-gnu.deb" repositoryKey="Palakis/obs-ndi" />
+
+
+
 ## 6.2.2
 
 - <GithubMirrorLink link="https://github.com/DistroAV/DistroAV/releases/download/6.2.2/distroav-6.2.2-macos-universal.pkg" text="distroav-6.2.2-macos-universal.pkg" repositoryKey="Palakis/obs-ndi" />
@@ -227,6 +239,8 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 
 
 
+
+
 ## 4.8.0
 
 - <GithubMirrorLink link="https://github.com/DistroAV/DistroAV/releases/download/4.8.0/libndi4_4.5.1-1_amd64.1.deb" text="libndi4_4.5.1-1_amd64.1.deb" repositoryKey="Palakis/obs-ndi" />
@@ -234,8 +248,6 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 - <GithubMirrorLink link="https://github.com/DistroAV/DistroAV/releases/download/4.8.0/obs-ndi-4.8.0-Windows-Installer.exe" text="obs-ndi-4.8.0-Windows-Installer.exe" repositoryKey="Palakis/obs-ndi" />
 - <GithubMirrorLink link="https://github.com/DistroAV/DistroAV/releases/download/4.8.0/obs-ndi-4.8.0-Windows.zip" text="obs-ndi-4.8.0-Windows.zip" repositoryKey="Palakis/obs-ndi" />
 - <GithubMirrorLink link="https://github.com/DistroAV/DistroAV/releases/download/4.8.0/obs-ndi_4.8.0-1_amd64.deb" text="obs-ndi_4.8.0-1_amd64.deb" repositoryKey="Palakis/obs-ndi" />
-
-
 
 
 
@@ -319,16 +331,6 @@ import GithubMirrorLink from '../../src/components/GithubMirrorLink';
 - <GithubMirrorLink link="https://github.com/DistroAV/DistroAV/releases/download/4.5.0/obs-ndi-4.5.0-Windows.zip" text="obs-ndi-4.5.0-Windows.zip" repositoryKey="Palakis/obs-ndi" />
 - <GithubMirrorLink link="https://github.com/DistroAV/DistroAV/releases/download/4.5.0/obs-ndi-4.5.0.pkg" text="obs-ndi-4.5.0.pkg" repositoryKey="Palakis/obs-ndi" />
 - <GithubMirrorLink link="https://github.com/DistroAV/DistroAV/releases/download/4.5.0/obs-ndi_4.5.0-1_amd64.deb" text="obs-ndi_4.5.0-1_amd64.deb" repositoryKey="Palakis/obs-ndi" />
-
-
-
-## 4.4.0
-
-- <GithubMirrorLink link="https://github.com/DistroAV/DistroAV/releases/download/4.4.0/libndi3_3.0.1-1_amd64.4.deb" text="libndi3_3.0.1-1_amd64.4.deb" repositoryKey="Palakis/obs-ndi" />
-- <GithubMirrorLink link="https://github.com/DistroAV/DistroAV/releases/download/4.4.0/obs-ndi-4.4.0-Windows-Installer.exe" text="obs-ndi-4.4.0-Windows-Installer.exe" repositoryKey="Palakis/obs-ndi" />
-- <GithubMirrorLink link="https://github.com/DistroAV/DistroAV/releases/download/4.4.0/obs-ndi-4.4.0-Windows.zip" text="obs-ndi-4.4.0-Windows.zip" repositoryKey="Palakis/obs-ndi" />
-- <GithubMirrorLink link="https://github.com/DistroAV/DistroAV/releases/download/4.4.0/obs-ndi-4.4.0.pkg" text="obs-ndi-4.4.0.pkg" repositoryKey="Palakis/obs-ndi" />
-- <GithubMirrorLink link="https://github.com/DistroAV/DistroAV/releases/download/4.4.0/obs-ndi_4.4.0-1_amd64.deb" text="obs-ndi_4.4.0-1_amd64.deb" repositoryKey="Palakis/obs-ndi" />
 
 
 
